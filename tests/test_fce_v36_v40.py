@@ -1,13 +1,13 @@
 import csv
-import importlib.util
 from pathlib import Path
 
 import numpy as np
 
+# Import normal (nao spec_from_file_location): o njit(cache=True) do
+# residual_numba precisa do modulo registrado em sys.modules.
+from experiments.fundamental_constants import fce_v40 as _FCE
+
 BASE = Path("experiments/fundamental_constants")
-_SPEC = importlib.util.spec_from_file_location("fce_v40", BASE / "fce_v40.py")
-_FCE = importlib.util.module_from_spec(_SPEC)
-_SPEC.loader.exec_module(_FCE)
 B, C = _FCE.B, _FCE.C
 residual, residual_numba = _FCE.residual, _FCE.residual_numba
 VERSIONS = (36, 37, 38, 39, 40)
