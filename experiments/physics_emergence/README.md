@@ -128,3 +128,28 @@ sensível à grade grossa de `K`, então `gamma/nu` é a estimativa menos
 precisa das três. É uma segunda manifestação de universalidade no
 projeto — expoentes críticos de transição de fase, sem relação
 presumida com a constante de Feigenbaum da frente FCE.
+
+## Data collapse e grade fina (2026-12-23)
+
+Grade fina de `K` (passo 0.0005, `results/ising_fss_fine.csv`, mesmos
+tamanhos/réplicas) e análise em `ising_collapse.py`. A hipótese de
+escala prevê curvas universais na variável `x=(K-Kc)*L^(1/nu)`:
+`U4=f_U(x)`, `|m|=L^(-beta/nu) f_m(x)`, `chi=L^(gamma/nu) f_chi(x)`.
+Qualidade medida pelo espalhamento RMS entre tamanhos após a reescala,
+em unidades do erro estatístico médio:
+
+| observável | sem escala | teoria (nu=1) | melhor ajuste |
+|---|---:|---:|---|
+| Binder U4 | 5.33 sigma | 0.45 sigma | nu=0.975, 0.45 sigma |
+| magnetização | — | 0.40 sigma | nu=0.980, beta/nu=0.130, 0.23 sigma |
+| suscetibilidade | — | 0.39 sigma | nu=1.100, gamma/nu=1.775, 0.28 sigma |
+
+Com os expoentes teóricos do Ising 2D (`nu=1`, `beta/nu=1/8`,
+`gamma/nu=7/4`), as quatro curvas de cada observável colapsam numa
+única curva universal dentro de meio sigma — validação abrangente da
+hipótese de escala, não só de um número. Os melhores ajustes ficam
+perto da teoria; `nu` da suscetibilidade é o menos constrangido.
+
+Ressalva: o pico de `chi` dos tamanhos menores cai na borda inferior
+da grade fina, então `gamma/nu` por `chi_max` em pares (1.90, 1.97,
+1.81) segue ruidoso; o colapso da curva inteira é a estimativa melhor.
