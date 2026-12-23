@@ -87,3 +87,44 @@ de comportamento coletivo na região esperada. A estimativa numérica do ponto
 crítico ainda é inconclusiva. O próximo avanço deve melhorar estimativas de
 autocorrelação, aumentar o número de réplicas/amostras e estudar correções de
 tamanho finito, não procurar constantes fundamentais neste modelo.
+
+## Finite-size scaling com Wolff (2026-12-23)
+
+O Metropolis sofre *critical slowing down* perto de `Kc`, o que tornava
+os cruzamentos de Binder instáveis. `ising_fss.py` implementa o
+algoritmo de Wolff (clusters de spins alinhados virados com
+probabilidade `1-exp(-2K)` por ligação, núcleo Numba com RNG xorshift
+próprio), grade `L = 16, 32, 64, 128`, 11 valores de `K` em torno de
+`Kc`, 8 réplicas, 2000 amostras por réplica, erros jackknife entre
+réplicas. Dados em `results/ising_fss.csv`.
+
+Cruzamentos do cumulante de Binder (interpolação linear):
+
+| par | Kc estimado | desvio do exato |
+|---|---:|---:|
+| 16/32 | 0.441557 | +0.000870 |
+| 16/64 | 0.441178 | +0.000492 |
+| 16/128 | 0.441017 | +0.000330 |
+| 32/64 | 0.441058 | +0.000371 |
+| 32/128 | 0.440929 | +0.000243 |
+| 64/128 | 0.440798 | +0.000111 |
+
+Os cruzamentos convergem monotonicamente para o valor exato de Onsager
+(`0.4406867935`) conforme os tamanhos crescem — a assinatura clássica
+do finite-size scaling. Em `Kc`, `U4` vai de 0.615 (L=16) a 0.608
+(L=128), em torno do valor universal ≈0.6107.
+
+Expoentes por pares consecutivos de tamanhos:
+
+| par | gamma/nu (chi_max) | beta/nu (|m| em Kc) |
+|---|---:|---:|
+| 16/32 | 1.961 | 0.136 |
+| 32/64 | 1.812 | 0.134 |
+| 64/128 | 1.701 | 0.130 |
+
+Teoria (Ising 2D): `gamma/nu = 7/4 = 1.75`, `beta/nu = 1/8 = 0.125`.
+Os pares maiores se aproximam dos valores teóricos; o `chi_max` é
+sensível à grade grossa de `K`, então `gamma/nu` é a estimativa menos
+precisa das três. É uma segunda manifestação de universalidade no
+projeto — expoentes críticos de transição de fase, sem relação
+presumida com a constante de Feigenbaum da frente FCE.
