@@ -185,3 +185,35 @@ Todos os intervalos contêm os valores teóricos. O colapso é robusto:
 não é artefato de uma combinação específica de tamanhos nem de
 expoentes ajustados em excesso. L=256 passa a ser expansão justificada
 quando houver orçamento computacional.
+
+## Expansão para L=256 (2026-12-23)
+
+Mesmo protocolo (grade fina, 16 réplicas, sementes independentes),
+com uma correção de método descoberta na primeira tentativa: o
+burn-in de 2000 clusters, suficiente até L=128, **não equilibra**
+L=256 a partir de configuração aleatória — a primeira rodada deu
+`|m|(Kc)=0.238`, `U4=0.119` e energia -0.72 em vez de -sqrt(2),
+artefato de equilibração, descartado. Com burn-in de 20000 clusters
+(estável contra 5000/10000/60000 no ponto crítico; L=128 confirmado
+equilibrado já com 2000), os resultados são:
+
+| L | \|m\|(Kc) | U4(Kc) | chi(Kc) |
+|---:|---:|---:|---:|
+| 16 | 0.7153 | 0.6129 | 9.0 |
+| 32 | 0.6518 | 0.6102 | 31.4 |
+| 64 | 0.6027 | 0.6117 | 104.9 |
+| 128 | 0.5512 | 0.6110 | 354.6 |
+| 256 | 0.5051 | 0.6102 | 1223.2 |
+
+Cruzamentos de Binder consecutivos: 16/32 desvio +0.000820, 32/64
+-0.000187, 64/128 +0.000102, **128/256 +0.000033** de Kc exato.
+U4(Kc) fica em 0.610-0.613 nos cinco tamanhos, em torno do universal
+0.6107. Colapso com os cinco tamanhos e expoentes teóricos:
+Binder 0.99 sigma, magnetização 1.11 sigma, suscetibilidade
+0.81 sigma; ajustes livres quase idênticos. Bootstrap (100
+reamostragens sobre réplicas): nu=0.98 [0.96, 1.00] (Binder),
+0.98 [0.96, 0.99] (magnetização), 1.02 [0.97, 1.05]
+(suscetibilidade), beta/nu=0.125, gamma/nu=1.760 [1.750, 1.760] —
+este último intervalo reflete também a resolução da grade de
+varredura do expoente (passo 0.005). Dados em
+`results/ising_fss_L256.csv` e `results/ising_fss_L256_replicas.csv`.
