@@ -1,0 +1,8 @@
+case,critical_point,estimated_order,classified_order,candidate_maxima,fit_r_squared,status
+order2_shift0.5_asym0,0.49999999999977507,1.9999999999995495,2,1,1.0,classified
+order2_shift0.37_asym0.18,0.37000000360009067,1.999968099859132,2,1,0.9999999998593615,classified
+order4_shift0.5_asym0,0.49999798883547075,3.9999994757998976,4,1,0.9999999999984194,classified
+order4_shift0.37_asym0.18,0.36999798883547075,3.999967454461776,4,1,0.999999999963046,classified
+order6_shift0.5_asym0,0.49975,5.976748771505285,6,2,0.9999935536931597,classified
+order6_shift0.37_asym0.18,0.37,5.996946089876255,6,2,0.999999427366511,classified
+two_equal_peaks,,,,,,rejected: máximo global ambíguo: 2 candidatos equivalentes

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fundamental-constants"
+version = "0.1.0"
+description = "Experimentos numéricos sobre universalidade (Feigenbaum) e emergência (Ising)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "tiagouzl" }]
+dependencies = [
+    "numpy",
+    "scipy",
+    "mpmath",
+]
+
+[project.optional-dependencies]
+jit = ["numba>=0.58.0"]
+dev = ["pytest", "ruff", "numba>=0.58.0"]
+
+[tool.setuptools]
+packages = ["experiments.fundamental_constants", "experiments.physics_emergence"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

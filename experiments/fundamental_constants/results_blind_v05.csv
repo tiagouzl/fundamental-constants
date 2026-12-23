@@ -1,0 +1,7 @@
+case,predicted_order,estimated_order,critical_point,fit_r_squared,dynamic_ratio_last,dynamic_ratio_count,status
+transcendental_order2_symmetric,2,1.999781355953343,0.4999999999999927,0.9999999933917711,4.668105671883691,5,prediction_matches_constructed_family
+transcendental_order2_asym_0.18,2,1.9997813559535673,0.49999999279998963,0.9999999933917713,4.667956526003084,5,prediction_matches_constructed_family
+transcendental_order4_symmetric,4,3.9995626984939427,0.4999999353997141,0.9999999933920557,7.283351797265841,5,prediction_matches_constructed_family
+transcendental_order4_asym_0.18,4,3.999562739243192,0.49999993180229885,0.9999999933911045,7.282890521816911,5,prediction_matches_constructed_family
+transcendental_order6_symmetric,6,5.916229174621527,0.49975,0.9998981386258667,9.302499716418401,5,prediction_matches_constructed_family
+transcendental_order6_asym_0.18,6,5.916023833297377,0.49975,0.999897687740793,9.301817856177607,5,prediction_matches_constructed_family

@@ -1,0 +1,8 @@
+case,critical_point,estimated_order,classified_order,candidate_maxima,fit_r_squared,status
+order2_shift0.5_asym0,0.49999999999977507,1.9999768903398285,2,1,0.9999999958882694,classified
+order2_shift0.37_asym0.18,0.37000000360009067,1.9999449901690454,2,1,0.9999999958593742,classified
+order4_shift0.5_asym0,0.49999798883547075,4.005663298552581,4,1,0.9995886678651009,classified
+order4_shift0.37_asym0.18,0.36999798883547075,4.0055690657884115,4,1,0.9995885683987654,classified
+order6_shift0.5_asym0,,,,,,rejected: sinal local insuficiente para estimar a ordem crítica
+order6_shift0.37_asym0.18,,,,,,rejected: sinal local insuficiente para estimar a ordem crítica
+two_equal_peaks,,,,,,rejected: máximo global ambíguo: 2 candidatos equivalentes
