@@ -10,7 +10,7 @@ inferência e têm dependências próprias (SciPy, mpmath, Numba).
 - `experiments/fundamental_constants/` — Fundamental Constants Engine:
   quando uma razão adimensional é universal e quando muda ao alterar a
   estrutura microscópica. Detector de parâmetros superestáveis e razões de
-  Feigenbaum em mapas unidimensionais (v01–v42), com auditorias, falhas e
+  Feigenbaum em mapas unidimensionais (v01–v43), com auditorias, falhas e
   sumários em CSV ao lado do código. Comece por
   `experiments/fundamental_constants/README.md` e siga os `README_vNN.md`
   na ordem das versões.
