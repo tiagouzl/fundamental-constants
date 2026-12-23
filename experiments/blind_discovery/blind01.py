@@ -86,6 +86,19 @@ def pilot_cases(seed=20261224):
     ]
 
 
+def battery_cases(seed=20261225):
+    rng = np.random.default_rng(seed)
+    cases = []
+    for order in (2, 4, 6):
+        for _ in range(8):
+            cases.append(make_case(rng, "critical", order=order))
+    for _ in range(3):
+        cases.append(make_case(rng, "monotone"))
+    for _ in range(3):
+        cases.append(make_case(rng, "flat"))
+    return cases
+
+
 def build_prompt(case):
     table = "\n".join(f"{x:.2f} {y:.4f}" for x, y in zip(OBS_X, case.obs_y, strict=True))
     pred = ", ".join(f"{x:.2f}" for x in PRED_X)
@@ -197,10 +210,16 @@ def main():
     parser.add_argument("--seed", type=int, default=20261224)
     parser.add_argument("--out", type=Path, default=Path(__file__).parent / "results_pilot.json")
     parser.add_argument("--skip-model", action="store_true", help="so baselines")
+    parser.add_argument("--battery", action="store_true", help="30 casos pre-registrados")
+    parser.add_argument("--shard", type=int, default=0)
+    parser.add_argument("--shards", type=int, default=1)
     args = parser.parse_args()
 
+    all_cases = battery_cases() if args.battery else pilot_cases(args.seed)
     records = []
-    for i, case in enumerate(pilot_cases(args.seed)):
+    for i, case in enumerate(all_cases):
+        if i % args.shards != args.shard:
+            continue
         record = {"case": i, "kind": case.kind, "truth": case.truth}
         base = baseline_fit(case)
         record["baseline"] = {"answer": base, "evaluation": evaluate(case, base)}
