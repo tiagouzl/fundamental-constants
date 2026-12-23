@@ -153,3 +153,35 @@ perto da teoria; `nu` da suscetibilidade é o menos constrangido.
 Ressalva: o pico de `chi` dos tamanhos menores cai na borda inferior
 da grade fina, então `gamma/nu` por `chi_max` em pares (1.90, 1.97,
 1.81) segue ruidoso; o colapso da curva inteira é a estimativa melhor.
+
+## Robustez estatística do colapso (2026-12-23)
+
+Nova rodada independente: 16 réplicas com sementes novas, momentos por
+réplica salvos (`results/ising_fss_replicas.csv`,
+`results/ising_fss_robust.csv`), análise em `ising_robustness.py`.
+
+Com o dobro de réplicas os erros encolhem e o espalhamento do colapso
+com expoentes teóricos sobe para ~1 sigma (Binder 0.98, magnetização
+1.27, suscetibilidade 0.79) — ainda consistente, sem o otimismo da
+rodada de 8 réplicas. Liberar os expoentes quase não melhora:
+Binder nu=1.010, magnetização nu=0.980 e beta/nu=0.125, suscetibilidade
+nu=1.070 e gamma/nu=1.760. Com penalidade tipo AIC, o modelo de
+expoentes fixos vence no Binder e na magnetização; o livre vence por
+margem pequena na suscetibilidade.
+
+Leave-one-size-out (expoentes teóricos): retirar qualquer um dos
+quatro tamanhos mantém o espalhamento entre 0.63 e 1.37 sigma — o
+colapso não depende de uma rede específica.
+
+Bootstrap sobre réplicas (200 reamostragens, mediana e intervalo 68%):
+
+| observável | nu | expoente vertical |
+|---|---|---|
+| Binder | 0.990 [0.950, 1.040] | — |
+| magnetização | 0.970 [0.940, 1.010] | beta/nu=0.125 |
+| suscetibilidade | 1.055 [0.970, 1.120] | gamma/nu=1.760 [1.750, 1.760] |
+
+Todos os intervalos contêm os valores teóricos. O colapso é robusto:
+não é artefato de uma combinação específica de tamanhos nem de
+expoentes ajustados em excesso. L=256 passa a ser expansão justificada
+quando houver orçamento computacional.

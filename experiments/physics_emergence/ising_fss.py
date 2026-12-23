@@ -150,6 +150,11 @@ def measure(L, K, replicas, burn, samples, sample_every, seed0):
     binder = 1.0 - arr[:, 3] / (3.0 * arr[:, 2] ** 2)
     chi = n * (arr[:, 2] - arr[:, 1] ** 2)
     out = {"size": L, "K": K, "replicas": replicas, "samples_per_replica": samples}
+    replica_rows = [
+        {"size": L, "K": K, "replica": r, "m": arr[r, 0], "abs_m": arr[r, 1],
+         "m2": arr[r, 2], "m4": arr[r, 3], "energy_per_spin": arr[r, 4]}
+        for r in range(replicas)
+    ]
     for name, vals in (
         ("mean_abs_m", abs_m),
         ("binder_U4", binder),
@@ -159,7 +164,7 @@ def measure(L, K, replicas, burn, samples, sample_every, seed0):
         mean, err = jackknife(vals)
         out[name] = mean
         out[name + "_se"] = err
-    return out
+    return out, replica_rows
 
 
 def main():
@@ -171,6 +176,7 @@ def main():
     parser.add_argument("--samples", type=int, default=4000)
     parser.add_argument("--sample-every", type=int, default=5)
     parser.add_argument("--seed", type=int, default=20261223)
+    parser.add_argument("--replica-csv", type=Path, default=None)
     parser.add_argument(
         "--csv",
         type=Path,
@@ -182,11 +188,13 @@ def main():
                          (-0.008, -0.006, -0.004, -0.002, -0.001, 0.0,
                           0.001, 0.002, 0.004, 0.006, 0.008)]
     rows = []
+    replica_rows = []
     for L in args.sizes:
         for K in args.k_values:
-            row = measure(L, K, args.replicas, args.burn_clusters,
-                          args.samples, args.sample_every, args.seed)
+            row, reps = measure(L, K, args.replicas, args.burn_clusters,
+                                args.samples, args.sample_every, args.seed)
             rows.append(row)
+            replica_rows.extend(reps)
             print(
                 f"L={L:3d} K={K:.6f} |m|={row['mean_abs_m']:.5f} "
                 f"U4={row['binder_U4']:.5f}+-{row['binder_U4_se']:.5f} "
@@ -199,6 +207,13 @@ def main():
         w.writeheader()
         w.writerows(rows)
     print(f"CSV: {args.csv} ({len(rows)} linhas)")
+    if args.replica_csv is not None:
+        args.replica_csv.parent.mkdir(parents=True, exist_ok=True)
+        with args.replica_csv.open("w", newline="", encoding="utf-8") as h:
+            w = csv.DictWriter(h, fieldnames=list(replica_rows[0]))
+            w.writeheader()
+            w.writerows(replica_rows)
+        print(f"CSV replicas: {args.replica_csv} ({len(replica_rows)} linhas)")
 
 
 if __name__ == "__main__":
