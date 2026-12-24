@@ -1,0 +1,610 @@
+[
+  {
+    "kind": "lorentziana",
+    "seed": 20261551,
+    "A_baseline": {
+      "ood_rmse": 0.018396886402493668,
+      "abstain": false,
+      "expression": "sin(tanh(tanh((u/u))))",
+      "size": 6
+    },
+    "B_profundidade": {
+      "ood_rmse": 0.018396886402493668,
+      "abstain": false,
+      "expression": "sin(tanh(tanh((u/u))))",
+      "size": 6
+    },
+    "C_blocos": {
+      "ood_rmse": 0.0018713658796556435,
+      "abstain": false,
+      "expression": "sqrt(exp((0.5u/2.0u)))",
+      "size": 7
+    },
+    "D_multiobjetivo": {
+      "ood_rmse": 0.0019227946471815872,
+      "abstain": false,
+      "expression": "exp(inv(exp((u/u))))",
+      "size": 6
+    },
+    "oraculo": {
+      "ood_rmse": 0.0026501659449596586,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "lorentziana",
+    "seed": 20261552,
+    "A_baseline": {
+      "ood_rmse": 0.001984484683898305,
+      "abstain": false,
+      "expression": "sqrt(inv(sin((u/u))))",
+      "size": 6
+    },
+    "B_profundidade": {
+      "ood_rmse": 0.007965363272299597,
+      "abstain": false,
+      "expression": "sqrt(inv((u/u)))",
+      "size": 5
+    },
+    "C_blocos": {
+      "ood_rmse": 0.005084519747755385,
+      "abstain": false,
+      "expression": "inv((0.5u/2.0u))",
+      "size": 6
+    },
+    "D_multiobjetivo": {
+      "ood_rmse": 0.001984484683898305,
+      "abstain": false,
+      "expression": "sqrt(inv(sin((u/u))))",
+      "size": 6
+    },
+    "oraculo": {
+      "ood_rmse": 0.003836536189840025,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "sinc",
+    "seed": 20261553,
+    "A_baseline": {
+      "ood_rmse": 0.06705198814075972,
+      "abstain": false,
+      "expression": "tanh(exp((sin(u)/exp(u))))",
+      "size": 7
+    },
+    "B_profundidade": {
+      "ood_rmse": 0.4645362998827287,
+      "abstain": false,
+      "expression": "tanh((sin(u)+cos(u)))",
+      "size": 6
+    },
+    "C_blocos": {
+      "ood_rmse": 0.0938446130866526,
+      "abstain": false,
+      "expression": "inv(exp(4.0u))",
+      "size": 4
+    },
+    "D_multiobjetivo": {
+      "ood_rmse": 0.11243621559608917,
+      "abstain": false,
+      "expression": "cos(sin((u+cos(u))))",
+      "size": 6
+    },
+    "oraculo": {
+      "ood_rmse": 0.004368095683744549,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "sinc",
+    "seed": 20261554,
+    "A_baseline": {
+      "ood_rmse": 0.060467749161076716,
+      "abstain": false,
+      "expression": "exp(sq((sqrt(u)/tanh(u))))",
+      "size": 7
+    },
+    "B_profundidade": {
+      "ood_rmse": 0.060467749161076716,
+      "abstain": false,
+      "expression": "exp(sq((sqrt(u)/tanh(u))))",
+      "size": 7
+    },
+    "C_blocos": {
+      "ood_rmse": 0.29246085134489963,
+      "abstain": false,
+      "expression": "(tanh(4.0u)/tanh(1.0u))",
+      "size": 7
+    },
+    "D_multiobjetivo": {
+      "ood_rmse": 0.24686689330631278,
+      "abstain": false,
+      "expression": "sin((inv(u)/(u+1)))",
+      "size": 7
+    },
+    "oraculo": {
+      "ood_rmse": 0.0024510249895700635,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "logcosh",
+    "seed": 20261555,
+    "A_baseline": {
+      "ood_rmse": 0.01847354733771899,
+      "abstain": false,
+      "expression": "tanh(inv(inv(u)))",
+      "size": 4
+    },
+    "B_profundidade": {
+      "ood_rmse": 0.01847354733771899,
+      "abstain": false,
+      "expression": "tanh(inv(inv(u)))",
+      "size": 4
+    },
+    "C_blocos": {
+      "ood_rmse": 0.008908361268386743,
+      "abstain": false,
+      "expression": "exp((1-1.0u))",
+      "size": 5
+    },
+    "D_multiobjetivo": {
+      "ood_rmse": 0.01847354733771899,
+      "abstain": false,
+      "expression": "tanh(inv(inv(u)))",
+      "size": 4
+    },
+    "oraculo": {
+      "ood_rmse": 0.01100355814452955,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "logcosh",
+    "seed": 20261556,
+    "A_baseline": {
+      "ood_rmse": 0.04112913864219986,
+      "abstain": false,
+      "expression": "sqrt((exp(u)-sq(u)))",
+      "size": 6
+    },
+    "B_profundidade": {
+      "ood_rmse": 0.04112913864219986,
+      "abstain": false,
+      "expression": "sqrt((exp(u)-sq(u)))",
+      "size": 6
+    },
+    "C_blocos": {
+      "ood_rmse": 0.016453286885892923,
+      "abstain": false,
+      "expression": "sqrt(sqrt(sqrt((1+2.0u))))",
+      "size": 7
+    },
+    "D_multiobjetivo": {
+      "ood_rmse": 0.04112913864219986,
+      "abstain": false,
+      "expression": "sqrt((exp(u)-sq(u)))",
+      "size": 6
+    },
+    "oraculo": {
+      "ood_rmse": 0.009852986937240805,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "raiz_quad",
+    "seed": 20261557,
+    "A_baseline": {
+      "ood_rmse": 0.031065554591022036,
+      "abstain": false,
+      "expression": "sin(u)",
+      "size": 2
+    },
+    "B_profundidade": {
+      "ood_rmse": 0.031065554591022036,
+      "abstain": false,
+      "expression": "sin(u)",
+      "size": 2
+    },
+    "C_blocos": {
+      "ood_rmse": 0.031065554591022036,
+      "abstain": false,
+      "expression": "sin(1.0u)",
+      "size": 3
+    },
+    "D_multiobjetivo": {
+      "ood_rmse": 0.031065554591022036,
+      "abstain": false,
+      "expression": "sin(u)",
+      "size": 2
+    },
+    "oraculo": {
+      "ood_rmse": 0.00410220149783485,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "raiz_quad",
+    "seed": 20261558,
+    "A_baseline": {
+      "ood_rmse": 0.002578380332479231,
+      "abstain": false,
+      "expression": "(exp(sqrt(u))+sin(tanh(u)))",
+      "size": 7
+    },
+    "B_profundidade": {
+      "ood_rmse": 0.005346280382253599,
+      "abstain": false,
+      "expression": "((u+sqrt(u))+sin(tanh(u)))",
+      "size": 8
+    },
+    "C_blocos": {
+      "ood_rmse": 0.02625845996622379,
+      "abstain": false,
+      "expression": "log(log(0.5u))",
+      "size": 4
+    },
+    "D_multiobjetivo": {
+      "ood_rmse": 0.002578380332479231,
+      "abstain": false,
+      "expression": "(exp(sqrt(u))+sin(tanh(u)))",
+      "size": 7
+    },
+    "oraculo": {
+      "ood_rmse": 0.012337252722361955,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "cos2_amort",
+    "seed": 20261559,
+    "A_baseline": {
+      "ood_rmse": 0.5486491684312292,
+      "abstain": true,
+      "expression": "sin(sq((sqrt(u)/sq(u))))",
+      "size": 7
+    },
+    "B_profundidade": {
+      "ood_rmse": 0.5486491684312292,
+      "abstain": true,
+      "expression": "sin(sq((sqrt(u)/sq(u))))",
+      "size": 7
+    },
+    "C_blocos": {
+      "ood_rmse": 0.5761606598896933,
+      "abstain": true,
+      "expression": "tanh(sq(log(log(4.0u))))",
+      "size": 6
+    },
+    "D_multiobjetivo": {
+      "ood_rmse": 2.778047673822169,
+      "abstain": false,
+      "expression": "sin(log((u-sqrt(u))))",
+      "size": 6
+    },
+    "oraculo": {
+      "ood_rmse": 0.006282319339457061,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "cos2_amort",
+    "seed": 20261560,
+    "A_baseline": {
+      "ood_rmse": 0.4776180043529694,
+      "abstain": true,
+      "expression": "exp(inv((u+exp(u))))",
+      "size": 6
+    },
+    "B_profundidade": {
+      "ood_rmse": 1.1627774376944306,
+      "abstain": true,
+      "expression": "sq(sq((tanh(u)-sq(u))))",
+      "size": 7
+    },
+    "C_blocos": {
+      "ood_rmse": 0.4644949741479745,
+      "abstain": true,
+      "expression": "sq(sq(sq(sin(4.0u))))",
+      "size": 6
+    },
+    "D_multiobjetivo": {
+      "ood_rmse": 0.5061368713376565,
+      "abstain": true,
+      "expression": "exp(inv(cos((u-1))))",
+      "size": 6
+    },
+    "oraculo": {
+      "ood_rmse": 0.009930448511415352,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "impar_gauss",
+    "seed": 20261561,
+    "A_baseline": {
+      "ood_rmse": 0.007212661945260503,
+      "abstain": false,
+      "expression": "sq(sq((sqrt(u)-u)))",
+      "size": 6
+    },
+    "B_profundidade": {
+      "ood_rmse": 0.007212661945260503,
+      "abstain": false,
+      "expression": "sq(sq((sqrt(u)-u)))",
+      "size": 6
+    },
+    "C_blocos": {
+      "ood_rmse": 0.1341443892616936,
+      "abstain": false,
+      "expression": "(tanh(4.0u)-sin(2.0u))",
+      "size": 7
+    },
+    "D_multiobjetivo": {
+      "ood_rmse": 0.007212661945260503,
+      "abstain": false,
+      "expression": "sq(sq((sqrt(u)-u)))",
+      "size": 6
+    },
+    "oraculo": {
+      "ood_rmse": 0.003152858628154527,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "impar_gauss",
+    "seed": 20261562,
+    "A_baseline": {
+      "ood_rmse": 0.001342009806632053,
+      "abstain": false,
+      "expression": "sq(sq((sqrt(u)*log(u))))",
+      "size": 7
+    },
+    "B_profundidade": {
+      "ood_rmse": 0.002825291423168971,
+      "abstain": false,
+      "expression": "sq((inv(sq(u))-inv(tanh(u))))",
+      "size": 8
+    },
+    "C_blocos": {
+      "ood_rmse": 0.06076350830336645,
+      "abstain": false,
+      "expression": "(sqrt(0.5u)-tanh(1.0u))",
+      "size": 7
+    },
+    "D_multiobjetivo": {
+      "ood_rmse": 0.001342009806632053,
+      "abstain": false,
+      "expression": "sq(sq((sqrt(u)*log(u))))",
+      "size": 7
+    },
+    "oraculo": {
+      "ood_rmse": 0.001264799720914098,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "adv_cauda_linear",
+    "seed": 20261563,
+    "A_baseline": {
+      "ood_rmse": 0.061279223252983406,
+      "abstain": false,
+      "expression": "tanh((tanh(u)+sin(u)))",
+      "size": 6
+    },
+    "B_profundidade": {
+      "ood_rmse": 0.061279223252983406,
+      "abstain": false,
+      "expression": "tanh((tanh(u)+sin(u)))",
+      "size": 6
+    },
+    "C_blocos": {
+      "ood_rmse": 0.05814331143883465,
+      "abstain": false,
+      "expression": "tanh(2.0u)",
+      "size": 3
+    },
+    "D_multiobjetivo": {
+      "ood_rmse": 0.061279223252983406,
+      "abstain": false,
+      "expression": "tanh((tanh(u)+sin(u)))",
+      "size": 6
+    },
+    "oraculo": {
+      "ood_rmse": 0.005612999130464233,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "adv_cauda_linear",
+    "seed": 20261564,
+    "A_baseline": {
+      "ood_rmse": 0.020051792257035014,
+      "abstain": false,
+      "expression": "tanh(tanh(sin(u)))",
+      "size": 4
+    },
+    "B_profundidade": {
+      "ood_rmse": 0.020051792257035014,
+      "abstain": false,
+      "expression": "tanh(tanh(sin(u)))",
+      "size": 4
+    },
+    "C_blocos": {
+      "ood_rmse": 0.010323568898532023,
+      "abstain": false,
+      "expression": "(tanh(2.0u)+0.5u)",
+      "size": 6
+    },
+    "D_multiobjetivo": {
+      "ood_rmse": 0.020051792257035014,
+      "abstain": false,
+      "expression": "tanh(tanh(sin(u)))",
+      "size": 4
+    },
+    "oraculo": {
+      "ood_rmse": 0.013865126257121623,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "adv_pico_assim",
+    "seed": 20261565,
+    "A_baseline": {
+      "ood_rmse": 0.034994601409803795,
+      "abstain": false,
+      "expression": "sq(log(u))",
+      "size": 3
+    },
+    "B_profundidade": {
+      "ood_rmse": 0.034994601409803795,
+      "abstain": false,
+      "expression": "sq(log(u))",
+      "size": 3
+    },
+    "C_blocos": {
+      "ood_rmse": 0.02856414401551696,
+      "abstain": false,
+      "expression": "inv(2.0u)",
+      "size": 3
+    },
+    "D_multiobjetivo": {
+      "ood_rmse": 0.034994601409803795,
+      "abstain": false,
+      "expression": "sq(log(u))",
+      "size": 3
+    },
+    "oraculo": {
+      "ood_rmse": 0.0033530437265565163,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "adv_pico_assim",
+    "seed": 20261566,
+    "A_baseline": {
+      "ood_rmse": 0.049845189507756855,
+      "abstain": false,
+      "expression": "log(sqrt(u))",
+      "size": 3
+    },
+    "B_profundidade": {
+      "ood_rmse": 0.049845189507756855,
+      "abstain": false,
+      "expression": "log(sqrt(u))",
+      "size": 3
+    },
+    "C_blocos": {
+      "ood_rmse": 0.05842651447328927,
+      "abstain": true,
+      "expression": "log(sqrt(0.5u))",
+      "size": 4
+    },
+    "D_multiobjetivo": {
+      "ood_rmse": 0.049845189507756855,
+      "abstain": false,
+      "expression": "log(sqrt(u))",
+      "size": 3
+    },
+    "oraculo": {
+      "ood_rmse": 0.0018004628773679668,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "noise",
+    "seed": 20261567,
+    "A_baseline": {
+      "ood_rmse": 0.014902820934683685,
+      "abstain": true,
+      "expression": "u",
+      "size": 1
+    },
+    "B_profundidade": {
+      "ood_rmse": 0.014902820934683685,
+      "abstain": true,
+      "expression": "u",
+      "size": 1
+    },
+    "C_blocos": {
+      "ood_rmse": 0.050474704875379424,
+      "abstain": true,
+      "expression": "sin(exp(inv(tanh(0.5u))))",
+      "size": 6
+    },
+    "D_multiobjetivo": {
+      "ood_rmse": 0.033795155734492315,
+      "abstain": true,
+      "expression": "cos(sq(inv(sq(u))))",
+      "size": 5
+    },
+    "oraculo": {
+      "ood_rmse": 0.006325238832896485,
+      "abstain": true
+    }
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261568,
+    "A_baseline": {
+      "ood_rmse": 0.6572852083761366,
+      "abstain": true,
+      "expression": "cos(u)",
+      "size": 2
+    },
+    "B_profundidade": {
+      "ood_rmse": 0.6572852083761366,
+      "abstain": true,
+      "expression": "cos(u)",
+      "size": 2
+    },
+    "C_blocos": {
+      "ood_rmse": 0.3704230337728884,
+      "abstain": true,
+      "expression": "inv(sqrt(log(log(0.5u))))",
+      "size": 6
+    },
+    "D_multiobjetivo": {
+      "ood_rmse": 0.48694320118057166,
+      "abstain": true,
+      "expression": "sqrt(cos(sq(inv(u))))",
+      "size": 5
+    },
+    "oraculo": {
+      "ood_rmse": 0.03034824653182222,
+      "abstain": true
+    }
+  },
+  {
+    "kind": "constant",
+    "seed": 20261569,
+    "A_baseline": {
+      "ood_rmse": 0.00555001089356381,
+      "abstain": true,
+      "expression": "cos(sq(sq(inv(u))))",
+      "size": 5
+    },
+    "B_profundidade": {
+      "ood_rmse": 0.00555001089356381,
+      "abstain": true,
+      "expression": "cos(sq(sq(inv(u))))",
+      "size": 5
+    },
+    "C_blocos": {
+      "ood_rmse": 0.00555001089356381,
+      "abstain": true,
+      "expression": "cos(sq(sq(inv(1.0u))))",
+      "size": 6
+    },
+    "D_multiobjetivo": {
+      "ood_rmse": 0.00555001089356381,
+      "abstain": true,
+      "expression": "cos(sq(sq(inv(u))))",
+      "size": 5
+    },
+    "oraculo": {
+      "ood_rmse": 0.0002917134758703144,
+      "abstain": true
+    }
+  }
+]
