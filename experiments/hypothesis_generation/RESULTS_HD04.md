@@ -1,0 +1,23 @@
+# HD-04 — resultados (2026-12-24)
+
+Protocolo em `PROTOCOL_HD04.md` (`b82cc83`). 16 casos + 3
+negativos por grupo; abstenção 3/3 em todos.
+
+| grupo | OOD mediano | recuperação | pior caso |
+|---|---|---|---|
+| A aleatória | 0.103 | 2/16 | 0.381 |
+| B uniforme | **0.053** | **5/16** | 0.225 |
+| C divergência | 0.109 | 2/16 | 0.422 |
+
+## Leitura
+
+Experimentos discriminantes entre mecanismos fracos não
+transformaram hipóteses ruins em boas: divergência foi a pior
+estratégia, uniforme a melhor — mesmo padrão do AD-02 sob
+ignorância estrutural. O seletor final escolheu o kernel em
+quase tudo. Conclusão da noite: aquisição inteligente amplifica
+hipóteses boas (AD-01, AD-05) mas não compensa geração
+inadequada (AD-02, HD-04). O gargalo científico é gerar
+hipóteses estruturalmente corretas; candidatos restantes da
+matriz: propositor LLM maior/especializado (mini LLM-SR),
+motor simbólico maduro (PySR), e invariantes aprendidos.
