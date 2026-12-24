@@ -17,6 +17,17 @@ inferência e têm dependências próprias (SciPy, mpmath, Numba).
 - `experiments/physics_emergence/` — emergência de comportamento físico em
   sistemas simples, começando pelo modelo de Ising
   (`experiments/physics_emergence/README.md`).
+- `experiments/blind_discovery/` — descoberta cega com um modelo pequeno
+  (Qwen2.5-0.5B): extrair, conduzir e interpretar.
+- `experiments/symbolic_discovery/` — busca simbólica própria (SR-01 a
+  SR-04).
+- `experiments/active_discovery/` — escolha ativa de experimentos (AD-01 a
+  AD-05).
+- `experiments/hypothesis_generation/` — geração de hipóteses (HD-01 a HD-04)
+  e composição de leis (HG-01 a HG-08b). A linha HG está **encerrada**: ver
+  `docs/relatorio-negativo-hg.md`.
+
+Nas quatro últimas, comece pelos arquivos `PROTOCOL*.md` e `RESULTS*.md`.
 
 ## Como rodar
 

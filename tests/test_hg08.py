@@ -1,4 +1,8 @@
-"""Testes HG: representabilidade e analise versionada."""
+"""Testes HG: sanidade dos geradores e regra de decisao.
+
+Nao testa representabilidade: nada aqui verifica se a gramatica consegue
+expressar cada familia.
+"""
 
 import numpy as np
 

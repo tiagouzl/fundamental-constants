@@ -1,5 +1,8 @@
 # Resumo da noite — programa de descoberta (2026-12-23/24)
 
+> **Nota:** registro anterior à errata do HG-08. A linha HG foi encerrada
+> após o HG-08b; ver `relatorio-negativo-hg.md`.
+
 ## O que foi estabelecido
 
 - Blind Discovery 01-03: Qwen2.5-0.5B nao extrai, nao conduz
