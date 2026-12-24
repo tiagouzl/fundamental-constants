@@ -1,5 +1,13 @@
 # HD-04 — resultados (2026-12-24)
 
+> **Ressalva (2026-12-24):** as estrategias de aquisicao que escolhem
+> pontos (A aleatoria e C divergencia) permitem reobservar pontos ja
+> consultados (como no AD-01; na C, a exclusao so vale dentro de
+> cada lote de 5). A repeticao nao e erro em si, mas o efeito dela
+> nas conclusoes/estrategias nao foi medido; a ablacao post-hoc do
+> AD-01 mostra que parte da vantagem da C pode depender das
+> repeticoes.
+
 Protocolo em `PROTOCOL_HD04.md` (`b82cc83`). 16 casos + 3
 negativos por grupo; abstenção 3/3 em todos.
 

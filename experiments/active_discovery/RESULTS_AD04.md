@@ -1,5 +1,12 @@
 # AD-04 — resultados (2026-12-24)
 
+> **Ressalva (2026-12-24):** as estrategias de aquisicao dos grupos
+> A/C/D/E permitem reobservar pontos ja consultados (como no AD-01;
+> so o B uniforme nao repete). A repeticao nao e erro em si, mas o
+> efeito dela nas conclusoes/estrategias nao foi medido; a ablacao
+> post-hoc do AD-01 mostra que parte da vantagem da C pode depender
+> das repeticoes.
+
 Protocolo em `PROTOCOL_AD04.md` (`70d3d01`). 48 casos positivos
 (4 qualidades × 12) + negativos por grupo; abstenção 60/60.
 

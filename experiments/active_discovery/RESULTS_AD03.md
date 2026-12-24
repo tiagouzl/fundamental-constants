@@ -1,5 +1,12 @@
 # AD-03 — resultados (2026-12-24)
 
+> **Ressalva (2026-12-24):** as estrategias de aquisicao que escolhem
+> pontos (aleatoria, divergencia, informacao) permitem reobservar
+> pontos ja consultados (como no AD-01). A repeticao nao e erro em si,
+> mas o efeito dela nas conclusoes/estrategias nao foi medido; a
+> ablacao post-hoc do AD-01 mostra que parte da vantagem da C pode
+> depender das repeticoes.
+
 Protocolo em `PROTOCOL_AD03.md` (`110fb47`). OOD mediano por
 célula (12 casos), abstenção 48/48 nos negativos.
 
