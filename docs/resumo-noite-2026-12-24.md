@@ -1,7 +1,9 @@
 # Resumo da noite — programa de descoberta (2026-12-23/24)
 
 > **Nota:** registro anterior à errata do HG-08. A linha HG foi encerrada
-> após o HG-08b; ver `relatorio-negativo-hg.md`.
+> após o HG-08b; ver `relatorio-negativo-hg.md`. O AD-02 original tinha
+> C/D inválidos; a reexecução corrigida está em `RESULTS_AD02B.md` e
+> não reproduziu "uniforme vence" na mediana.
 
 ## O que foi estabelecido
 
