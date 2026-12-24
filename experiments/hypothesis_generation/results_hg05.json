@@ -1,0 +1,591 @@
+[
+  {
+    "kind": "lorentziana",
+    "seed": 20261511,
+    "center_true": 0.6820832922007913,
+    "center_inferred": 0.6750000000000002,
+    "transform_true": "quad",
+    "A_verdadeiro_verdadeira": {
+      "ood_rmse": 0.018567468960943533,
+      "abstain": false,
+      "expression": "sin(cos(log(sqrt((x-0.68)^2))))"
+    },
+    "B_inferido_verdadeira": {
+      "ood_rmse": 0.018233422113872362,
+      "abstain": false,
+      "expression": "sin(cos(log(sqrt((x-0.68)^2))))"
+    },
+    "C_verdadeiro_inferida": {
+      "ood_rmse": 0.018567468960943533,
+      "abstain": false,
+      "expression": "sin(cos(log(|x-0.68|)))"
+    },
+    "D_inferido_inferida": {
+      "ood_rmse": 0.018233422113872362,
+      "abstain": false,
+      "expression": "sin(cos(log(|x-0.68|)))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0004930360796582361,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "lorentziana",
+    "seed": 20261512,
+    "center_true": 0.46755312212668626,
+    "center_inferred": 0.4750000000000001,
+    "transform_true": "quad",
+    "A_verdadeiro_verdadeira": {
+      "ood_rmse": 0.029403688123220164,
+      "abstain": false,
+      "expression": "sq(exp(log(log((x-0.47)^2))))"
+    },
+    "B_inferido_verdadeira": {
+      "ood_rmse": 0.030760841400992563,
+      "abstain": false,
+      "expression": "sq(log((x-0.48)^2))"
+    },
+    "C_verdadeiro_inferida": {
+      "ood_rmse": 0.0304461092303651,
+      "abstain": false,
+      "expression": "sq(log((x-0.47)^2))"
+    },
+    "D_inferido_inferida": {
+      "ood_rmse": 0.030760841400992563,
+      "abstain": false,
+      "expression": "sq(log((x-0.48)^2))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0013926344315857231,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "sinc",
+    "seed": 20261513,
+    "center_true": 0.4350929756570372,
+    "center_inferred": 0.42500000000000016,
+    "transform_true": "quad",
+    "A_verdadeiro_verdadeira": {
+      "ood_rmse": 0.046938675253784604,
+      "abstain": false,
+      "expression": "sin(inv(log(exp((x-0.44)^2))))"
+    },
+    "B_inferido_verdadeira": {
+      "ood_rmse": 0.045555364688761486,
+      "abstain": false,
+      "expression": "sin(inv(log(exp((x-0.43)^2))))"
+    },
+    "C_verdadeiro_inferida": {
+      "ood_rmse": 0.0788615957387533,
+      "abstain": false,
+      "expression": "sq(tanh(sin(inv((x-0.44)^2))))"
+    },
+    "D_inferido_inferida": {
+      "ood_rmse": 0.07791190832446414,
+      "abstain": false,
+      "expression": "sq(tanh(sin(inv((x-0.43)^2))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0029442897419007996,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "sinc",
+    "seed": 20261514,
+    "center_true": 0.4234165541348738,
+    "center_inferred": 0.42500000000000016,
+    "transform_true": "quad",
+    "A_verdadeiro_verdadeira": {
+      "ood_rmse": 0.14474654976454557,
+      "abstain": false,
+      "expression": "inv(tanh(sq(exp((x-0.42)^2))))"
+    },
+    "B_inferido_verdadeira": {
+      "ood_rmse": 0.14477192683976006,
+      "abstain": false,
+      "expression": "inv(tanh(sq(exp((x-0.43)^2))))"
+    },
+    "C_verdadeiro_inferida": {
+      "ood_rmse": 0.20579411560875335,
+      "abstain": false,
+      "expression": "cos(log(tanh((x-0.42)^2)))"
+    },
+    "D_inferido_inferida": {
+      "ood_rmse": 0.20591910821052556,
+      "abstain": false,
+      "expression": "cos(log(tanh((x-0.43)^2)))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.001960339811071951,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "logcosh",
+    "seed": 20261515,
+    "center_true": 0.5474284179325332,
+    "center_inferred": 0.5500000000000002,
+    "transform_true": "quad",
+    "A_verdadeiro_verdadeira": {
+      "ood_rmse": 0.0396464743792929,
+      "abstain": false,
+      "expression": "tanh(tanh((x-0.55)^2))"
+    },
+    "B_inferido_verdadeira": {
+      "ood_rmse": 0.04010453133805385,
+      "abstain": false,
+      "expression": "tanh(tanh((x-0.55)^2))"
+    },
+    "C_verdadeiro_inferida": {
+      "ood_rmse": 0.03059652391462353,
+      "abstain": false,
+      "expression": "tanh(sq(sin(|x-0.55|)))"
+    },
+    "D_inferido_inferida": {
+      "ood_rmse": 0.031124093035790508,
+      "abstain": false,
+      "expression": "tanh(sq(sin(|x-0.55|)))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0018410665485336167,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "logcosh",
+    "seed": 20261516,
+    "center_true": 0.3767032951405043,
+    "center_inferred": 0.3750000000000001,
+    "transform_true": "quad",
+    "A_verdadeiro_verdadeira": {
+      "ood_rmse": 0.04881824975622193,
+      "abstain": false,
+      "expression": "tanh((x-0.38)^2)"
+    },
+    "B_inferido_verdadeira": {
+      "ood_rmse": 0.04917385887081174,
+      "abstain": false,
+      "expression": "tanh((x-0.38)^2)"
+    },
+    "C_verdadeiro_inferida": {
+      "ood_rmse": 0.04881824975622193,
+      "abstain": false,
+      "expression": "tanh((x-0.38)^2)"
+    },
+    "D_inferido_inferida": {
+      "ood_rmse": 0.04917385887081174,
+      "abstain": false,
+      "expression": "tanh((x-0.38)^2)"
+    },
+    "oraculo": {
+      "ood_rmse": 0.004251988375296158,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "raiz_quad",
+    "seed": 20261517,
+    "center_true": 0.5717836100690534,
+    "center_inferred": 0.5750000000000002,
+    "transform_true": "quad",
+    "A_verdadeiro_verdadeira": {
+      "ood_rmse": 0.0019208285024821252,
+      "abstain": false,
+      "expression": "sq(exp(sqrt(sin((x-0.57)^2))))"
+    },
+    "B_inferido_verdadeira": {
+      "ood_rmse": 0.0024588939579471606,
+      "abstain": false,
+      "expression": "sq(exp(sqrt(sin((x-0.58)^2))))"
+    },
+    "C_verdadeiro_inferida": {
+      "ood_rmse": 0.02557782730445782,
+      "abstain": false,
+      "expression": "sqrt(exp(exp(|x-0.57|)))"
+    },
+    "D_inferido_inferida": {
+      "ood_rmse": 0.025081071038364502,
+      "abstain": false,
+      "expression": "sqrt(exp(exp(|x-0.58|)))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0029102947108105084,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "raiz_quad",
+    "seed": 20261518,
+    "center_true": 0.3244803577277759,
+    "center_inferred": 0.32500000000000007,
+    "transform_true": "quad",
+    "A_verdadeiro_verdadeira": {
+      "ood_rmse": 0.02667101043619036,
+      "abstain": false,
+      "expression": "(x-0.32)^2"
+    },
+    "B_inferido_verdadeira": {
+      "ood_rmse": 0.026725616898087952,
+      "abstain": false,
+      "expression": "(x-0.33)^2"
+    },
+    "C_verdadeiro_inferida": {
+      "ood_rmse": 0.012707868642992915,
+      "abstain": false,
+      "expression": "cos(|x-0.32|)"
+    },
+    "D_inferido_inferida": {
+      "ood_rmse": 0.012758172449830634,
+      "abstain": false,
+      "expression": "cos(|x-0.33|)"
+    },
+    "oraculo": {
+      "ood_rmse": 0.02367273006794562,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "cos2_amort",
+    "seed": 20261519,
+    "center_true": 0.5,
+    "center_inferred": 0.42500000000000016,
+    "transform_true": "id",
+    "A_verdadeiro_verdadeira": {
+      "ood_rmse": 0.5658958432515724,
+      "abstain": true,
+      "expression": "sqrt(log((x-(x/x))))"
+    },
+    "B_inferido_verdadeira": {
+      "ood_rmse": 0.5658958432515724,
+      "abstain": true,
+      "expression": "sqrt(log((x-(x/x))))"
+    },
+    "C_verdadeiro_inferida": {
+      "ood_rmse": 0.48235534823085313,
+      "abstain": true,
+      "expression": "cos(inv((x-0.50)^2))"
+    },
+    "D_inferido_inferida": {
+      "ood_rmse": 0.1471587490768257,
+      "abstain": false,
+      "expression": "tanh(log(cos(inv((x-0.43)^2))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.09681460940350721,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "cos2_amort",
+    "seed": 20261520,
+    "center_true": 0.5,
+    "center_inferred": 0.7500000000000002,
+    "transform_true": "id",
+    "A_verdadeiro_verdadeira": {
+      "ood_rmse": 0.3201995172807885,
+      "abstain": true,
+      "expression": "sq((log(x)+x))"
+    },
+    "B_inferido_verdadeira": {
+      "ood_rmse": 0.3201995172807885,
+      "abstain": true,
+      "expression": "sq((log(x)+x))"
+    },
+    "C_verdadeiro_inferida": {
+      "ood_rmse": 0.3201995172807885,
+      "abstain": true,
+      "expression": "sq((log(x)+x))"
+    },
+    "D_inferido_inferida": {
+      "ood_rmse": 0.2586133506034988,
+      "abstain": false,
+      "expression": "sin(exp(cos(inv((x-0.75)^2))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.004156319514174249,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "impar_gauss",
+    "seed": 20261521,
+    "center_true": 0.49158516087027293,
+    "center_inferred": 0.8500000000000002,
+    "transform_true": "id",
+    "A_verdadeiro_verdadeira": {
+      "ood_rmse": 0.13173158904341778,
+      "abstain": false,
+      "expression": "tanh(inv(cos(exp(x))))"
+    },
+    "B_inferido_verdadeira": {
+      "ood_rmse": 0.13173158904341778,
+      "abstain": false,
+      "expression": "tanh(inv(cos(exp(x))))"
+    },
+    "C_verdadeiro_inferida": {
+      "ood_rmse": 0.13173158904341778,
+      "abstain": false,
+      "expression": "tanh(inv(cos(exp(x))))"
+    },
+    "D_inferido_inferida": {
+      "ood_rmse": 0.157369587697527,
+      "abstain": false,
+      "expression": "log(log(tanh(exp(|x-0.85|))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0003954070411821757,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "impar_gauss",
+    "seed": 20261522,
+    "center_true": 0.3725656496716487,
+    "center_inferred": 0.9750000000000002,
+    "transform_true": "id",
+    "A_verdadeiro_verdadeira": {
+      "ood_rmse": 0.06572616573844617,
+      "abstain": false,
+      "expression": "cos((exp(x)/(x*x)))"
+    },
+    "B_inferido_verdadeira": {
+      "ood_rmse": 0.06572616573844617,
+      "abstain": false,
+      "expression": "cos((exp(x)/(x*x)))"
+    },
+    "C_verdadeiro_inferida": {
+      "ood_rmse": 0.06572616573844617,
+      "abstain": false,
+      "expression": "cos((exp(x)/(x*x)))"
+    },
+    "D_inferido_inferida": {
+      "ood_rmse": 0.0677854959153661,
+      "abstain": false,
+      "expression": "tanh(inv(((x-0.98)^2-x)))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0009620705892784212,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "adv_cauda_linear",
+    "seed": 20261523,
+    "center_true": 0.38270183008512865,
+    "center_inferred": 0.9750000000000002,
+    "transform_true": "id",
+    "A_verdadeiro_verdadeira": {
+      "ood_rmse": 0.024630149613338755,
+      "abstain": false,
+      "expression": "cos(exp(tanh(sin(x))))"
+    },
+    "B_inferido_verdadeira": {
+      "ood_rmse": 0.024630149613338755,
+      "abstain": false,
+      "expression": "cos(exp(tanh(sin(x))))"
+    },
+    "C_verdadeiro_inferida": {
+      "ood_rmse": 0.024630149613338755,
+      "abstain": false,
+      "expression": "cos(exp(tanh(sin(x))))"
+    },
+    "D_inferido_inferida": {
+      "ood_rmse": 0.0293953815124352,
+      "abstain": false,
+      "expression": "cos(exp(sin(tanh(x))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.007931252907684122,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "adv_cauda_linear",
+    "seed": 20261524,
+    "center_true": 0.37200672951224023,
+    "center_inferred": 0.9750000000000002,
+    "transform_true": "id",
+    "A_verdadeiro_verdadeira": {
+      "ood_rmse": 0.41821474667448466,
+      "abstain": false,
+      "expression": "exp(tanh(cos(exp(x))))"
+    },
+    "B_inferido_verdadeira": {
+      "ood_rmse": 0.41821474667448466,
+      "abstain": false,
+      "expression": "exp(tanh(cos(exp(x))))"
+    },
+    "C_verdadeiro_inferida": {
+      "ood_rmse": 0.21047992531396303,
+      "abstain": false,
+      "expression": "cos(inv(((x-0.37)^2+x)))"
+    },
+    "D_inferido_inferida": {
+      "ood_rmse": 0.05727886725355849,
+      "abstain": false,
+      "expression": "tanh((sin((x-0.98)^2)-x))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.010952516491397116,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "adv_pico_assim",
+    "seed": 20261525,
+    "center_true": 0.3435276212698435,
+    "center_inferred": 0.5000000000000001,
+    "transform_true": "quad",
+    "A_verdadeiro_verdadeira": {
+      "ood_rmse": 0.038688650387183644,
+      "abstain": true,
+      "expression": "inv(sqrt((x-0.34)^2))"
+    },
+    "B_inferido_verdadeira": {
+      "ood_rmse": 0.05575605446171804,
+      "abstain": false,
+      "expression": "sqrt(exp(inv(sqrt((x-0.50)^2))))"
+    },
+    "C_verdadeiro_inferida": {
+      "ood_rmse": 0.025989726059494206,
+      "abstain": false,
+      "expression": "cos(tanh(log((|x-0.34|/x))))"
+    },
+    "D_inferido_inferida": {
+      "ood_rmse": 0.015275817332169005,
+      "abstain": false,
+      "expression": "sin(sqrt(exp(inv(|x-0.50|))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.002279736948093428,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "adv_pico_assim",
+    "seed": 20261526,
+    "center_true": 0.3424280762825276,
+    "center_inferred": 0.4500000000000002,
+    "transform_true": "quad",
+    "A_verdadeiro_verdadeira": {
+      "ood_rmse": 0.06819336244499057,
+      "abstain": false,
+      "expression": "inv(sqrt((x-0.34)^2))"
+    },
+    "B_inferido_verdadeira": {
+      "ood_rmse": 0.042399625617848935,
+      "abstain": false,
+      "expression": "exp(inv(sqrt((x-0.45)^2)))"
+    },
+    "C_verdadeiro_inferida": {
+      "ood_rmse": 0.043221713478875136,
+      "abstain": false,
+      "expression": "sqrt(log(log((|x-0.34|/x))))"
+    },
+    "D_inferido_inferida": {
+      "ood_rmse": 0.042399625617848935,
+      "abstain": false,
+      "expression": "exp(inv(|x-0.45|))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.00037200350170632236,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "noise",
+    "seed": 20261527,
+    "center_true": 0.5,
+    "center_inferred": 0.17500000000000007,
+    "transform_true": "id",
+    "A_verdadeiro_verdadeira": {
+      "ood_rmse": 0.017073891537692974,
+      "abstain": true,
+      "expression": "inv(cos(sq(inv(x))))"
+    },
+    "B_inferido_verdadeira": {
+      "ood_rmse": 0.017073891537692974,
+      "abstain": true,
+      "expression": "inv(cos(sq(inv(x))))"
+    },
+    "C_verdadeiro_inferida": {
+      "ood_rmse": 0.017073891537692974,
+      "abstain": true,
+      "expression": "inv(cos(sq(inv(x))))"
+    },
+    "D_inferido_inferida": {
+      "ood_rmse": 0.017073891537692974,
+      "abstain": true,
+      "expression": "inv(cos(sq(inv(x))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.01373231583889395,
+      "abstain": true
+    }
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261528,
+    "center_true": 0.5,
+    "center_inferred": 0.15000000000000005,
+    "transform_true": "id",
+    "A_verdadeiro_verdadeira": {
+      "ood_rmse": 0.399771175593536,
+      "abstain": true,
+      "expression": "sin(inv(x))"
+    },
+    "B_inferido_verdadeira": {
+      "ood_rmse": 0.399771175593536,
+      "abstain": true,
+      "expression": "sin(inv(x))"
+    },
+    "C_verdadeiro_inferida": {
+      "ood_rmse": 0.399771175593536,
+      "abstain": true,
+      "expression": "sin(inv(x))"
+    },
+    "D_inferido_inferida": {
+      "ood_rmse": 0.399771175593536,
+      "abstain": true,
+      "expression": "sin(inv(x))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0307424564664257,
+      "abstain": true
+    }
+  },
+  {
+    "kind": "constant",
+    "seed": 20261529,
+    "center_true": 0.5,
+    "center_inferred": 0.025000000000000022,
+    "transform_true": "id",
+    "A_verdadeiro_verdadeira": {
+      "ood_rmse": 0.005788799514863109,
+      "abstain": true,
+      "expression": "exp(inv(cos(inv(x))))"
+    },
+    "B_inferido_verdadeira": {
+      "ood_rmse": 0.005788799514863109,
+      "abstain": true,
+      "expression": "exp(inv(cos(inv(x))))"
+    },
+    "C_verdadeiro_inferida": {
+      "ood_rmse": 0.003743948704338469,
+      "abstain": true,
+      "expression": "exp(inv(sqrt(|x-0.50|)))"
+    },
+    "D_inferido_inferida": {
+      "ood_rmse": 0.004500350168333092,
+      "abstain": true,
+      "expression": "sin(sq(inv(log(x))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0007775218736150169,
+      "abstain": true
+    }
+  }
+]
