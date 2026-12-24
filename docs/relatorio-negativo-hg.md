@@ -45,3 +45,12 @@ a degradacao 0.033->0.116 eram em grande parte artefato da
 entrada par. A/B tambem recebiam o centro verdadeiro; o
 kernel nao. Correcao: HG-08b pre-registrado, sementes novas,
 centro inferido, duas transformacoes disponiveis.
+
+HG-08b (`78df7d4`): recuperacao A 17/48, B 20/48, kernel
+2/48; A nao superou B pela regra pre-registrada. Arquitetura
+permanece encerrada. Redacao precisa: o feixe nao demonstrou
+ganho sobre sorteio (discordantes 4 vs 7, McNemar p~0.55);
+a motivacao de extrair estrutura do kernel perde a base
+nestas 12 familias e neste dominio, sem descartar a ideia
+em geral. Licao: teste de representabilidade antes de
+congelar protocolo.
