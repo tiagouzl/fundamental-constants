@@ -1,0 +1,569 @@
+[
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261231,
+    "truth": {
+      "family": "saturacao_oscilacao",
+      "params": [
+        0.9656314199195264,
+        2.0402821551471444,
+        0.23026796281600306,
+        5.055045365411872
+      ]
+    },
+    "sr": {
+      "expression": "(x / ((sin(x) / (-0.567 - (x + (0.926 - sin(sqrtabs((((-0.156 - x) * (sq(x) - (inv(x) - (x - 0.531)))) * ((2.887 + (-4.022 * x)) + cos(x))))))))) - ((-1.113 - x) * sqrtabs(x))))",
+      "size": 42,
+      "train_rmse": 0.021172011530004465,
+      "ood_rmse": 0.35490873294941844,
+      "abstain": false
+    },
+    "aic": {
+      "model": "power_law",
+      "ood_rmse": 0.7757141042889155,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261232,
+    "truth": {
+      "family": "saturacao_oscilacao",
+      "params": [
+        0.9428166885164391,
+        1.68030804845361,
+        0.10120523323434594,
+        6.6218154355840255
+      ]
+    },
+    "sr": {
+      "expression": "((x * sqrtabs(cos(-0.284))) * (cos(sin(x)) + sq(((cos(x) / sin((0.830 + x))) - x))))",
+      "size": 20,
+      "train_rmse": 0.016901971488755798,
+      "ood_rmse": 0.5013885240408184,
+      "abstain": false
+    },
+    "aic": {
+      "model": "power_law",
+      "ood_rmse": 0.24746540196709235,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261233,
+    "truth": {
+      "family": "saturacao_oscilacao",
+      "params": [
+        0.843299722146563,
+        2.4059239297113235,
+        0.19194795162105804,
+        8.987826199558857
+      ]
+    },
+    "sr": {
+      "expression": "sin(sqrtabs((sqrtabs((x + ((x + ((sqrtabs(sqrtabs((x + ((sq(x) + (x - 1.899)) + x)))) * x) - 1.922)) + x))) * x)))",
+      "size": 27,
+      "train_rmse": 0.04774542070145476,
+      "ood_rmse": 0.8168735730789218,
+      "abstain": false
+    },
+    "aic": {
+      "model": "power_law",
+      "ood_rmse": 0.5594326789595555,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261234,
+    "truth": {
+      "family": "gaussiana_linear",
+      "params": [
+        0.5670890514288327,
+        0.6915879215617883,
+        0.1979487534660359,
+        -0.2360635550929019,
+        0.1900751909247351
+      ]
+    },
+    "sr": {
+      "expression": "(((x + (x * x)) - ((((x * ((((x - x) - x) / -0.800) * sin(exp(x)))) / x) - 0.198) * ((x / -1.256) + (0.974 - (x + ((sin(sin((1.356 / x))) / x) * (x * (1.232 * sin(x))))))))) * (1.031 - x))",
+      "size": 50,
+      "train_rmse": 0.016069131775692868,
+      "ood_rmse": 0.2129425305509453,
+      "abstain": false
+    },
+    "aic": {
+      "model": "power_law",
+      "ood_rmse": 0.21203054448593323,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261235,
+    "truth": {
+      "family": "gaussiana_linear",
+      "params": [
+        0.9895322074534757,
+        0.6833731852946234,
+        0.13822637045596695,
+        -0.13365265655023262,
+        0.14290394575321483
+      ]
+    },
+    "sr": {
+      "expression": "sq(sin(((((((x + sin((((-0.057 / (x - x)) - (((x + 0.323) - sq(x)) / ((-0.358 / 1.340) * x))) + sin(x)))) * ((-0.009 - 0.226) - sqrtabs(-0.047))) * (-0.288 - cos(cos(x)))) + x) * x) + x)))",
+      "size": 45,
+      "train_rmse": 0.05632873180372792,
+      "ood_rmse": 0.13130745835663885,
+      "abstain": false
+    },
+    "aic": {
+      "model": "power_law",
+      "ood_rmse": 0.30651117028511343,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261236,
+    "truth": {
+      "family": "gaussiana_linear",
+      "params": [
+        0.8596430153441149,
+        0.32338451978826277,
+        0.13693005016126095,
+        0.05873044872662325,
+        0.3351734809861348
+      ]
+    },
+    "sr": {
+      "expression": "(1.085 * (0.977 * (1.031 * (1.129 * sq(cos(cos(sq((cos((x + cos(cos((0.027 + (x * 0.718)))))) * 1.995)))))))))",
+      "size": 24,
+      "train_rmse": 0.017973557121416475,
+      "ood_rmse": 0.22567654355175185,
+      "abstain": false
+    },
+    "aic": {
+      "model": "power_law",
+      "ood_rmse": 0.2589081878503015,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "racional",
+    "seed": 20261237,
+    "truth": {
+      "family": "racional",
+      "params": [
+        0.6224750923030214,
+        5.354171983889862,
+        0.17376024345979296,
+        0.2720303840990864
+      ]
+    },
+    "sr": {
+      "expression": "cos(sin(sqrtabs(((exp(sin(x)) * sin(x)) + sin(sq(exp((x + -0.938))))))))",
+      "size": 16,
+      "train_rmse": 0.015443862994291948,
+      "ood_rmse": 0.14072269246958083,
+      "abstain": false
+    },
+    "aic": {
+      "model": "power_law",
+      "ood_rmse": 0.07336215282494574,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "racional",
+    "seed": 20261238,
+    "truth": {
+      "family": "racional",
+      "params": [
+        1.12670128462676,
+        5.879691477374012,
+        0.17308918137299734,
+        0.002686061397755457
+      ]
+    },
+    "sr": {
+      "expression": "(1.181 / (exp(x) / cos(sin(sin((x / cos((cos(sq((x * x))) - sin(sq(cos(logabs((x * 0.423)))))))))))))",
+      "size": 24,
+      "train_rmse": 0.0159751547146325,
+      "ood_rmse": 0.341496450652167,
+      "abstain": false
+    },
+    "aic": {
+      "model": "power_law",
+      "ood_rmse": 0.14518258603502596,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "racional",
+    "seed": 20261239,
+    "truth": {
+      "family": "racional",
+      "params": [
+        1.0366256899433781,
+        6.884568251701223,
+        -0.16684725794338018,
+        0.03154143417804368
+      ]
+    },
+    "sr": {
+      "expression": "(sq((x + -1.116)) * cos((cos(cos(x)) - (sqrtabs(x) - x))))",
+      "size": 14,
+      "train_rmse": 0.015389895688462442,
+      "ood_rmse": 0.5402204476662346,
+      "abstain": false
+    },
+    "aic": {
+      "model": "power_law",
+      "ood_rmse": 0.2062698945868312,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261240,
+    "truth": {
+      "family": "log_seno",
+      "params": [
+        0.7460818755077837,
+        2.8800137096840395,
+        0.11908325773605535,
+        3.9637278126690116,
+        0.9472625946600884
+      ]
+    },
+    "sr": {
+      "expression": "sqrtabs(sin(sin(x)))",
+      "size": 4,
+      "train_rmse": 0.020877210040656603,
+      "ood_rmse": 0.11462339915205956,
+      "abstain": false
+    },
+    "aic": {
+      "model": "power_law",
+      "ood_rmse": 0.43220758143786936,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261241,
+    "truth": {
+      "family": "log_seno",
+      "params": [
+        0.4240641069933521,
+        4.783834983081453,
+        0.227457873616011,
+        7.501694812162505,
+        2.695337684246798
+      ]
+    },
+    "sr": {
+      "expression": "sin(sin(((x * sqrtabs((-1.366 * sin((sin(sin(((x * -0.722) * exp(x)))) * (exp(x) * x)))))) * exp(sin(x)))))",
+      "size": 25,
+      "train_rmse": 0.038845196440424126,
+      "ood_rmse": 0.5562110978209772,
+      "abstain": false
+    },
+    "aic": {
+      "model": "power_law",
+      "ood_rmse": 0.5155902965762378,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261242,
+    "truth": {
+      "family": "log_seno",
+      "params": [
+        0.7782838261274564,
+        5.725459242640423,
+        0.2624858068136295,
+        4.832806873634889,
+        0.37947119418178343
+      ]
+    },
+    "sr": {
+      "expression": "((x - (((x - 0.725) - (cos((x - (sqrtabs((x - cos(x))) * x))) - -0.004)) * cos((x + x)))) / inv((sqrtabs((exp(-1.276) * (x * 1.790))) + x)))",
+      "size": 34,
+      "train_rmse": 0.017801274007116896,
+      "ood_rmse": 0.18333699118281574,
+      "abstain": false
+    },
+    "aic": {
+      "model": "power_law",
+      "ood_rmse": 1.594696899984007,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261243,
+    "truth": {
+      "family": "potencia_frac_max",
+      "params": [
+        0.9096065837721093,
+        0.5013955124114607,
+        0.6400265036167008
+      ]
+    },
+    "sr": {
+      "expression": "cos(sin(sin(exp(sin((0.936 + x))))))",
+      "size": 8,
+      "train_rmse": 0.013207623454703782,
+      "ood_rmse": 0.07746719578728542,
+      "abstain": false
+    },
+    "aic": {
+      "model": "power_law",
+      "ood_rmse": 0.008470030424033463,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261244,
+    "truth": {
+      "family": "potencia_frac_max",
+      "params": [
+        0.9270214479871924,
+        0.792428435393381,
+        0.5198018145574937
+      ]
+    },
+    "sr": {
+      "expression": "sqrtabs(cos(cos(cos(((sqrtabs(1.109) - x) - x)))))",
+      "size": 10,
+      "train_rmse": 0.012840791221664564,
+      "ood_rmse": 0.14281705945374212,
+      "abstain": false
+    },
+    "aic": {
+      "model": "power_law",
+      "ood_rmse": 0.0518586554587124,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261245,
+    "truth": {
+      "family": "potencia_frac_max",
+      "params": [
+        1.0107032894947638,
+        1.0631863669982926,
+        0.62068380488869
+      ]
+    },
+    "sr": {
+      "expression": "cos(((inv((1.124 + x)) - x) / sqrtabs((1.187 + x))))",
+      "size": 12,
+      "train_rmse": 0.015699029263795773,
+      "ood_rmse": 0.11467236833423254,
+      "abstain": false
+    },
+    "aic": {
+      "model": "power_law",
+      "ood_rmse": 0.009480126471097503,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261246,
+    "truth": {
+      "family": "exp_dupla",
+      "params": [
+        0.5124005608445639,
+        2.187495853447289,
+        0.3322468267592245,
+        3.6937288202852545
+      ]
+    },
+    "sr": {
+      "expression": "(sin(cos((sq(x) * x))) / (sqrtabs((x * (cos(x) * -0.223))) - -1.540))",
+      "size": 16,
+      "train_rmse": 0.0157877504639794,
+      "ood_rmse": 0.2764647597685028,
+      "abstain": false
+    },
+    "aic": {
+      "model": "power_law",
+      "ood_rmse": 0.2260457166125822,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261247,
+    "truth": {
+      "family": "exp_dupla",
+      "params": [
+        0.8704847780982367,
+        1.4512145828781071,
+        0.32920504748203766,
+        8.927850228363566
+      ]
+    },
+    "sr": {
+      "expression": "((cos(((sin((logabs(x) + x)) + ((x - sin(0.731)) * exp(1.589))) * x)) - -2.911) / (4.361 + ((x / (x - -0.181)) + sqrtabs(cos(exp((0.463 - x)))))))",
+      "size": 33,
+      "train_rmse": 0.010516802261992584,
+      "ood_rmse": 0.7164219933575183,
+      "abstain": false
+    },
+    "aic": {
+      "model": "linear",
+      "ood_rmse": 0.24045564282345988,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261248,
+    "truth": {
+      "family": "exp_dupla",
+      "params": [
+        0.5226677415315302,
+        1.0176710103012319,
+        0.40296945186122635,
+        8.048481157074638
+      ]
+    },
+    "sr": {
+      "expression": "cos(cos(((x + (x / -0.464)) + (sqrtabs((((((exp(-0.319) * 0.551) / sq(cos(x))) / sin((exp(cos(1.317)) + x))) + x) - exp(0.228))) * x))))",
+      "size": 31,
+      "train_rmse": 0.04881133703769291,
+      "ood_rmse": 0.3957252251184242,
+      "abstain": true
+    },
+    "aic": {
+      "model": "power_law",
+      "ood_rmse": 0.2182839707607672,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "noise",
+    "seed": 20261249,
+    "truth": {
+      "family": "noise"
+    },
+    "sr": {
+      "expression": "0.507",
+      "size": 1,
+      "train_rmse": 0.046487824109117185,
+      "ood_rmse": 0.007166274256291349,
+      "abstain": true
+    },
+    "aic": {
+      "model": "power_law",
+      "ood_rmse": 0.046612135644544236,
+      "abstain": true
+    }
+  },
+  {
+    "kind": "noise",
+    "seed": 20261250,
+    "truth": {
+      "family": "noise"
+    },
+    "sr": {
+      "expression": "0.504",
+      "size": 1,
+      "train_rmse": 0.043749318962345345,
+      "ood_rmse": 0.004171862956503181,
+      "abstain": true
+    },
+    "aic": {
+      "model": "constant",
+      "ood_rmse": 0.0041999999999999815,
+      "abstain": true
+    }
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261251,
+    "truth": {
+      "family": "shuffled"
+    },
+    "sr": {
+      "expression": "sqrtabs((sqrtabs(cos((((x / (x - x)) + 0.473) - logabs((((-0.417 * (0.411 / x)) / ((sqrtabs((-1.079 + sqrtabs(((sqrtabs(((inv(x) - (x + (((x - x) + (x * x)) + (sqrtabs(sin(x)) + x)))) + -1.594)) - ((-0.391 * -0.745) - (x - ((sqrtabs(-1.453) - sq(sin(-1.038))) / ((x * -1.132) + sq(inv(x))))))) - (x / sq(x)))))) + -1.651) - (0.474 / x))) - x))))) / (-0.467 - exp((((((-0.737 * 0.014) + sq(((x - 0.784) * (x + exp(x))))) + -1.249) + (((sq(x) * ((sq(x) * sq(sin(((0.271 * x) - (x / 1.097))))) * (inv((logabs(sq(((x + x) - x))) + cos(((1.627 / (x + -1.175)) / ((1.774 - -1.753) * (x + x)))))) + (sq(x) + (x * x))))) / (((((-1.765 / x) + exp(x)) + x) / x) - sqrtabs(-1.340))) + -1.615)) * ((x / -1.039) * x))))))",
+      "size": 165,
+      "train_rmse": 0.4157188712766428,
+      "ood_rmse": 0.44591322542437883,
+      "abstain": true
+    },
+    "aic": {
+      "model": "constant",
+      "ood_rmse": 0.00020644165498651115,
+      "abstain": true
+    }
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261252,
+    "truth": {
+      "family": "shuffled"
+    },
+    "sr": {
+      "expression": "(cos(((inv(exp(sin((sin((sqrtabs(sqrtabs((0.744 - (x * sqrtabs(sqrtabs((x + sq(1.216)))))))) * cos(((x - (0.919 - x)) * ((x * x) + (x + x)))))) + ((-1.755 - x) * (x + inv(sin(x)))))))) * sqrtabs((inv(((-0.186 / 1.802) + (cos(inv(sin(x))) + sin((x + (x - x)))))) / cos(logabs(x))))) * (inv((0.970 / x)) * sin(inv((((x / 0.353) + sin(exp((exp(0.754) / 1.386)))) - 1.471)))))) * sqrtabs((x - sqrtabs(sqrtabs((cos((inv(x) / ((-0.684 / -0.792) - cos(x)))) * sqrtabs((x + (((((sq(((x + sin(sqrtabs(sin(sq((1.662 - (exp(exp(sin(x))) / inv((0.108 - x))))))))) * (x / cos((sqrtabs((sqrtabs(cos(-1.357)) - cos(cos(0.755)))) / x))))) + (sin(x) / cos(x))) + (x * 0.621)) / (-1.576 + (x / 0.098))) / x) / (1.681 / (sin((x * x)) / x)))))))))))",
+      "size": 163,
+      "train_rmse": 0.3763920193020591,
+      "ood_rmse": 0.3707379340280741,
+      "abstain": true
+    },
+    "aic": {
+      "model": "linear",
+      "ood_rmse": 0.24608620547138774,
+      "abstain": true
+    }
+  },
+  {
+    "kind": "constant",
+    "seed": 20261253,
+    "truth": {
+      "family": "constant"
+    },
+    "sr": {
+      "expression": "0.698",
+      "size": 1,
+      "train_rmse": 0.0109036688123446,
+      "ood_rmse": 0.0021454315659616974,
+      "abstain": true
+    },
+    "aic": {
+      "model": "constant",
+      "ood_rmse": 0.0020999999999999908,
+      "abstain": true
+    }
+  },
+  {
+    "kind": "constant",
+    "seed": 20261254,
+    "truth": {
+      "family": "constant"
+    },
+    "sr": {
+      "expression": "0.701",
+      "size": 1,
+      "train_rmse": 0.009551003570248948,
+      "ood_rmse": 0.0011114190583753072,
+      "abstain": true
+    },
+    "aic": {
+      "model": "linear",
+      "ood_rmse": 0.004014319701601592,
+      "abstain": true
+    }
+  }
+]
