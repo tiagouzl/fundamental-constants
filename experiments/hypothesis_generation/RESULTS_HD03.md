@@ -1,5 +1,13 @@
 # HD-03 — resultados (2026-12-24)
 
+> **Ressalva (2026-12-24):** o mecanismo B (busca simbolica) rodou
+> com um `simplify_strong` defeituoso, que podia quebrar ou alterar
+> expressoes durante a busca. O numero de B descreve a expressao
+> final avaliada, mas a busca pode ter sido desviada; reexecucao
+> nao foi medida. Os mecanismos A/C/D e a escolha de E (A, C ou D)
+> nao passam pelo motor simbolico e nao sao afetados. Corrigido em
+> `sr03.py`/`sr04.py` (`1920b3e`).
+
 Protocolo em `PROTOCOL_HD03.md` (`40897b9`). 16 casos fora do
 repertório + 3 negativos, sementes novas; abstenção 3/3.
 

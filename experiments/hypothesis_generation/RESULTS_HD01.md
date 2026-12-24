@@ -1,5 +1,12 @@
 # HD-01 — resultados (2026-12-24)
 
+> **Ressalva (2026-12-24):** os mecanismos B (busca simbolica) e D
+> (hibrido, media de A+B+C) rodaram com um `simplify_strong`
+> defeituoso, que podia quebrar ou alterar expressoes durante a
+> busca. Os numeros de B/D descrevem as expressoes finais avaliadas,
+> mas a busca pode ter sido desviada; reexecucao nao foi medida.
+> Corrigido em `sr03.py`/`sr04.py` (`1920b3e`).
+
 Protocolo em `PROTOCOL_HD01.md` (`bf41d04`). 12 casos de famílias
 inéditas + 3 negativos; abstenção 3/3 em todos os mecanismos.
 

@@ -1,5 +1,13 @@
 # SR-04 — resultados (2026-12-23)
 
+> **Ressalva (2026-12-24):** todos os grupos (B-E) rodaram com um
+> `simplify_strong` defeituoso, que podia quebrar ou alterar
+> expressoes durante a busca simbolica. Os numeros gravados
+> descrevem as expressoes finais avaliadas, mas a busca pode ter
+> sido desviada; reexecucao nao foi medida. O baseline A (E do
+> SR-03) sofre a mesma ressalva. Corrigido em `sr03.py`/`sr04.py`
+> (`1920b3e`).
+
 Protocolo em `PROTOCOL_SR04.md` (`0b0849c`). A = SR-03 E.
 Dados em `results_sr04.json`.
 

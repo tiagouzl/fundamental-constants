@@ -1,5 +1,12 @@
 # SR-03 — resultados (2026-12-23)
 
+> **Ressalva (2026-12-24):** o grupo E rodou com um `simplify_strong`
+> defeituoso, que podia quebrar ou alterar expressoes durante a busca
+> simbolica. Os numeros gravados descrevem as expressoes finais
+> avaliadas, mas a busca pode ter sido desviada; reexecucao nao foi
+> medida. Grupos B-D nao usaram simplificacao forte e nao sao
+> afetados. Corrigido em `sr03.py`/`sr04.py` (`1920b3e`).
+
 Protocolo em `PROTOCOL_SR03.md` (`127f51d`). A = SR-02.
 Dados em `results_sr03.json` (B–E).
 
