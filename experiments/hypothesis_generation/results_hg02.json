@@ -1,0 +1,534 @@
+[
+  {
+    "kind": "lorentziana",
+    "seed": 20261451,
+    "A_simetria": {
+      "ood_rmse": 0.05539417693474018,
+      "abstain": false,
+      "expression": "inv(((x-0.5)^2/|x-1.0|))"
+    },
+    "B_dimensional": {
+      "ood_rmse": 0.4598093094914991,
+      "abstain": false,
+      "expression": "log(log(log((x/1.3))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.4198949067413061,
+      "abstain": false,
+      "expression": "sq(sq(sin(exp(x))))"
+    },
+    "D_gramatica": {
+      "ood_rmse": 0.4198949067413061,
+      "abstain": false,
+      "expression": "sq(sq(sin(exp(x))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0011161217511480635,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "lorentziana",
+    "seed": 20261452,
+    "A_simetria": {
+      "ood_rmse": 0.0887317837506911,
+      "abstain": false,
+      "expression": "inv((|x-0.5|+(x-1.0)^2))"
+    },
+    "B_dimensional": {
+      "ood_rmse": 0.14690589118163633,
+      "abstain": true,
+      "expression": "(log((x/1.3))*(x/1.3))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.30172010107740604,
+      "abstain": false,
+      "expression": "cos(sq((sqrt(x)*cos(x))))"
+    },
+    "D_gramatica": {
+      "ood_rmse": 0.30172010107740604,
+      "abstain": false,
+      "expression": "cos(sq((cos(x)*sqrt(x))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.003156518195114286,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "sinc",
+    "seed": 20261453,
+    "A_simetria": {
+      "ood_rmse": 0.24633598962796793,
+      "abstain": false,
+      "expression": "inv(((x-0.5)^2/|x-1.0|))"
+    },
+    "B_dimensional": {
+      "ood_rmse": 0.5491449555383832,
+      "abstain": false,
+      "expression": "log(log(log((x/1.3))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.3295147604135077,
+      "abstain": false,
+      "expression": "cos(sq(sin(exp(x))))"
+    },
+    "D_gramatica": {
+      "ood_rmse": 0.7711023690517892,
+      "abstain": false,
+      "expression": "sq(sq(sin(exp(x))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.006561549372496817,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "sinc",
+    "seed": 20261454,
+    "A_simetria": {
+      "ood_rmse": 0.73824512825628,
+      "abstain": false,
+      "expression": "(log(|x-0.5|)*(x-0.5)^2)"
+    },
+    "B_dimensional": {
+      "ood_rmse": 0.3476200965776125,
+      "abstain": false,
+      "expression": "log(log(log((x/1.3))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.1443687536793382,
+      "abstain": false,
+      "expression": "tanh(log((inv(x)-exp(x))))"
+    },
+    "D_gramatica": {
+      "ood_rmse": 0.38788392697211715,
+      "abstain": false,
+      "expression": "sin(exp(sin(exp(x))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0038785806354686403,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "logcosh",
+    "seed": 20261455,
+    "A_simetria": {
+      "ood_rmse": 0.02093367231609894,
+      "abstain": false,
+      "expression": "log(((x-0.0)^2+|x-1.0|))"
+    },
+    "B_dimensional": {
+      "ood_rmse": 0.2704023868521669,
+      "abstain": false,
+      "expression": "exp(log(log(log((x/1.3)))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.027247201317515967,
+      "abstain": false,
+      "expression": "tanh(((x*x)-tanh(x)))"
+    },
+    "D_gramatica": {
+      "ood_rmse": 0.027247201317515967,
+      "abstain": false,
+      "expression": "tanh(((x*x)-tanh(x)))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.00933967255056493,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "logcosh",
+    "seed": 20261456,
+    "A_simetria": {
+      "ood_rmse": 0.018406654715821508,
+      "abstain": false,
+      "expression": "exp(cos(|x-0.5|))"
+    },
+    "B_dimensional": {
+      "ood_rmse": 0.12792756473721792,
+      "abstain": false,
+      "expression": "(log((x/1.3))*tanh((x/1.3)))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.048438055627593304,
+      "abstain": false,
+      "expression": "tanh((sq(x)-x))"
+    },
+    "D_gramatica": {
+      "ood_rmse": 0.04384536832883794,
+      "abstain": false,
+      "expression": "((x*x)-x)"
+    },
+    "oraculo": {
+      "ood_rmse": 0.008633915871215345,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "raiz_quad",
+    "seed": 20261457,
+    "A_simetria": {
+      "ood_rmse": 0.06261894764690404,
+      "abstain": false,
+      "expression": "log(((x-0.5)^2*|x-1.0|))"
+    },
+    "B_dimensional": {
+      "ood_rmse": 0.06739603940070542,
+      "abstain": false,
+      "expression": "((x/1.3)*log((x/1.3)))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.04781934980087042,
+      "abstain": false,
+      "expression": "cos(sin((x+1)))"
+    },
+    "D_gramatica": {
+      "ood_rmse": 0.08198579796114916,
+      "abstain": false,
+      "expression": "sin((x+1))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.018689646306919005,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "raiz_quad",
+    "seed": 20261458,
+    "A_simetria": {
+      "ood_rmse": 0.09318332320030995,
+      "abstain": false,
+      "expression": "inv(((x-0.0)^2+|x-1.0|))"
+    },
+    "B_dimensional": {
+      "ood_rmse": 0.5355266802962921,
+      "abstain": false,
+      "expression": "exp(log(log(log((x/1.3)))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.059977899412551466,
+      "abstain": false,
+      "expression": "tanh(((x*x)-tanh(x)))"
+    },
+    "D_gramatica": {
+      "ood_rmse": 0.059977899412551466,
+      "abstain": false,
+      "expression": "tanh(((x*x)-tanh(x)))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0014466720309100915,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "cos2_amort",
+    "seed": 20261459,
+    "A_simetria": {
+      "ood_rmse": 0.7461225278083214,
+      "abstain": true,
+      "expression": "(|x-0.0|*(x-1.0)^2)"
+    },
+    "B_dimensional": {
+      "ood_rmse": 0.21275010886461163,
+      "abstain": true,
+      "expression": "log(log(log(inv((x/1.3)))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.19045978492533341,
+      "abstain": true,
+      "expression": "sq(exp((sqrt(x)/sq(x))))"
+    },
+    "D_gramatica": {
+      "ood_rmse": 0.2162747430838825,
+      "abstain": true,
+      "expression": "sin((log(x)*log(x)))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0070435508322133,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "cos2_amort",
+    "seed": 20261460,
+    "A_simetria": {
+      "ood_rmse": 0.346752735624741,
+      "abstain": false,
+      "expression": "exp(inv((|x-0.0|*|x-1.0|)))"
+    },
+    "B_dimensional": {
+      "ood_rmse": 0.21700671510569047,
+      "abstain": true,
+      "expression": "exp(inv(log(exp((x/1.3)))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.21857405523274126,
+      "abstain": false,
+      "expression": "sqrt(cos((log(x)-sqrt(x))))"
+    },
+    "D_gramatica": {
+      "ood_rmse": 0.3643735280298119,
+      "abstain": true,
+      "expression": "sin((log(x)-(x-1)))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.002118614932898827,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "impar_gauss",
+    "seed": 20261461,
+    "A_simetria": {
+      "ood_rmse": 0.07115613927280152,
+      "abstain": false,
+      "expression": "exp(sin(inv((x-0.0)^2)))"
+    },
+    "B_dimensional": {
+      "ood_rmse": 0.1600911774348013,
+      "abstain": false,
+      "expression": "exp(sqrt(log(log((x/1.3)))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.07115613927280152,
+      "abstain": false,
+      "expression": "exp(sin(inv((x*x))))"
+    },
+    "D_gramatica": {
+      "ood_rmse": 0.07115613927280152,
+      "abstain": false,
+      "expression": "exp(sin(inv((x*x))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0014224947955460787,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "impar_gauss",
+    "seed": 20261462,
+    "A_simetria": {
+      "ood_rmse": 0.08263569495956102,
+      "abstain": false,
+      "expression": "log(tanh((|x-0.5|/|x-1.0|)))"
+    },
+    "B_dimensional": {
+      "ood_rmse": 0.13075931562509557,
+      "abstain": false,
+      "expression": "log(tanh(log(log((x/1.3)))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.07053715840471717,
+      "abstain": false,
+      "expression": "exp(cos(log(log(x))))"
+    },
+    "D_gramatica": {
+      "ood_rmse": 0.14086973111112147,
+      "abstain": false,
+      "expression": "sin(exp(sin(exp(x))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.1390642950311158,
+      "abstain": true
+    }
+  },
+  {
+    "kind": "adv_cauda_linear",
+    "seed": 20261463,
+    "A_simetria": {
+      "ood_rmse": 0.08967559584524949,
+      "abstain": false,
+      "expression": "tanh((sin((x-1.0)^2)-x))"
+    },
+    "B_dimensional": {
+      "ood_rmse": 0.0626045469671101,
+      "abstain": false,
+      "expression": "tanh(((x/1.3)*exp((x/1.3))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.4624029498992731,
+      "abstain": false,
+      "expression": "exp(tanh(cos(exp(x))))"
+    },
+    "D_gramatica": {
+      "ood_rmse": 0.4624029498992731,
+      "abstain": false,
+      "expression": "exp(tanh(cos(exp(x))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.004634551371626303,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "adv_cauda_linear",
+    "seed": 20261464,
+    "A_simetria": {
+      "ood_rmse": 0.09372668486025666,
+      "abstain": false,
+      "expression": "sin((tanh((x-1.0)^2)-x))"
+    },
+    "B_dimensional": {
+      "ood_rmse": 0.06583809313027639,
+      "abstain": false,
+      "expression": "tanh(((x/1.3)*exp((x/1.3))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.01557154231297612,
+      "abstain": false,
+      "expression": "cos(exp(tanh(tanh(x))))"
+    },
+    "D_gramatica": {
+      "ood_rmse": 0.01557154231297612,
+      "abstain": false,
+      "expression": "cos(exp(tanh(tanh(x))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0027489397582540435,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "adv_pico_assim",
+    "seed": 20261465,
+    "A_simetria": {
+      "ood_rmse": 0.012299494776048163,
+      "abstain": false,
+      "expression": "exp(inv(|x-0.5|))"
+    },
+    "B_dimensional": {
+      "ood_rmse": 0.37998176752707524,
+      "abstain": true,
+      "expression": "log(log(log((x/1.3))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.09925146029580781,
+      "abstain": false,
+      "expression": "exp(exp((x/(x*x))))"
+    },
+    "D_gramatica": {
+      "ood_rmse": 0.09925146029580781,
+      "abstain": false,
+      "expression": "exp(exp((x/(x*x))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.004846822517051803,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "adv_pico_assim",
+    "seed": 20261466,
+    "A_simetria": {
+      "ood_rmse": 0.0054734749174562706,
+      "abstain": false,
+      "expression": "sin(sqrt(exp(inv(|x-0.5|))))"
+    },
+    "B_dimensional": {
+      "ood_rmse": 0.5547450994206977,
+      "abstain": false,
+      "expression": "log(log(log((x/1.3))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.4436381234648424,
+      "abstain": false,
+      "expression": "inv((sq(x)-(x-1)))"
+    },
+    "D_gramatica": {
+      "ood_rmse": 0.5650838186800555,
+      "abstain": false,
+      "expression": "sq(sq((x/sq(x))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.002341366404225787,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "noise",
+    "seed": 20261467,
+    "A_simetria": {
+      "ood_rmse": 0.026695864723151073,
+      "abstain": true,
+      "expression": "exp(inv(log((x/|x-0.5|))))"
+    },
+    "B_dimensional": {
+      "ood_rmse": 0.011358399785634455,
+      "abstain": true,
+      "expression": "(x/1.3)"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.013238608556804273,
+      "abstain": true,
+      "expression": "cos(sin(exp(exp(x))))"
+    },
+    "D_gramatica": {
+      "ood_rmse": 0.011358399785634502,
+      "abstain": true,
+      "expression": "x"
+    },
+    "oraculo": {
+      "ood_rmse": 0.002882859526875614,
+      "abstain": true
+    }
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261468,
+    "A_simetria": {
+      "ood_rmse": 4.808691129895106,
+      "abstain": true,
+      "expression": "sq(sq(sq((x*|x-1.0|))))"
+    },
+    "B_dimensional": {
+      "ood_rmse": 0.8754126234981322,
+      "abstain": true,
+      "expression": "tanh(inv(log((x/1.3))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.5402501518330394,
+      "abstain": true,
+      "expression": "cos(sq(exp(inv(x))))"
+    },
+    "D_gramatica": {
+      "ood_rmse": 0.04195282491612395,
+      "abstain": true,
+      "expression": "x"
+    },
+    "oraculo": {
+      "ood_rmse": 0.031189844909402242,
+      "abstain": true
+    }
+  },
+  {
+    "kind": "constant",
+    "seed": 20261469,
+    "A_simetria": {
+      "ood_rmse": 0.0014224697751648839,
+      "abstain": true,
+      "expression": "sq(cos(inv(log(x))))"
+    },
+    "B_dimensional": {
+      "ood_rmse": 0.0037712220785139656,
+      "abstain": true,
+      "expression": "log((x/1.3))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.0014224697751648839,
+      "abstain": true,
+      "expression": "sq(cos(inv(log(x))))"
+    },
+    "D_gramatica": {
+      "ood_rmse": 0.004233434707617181,
+      "abstain": true,
+      "expression": "x"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0011098269379994363,
+      "abstain": true
+    }
+  }
+]
