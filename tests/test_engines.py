@@ -3,7 +3,7 @@
 import numpy as np
 import pytest
 
-from experiments.active_discovery import ad02b
+from experiments.active_discovery import ad02, ad02b
 from experiments.symbolic_discovery import sr03, sr04
 
 X = ("x",)
@@ -46,6 +46,14 @@ def test_simplify_strong_binary_extra_children_matches_evaluator(engine):
     simplified = engine.simplify_strong(tree)
     np.testing.assert_allclose(
         engine.evaluate_tree(simplified, x), engine.evaluate_tree(tree, x))
+
+
+def test_ad02b_family_definitions_are_local():
+    assert ad02b.NEW_FAMILIES is not ad02.NEW_FAMILIES
+    assert ad02b.SR_FLAGS is not ad02.SR_FLAGS
+    assert ad02b.sample_new_params is not ad02.sample_new_params
+    assert tuple(ad02b.NEW_FAMILIES) == tuple(ad02.NEW_FAMILIES)
+    assert ad02b.SR_FLAGS == ad02.SR_FLAGS
 
 
 def test_ad02b_refits_with_real_observations(monkeypatch):

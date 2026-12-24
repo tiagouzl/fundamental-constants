@@ -8,17 +8,40 @@ from pathlib import Path
 import numpy as np
 
 from experiments.active_discovery.ad01 import choose, fit_models
-from experiments.active_discovery.ad02 import (
-    NEW_FAMILIES,
-    SR_FLAGS,
-    sample_new_params,
-)
 from experiments.symbolic_discovery.sr03 import (
     evaluate_tree,
     symbolic_regression,
     to_string,
     tree_size,
 )
+
+# Copiado de ad02.py para congelar o protocolo AD-02b.
+NEW_FAMILIES = {
+    "tanh_sat": lambda x, p: p[0] * np.tanh(p[1] * (x - p[2])) + p[3],
+    "raiz_linear": lambda x, p: p[0] * np.sqrt(np.abs(x - p[1])) + p[2] * x + p[3],
+    "cubico": lambda x, p: p[0] * x**3 + p[1] * x**2 + p[2] * x + p[3],
+    "exp_osc": lambda x, p: p[0] * np.exp(-p[1] * x) * np.sin(p[2] * x + p[3]) + p[4],
+    "logistica": lambda x, p: p[0] / (1 + np.exp(-p[1] * (x - p[2]))) + p[3],
+    "xlog": lambda x, p: p[0] * (x + p[1]) * np.log(np.abs(x + p[1]) + 0.05) + p[2],
+}
+
+
+def sample_new_params(rng, family):
+    if family == "tanh_sat":
+        return [rng.uniform(0.4, 0.8), rng.uniform(2, 5), rng.uniform(0.3, 0.7), rng.uniform(0.3, 0.6)]
+    if family == "raiz_linear":
+        return [rng.uniform(0.5, 1.0), rng.uniform(-0.2, 0.2), rng.uniform(-0.4, 0.4), rng.uniform(0, 0.3)]
+    if family == "cubico":
+        return [rng.uniform(-1.5, 1.5), rng.uniform(-1, 1), rng.uniform(-0.5, 0.5), rng.uniform(0.2, 0.6)]
+    if family == "exp_osc":
+        return [rng.uniform(0.5, 1.0), rng.uniform(0.5, 2), rng.uniform(4, 9),
+                rng.uniform(0, 3), rng.uniform(0.3, 0.6)]
+    if family == "logistica":
+        return [rng.uniform(0.6, 1.1), rng.uniform(4, 10), rng.uniform(0.3, 0.7), rng.uniform(0, 0.3)]
+    return [rng.uniform(0.5, 1.0), rng.uniform(0.3, 0.8), rng.uniform(0.2, 0.5)]
+
+
+SR_FLAGS = {"const_opt_every": 1, "diversity": True, "strong_simplify": True}
 
 
 def acquire_batch(group, x, y, candidates, rng, observe, batch=5):
