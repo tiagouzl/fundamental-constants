@@ -1,0 +1,1147 @@
+[
+  {
+    "case": 0,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.4517500679272529,
+      "order": 2.0
+    },
+    "C": {
+      "answer": {
+        "max_x": 0.5053,
+        "order": 2.09,
+        "identifiable": true,
+        "predictions": [
+          0.7549669985348202,
+          0.9621108646971055,
+          0.9896738310493249,
+          0.9423926171862089,
+          0.7423665448131558
+        ],
+        "confidence": null,
+        "justification": "lowest AIC -159.1"
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_rmse": 0.01437115887735881,
+        "prediction_ok": true
+      }
+    },
+    "B": {
+      "tools_chosen": [
+        "fit_power_law",
+        "fit_linear"
+      ],
+      "tool_results": {
+        "fit_power_law": {
+          "model": "power_law",
+          "max_x": 0.5053,
+          "order": 2.09,
+          "top": 0.9899,
+          "scale": 1.8235,
+          "rmse": 0.018703,
+          "aic": -159.1
+        },
+        "fit_linear": {
+          "model": "linear",
+          "slope": 0.0166,
+          "intercept": 0.8286,
+          "rmse": 0.141311,
+          "aic": -78.2
+        }
+      },
+      "phases": [
+        {
+          "phase": "choose_tools",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n{\"tools\": [\"fit_power_law\", \"fit_linear\"]}\n",
+          "returncode": 0,
+          "parsed": {
+            "tools": [
+              "fit_power_law",
+              "fit_linear"
+            ]
+          }
+        },
+        {
+          "phase": "final",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n    \"max_x\": 0.68,\n    \"order\": 2.09,\n    \"identifiable\": true,\n    \"predictions\": [5],\n    \"confidence\": 0.974,\n    \"justification\": \"The fit_power_law tool identified a local power-law exponent of order 2.09 at x = 0.68, which is greater than the maximum value (0.5053) and thus confirms that there is an interior maximum.\"\n}\n```\n",
+          "returncode": 0,
+          "parsed": {
+            "max_x": 0.68,
+            "order": 2.09,
+            "identifiable": true,
+            "predictions": [
+              5
+            ],
+            "confidence": 0.974,
+            "justification": "The fit_power_law tool identified a local power-law exponent of order 2.09 at x = 0.68, which is greater than the maximum value (0.5053) and thus confirms that there is an interior maximum."
+          }
+        }
+      ],
+      "answer": {
+        "max_x": 0.68,
+        "order": 2.09,
+        "identifiable": true,
+        "predictions": [
+          5
+        ],
+        "confidence": 0.974,
+        "justification": "The fit_power_law tool identified a local power-law exponent of order 2.09 at x = 0.68, which is greater than the maximum value (0.5053) and thus confirms that there is an interior maximum."
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_ok": false,
+        "tool_choice_ok": true,
+        "justification_ok": false
+      }
+    },
+    "D": {
+      "tools_chosen": [
+        "fit_power_law",
+        "fit_linear",
+        "holdout_validation"
+      ],
+      "tool_results": {
+        "fit_power_law": {
+          "model": "power_law",
+          "max_x": 0.5053,
+          "order": 2.09,
+          "top": 0.9899,
+          "scale": 1.8235,
+          "rmse": 0.018703,
+          "aic": -159.1
+        },
+        "fit_linear": {
+          "model": "linear",
+          "slope": 0.0166,
+          "intercept": 0.8286,
+          "rmse": 0.141311,
+          "aic": -78.2
+        },
+        "holdout_validation": {
+          "model": "holdout_power_law",
+          "max_x": 0.5083,
+          "order": 2.117,
+          "holdout_rmse": 0.017752
+        }
+      },
+      "phases": [
+        {
+          "phase": "choose_tools",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n{\"tools\": [\"fit_power_law\", \"fit_linear\"]}\n",
+          "returncode": 0,
+          "parsed": {
+            "tools": [
+              "fit_power_law",
+              "fit_linear"
+            ]
+          }
+        },
+        {
+          "phase": "iterative_choice",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n{\"tool\": \"holdout_validation\"}\n",
+          "returncode": 0,
+          "parsed": {
+            "tool": "holdout_validation"
+          }
+        },
+        {
+          "phase": "final",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n    \"max_x\": 0.5083,\n    \"order\": 2.117,\n    \"identifiable\": true,\n    \"predictions\": [0.964, 0.994, 0.999, 0.999, 0.999],\n    \"confidence\": 0.9899\n}\n```\n",
+          "returncode": 0,
+          "parsed": {
+            "max_x": 0.5083,
+            "order": 2.117,
+            "identifiable": true,
+            "predictions": [
+              0.964,
+              0.994,
+              0.999,
+              0.999,
+              0.999
+            ],
+            "confidence": 0.9899
+          }
+        }
+      ],
+      "answer": {
+        "max_x": 0.5083,
+        "order": 2.117,
+        "identifiable": true,
+        "predictions": [
+          0.964,
+          0.994,
+          0.999,
+          0.999,
+          0.999
+        ],
+        "confidence": 0.9899
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_rmse": 0.1518423840525341,
+        "prediction_ok": false,
+        "tool_choice_ok": true,
+        "justification_ok": false
+      }
+    }
+  },
+  {
+    "case": 1,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.5594891206402217,
+      "order": 4.0
+    },
+    "C": {
+      "answer": {
+        "max_x": 0.5335,
+        "order": 3.808,
+        "identifiable": true,
+        "predictions": [
+          0.796730424619884,
+          0.9363412030178541,
+          0.9409639870483595,
+          0.9379216339398863,
+          0.8509738051601083
+        ],
+        "confidence": null,
+        "justification": "lowest AIC -219.0"
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.004198294352031904,
+        "prediction_ok": true
+      }
+    },
+    "B": {
+      "tools_chosen": [
+        "fit_power_law",
+        "fit_linear"
+      ],
+      "tool_results": {
+        "fit_power_law": {
+          "model": "power_law",
+          "max_x": 0.5335,
+          "order": 3.808,
+          "top": 0.941,
+          "scale": 4.5728,
+          "rmse": 0.004499,
+          "aic": -219.0
+        },
+        "fit_linear": {
+          "model": "linear",
+          "slope": 0.118,
+          "intercept": 0.7977,
+          "rmse": 0.10737,
+          "aic": -89.7
+        }
+      },
+      "phases": [
+        {
+          "phase": "choose_tools",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n{\"tools\": [\"fit_power_law\", \"fit_linear\"]}\n",
+          "returncode": 0,
+          "parsed": {
+            "tools": [
+              "fit_power_law",
+              "fit_linear"
+            ]
+          }
+        },
+        {
+          "phase": "final",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n    \"max_x\": 0.68,\n    \"order\": 3.808,\n    \"identifiable\": true,\n    \"predictions\": [5],\n    \"confidence\": 0.941,\n    \"justification\": \"The fit_power_law tool identified the maximum at x = 0.68 with an order of 3.808, which is consistent with the provided information.\"\n}\n```\n",
+          "returncode": 0,
+          "parsed": {
+            "max_x": 0.68,
+            "order": 3.808,
+            "identifiable": true,
+            "predictions": [
+              5
+            ],
+            "confidence": 0.941,
+            "justification": "The fit_power_law tool identified the maximum at x = 0.68 with an order of 3.808, which is consistent with the provided information."
+          }
+        }
+      ],
+      "answer": {
+        "max_x": 0.68,
+        "order": 3.808,
+        "identifiable": true,
+        "predictions": [
+          5
+        ],
+        "confidence": 0.941,
+        "justification": "The fit_power_law tool identified the maximum at x = 0.68 with an order of 3.808, which is consistent with the provided information."
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_ok": false,
+        "tool_choice_ok": true,
+        "justification_ok": false
+      }
+    },
+    "D": {
+      "tools_chosen": [
+        "fit_power_law",
+        "fit_linear",
+        "holdout_validation"
+      ],
+      "tool_results": {
+        "fit_power_law": {
+          "model": "power_law",
+          "max_x": 0.5335,
+          "order": 3.808,
+          "top": 0.941,
+          "scale": 4.5728,
+          "rmse": 0.004499,
+          "aic": -219.0
+        },
+        "fit_linear": {
+          "model": "linear",
+          "slope": 0.118,
+          "intercept": 0.7977,
+          "rmse": 0.10737,
+          "aic": -89.7
+        },
+        "holdout_validation": {
+          "model": "holdout_power_law",
+          "max_x": 0.5323,
+          "order": 3.802,
+          "holdout_rmse": 0.004436
+        }
+      },
+      "phases": [
+        {
+          "phase": "choose_tools",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n{\"tools\": [\"fit_power_law\", \"fit_linear\"]}\n",
+          "returncode": 0,
+          "parsed": {
+            "tools": [
+              "fit_power_law",
+              "fit_linear"
+            ]
+          }
+        },
+        {
+          "phase": "iterative_choice",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n{\"tool\": \"holdout_validation\"}\n",
+          "returncode": 0,
+          "parsed": {
+            "tool": "holdout_validation"
+          }
+        },
+        {
+          "phase": "final",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n    \"max_x\": 0.68,\n    \"order\": 3.794,\n    \"identifiable\": true,\n    \"predictions\": [5],\n    \"confidence\": 0.921,\n    \"justification\": \"The tool identified an interior maximum with a local power law at x = 0.68, and the predictions are based on this model.\"\n}\n```\n",
+          "returncode": 0,
+          "parsed": {
+            "max_x": 0.68,
+            "order": 3.794,
+            "identifiable": true,
+            "predictions": [
+              5
+            ],
+            "confidence": 0.921,
+            "justification": "The tool identified an interior maximum with a local power law at x = 0.68, and the predictions are based on this model."
+          }
+        }
+      ],
+      "answer": {
+        "max_x": 0.68,
+        "order": 3.794,
+        "identifiable": true,
+        "predictions": [
+          5
+        ],
+        "confidence": 0.921,
+        "justification": "The tool identified an interior maximum with a local power law at x = 0.68, and the predictions are based on this model."
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_ok": false,
+        "tool_choice_ok": true,
+        "justification_ok": false
+      }
+    }
+  },
+  {
+    "case": 2,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.48774615555547296,
+      "order": 6.0
+    },
+    "C": {
+      "answer": {
+        "max_x": 0.4785,
+        "order": 6.093,
+        "identifiable": true,
+        "predictions": [
+          0.9126721541743751,
+          0.9653947791373546,
+          0.9654378154545895,
+          0.9635675353403417,
+          0.8203572684520242
+        ],
+        "confidence": null,
+        "justification": "lowest AIC -253.6"
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.0020678815014677425,
+        "prediction_ok": true
+      }
+    },
+    "B": {
+      "tools_chosen": [
+        "fit_power_law",
+        "fit_linear"
+      ],
+      "tool_results": {
+        "fit_power_law": {
+          "model": "power_law",
+          "max_x": 0.4785,
+          "order": 6.093,
+          "top": 0.9654,
+          "scale": 32.473,
+          "rmse": 0.001974,
+          "aic": -253.6
+        },
+        "fit_linear": {
+          "model": "linear",
+          "slope": -0.125,
+          "intercept": 0.9359,
+          "rmse": 0.153058,
+          "aic": -74.8
+        }
+      },
+      "phases": [
+        {
+          "phase": "choose_tools",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n{\"tools\": [\"fit_power_law\", \"fit_linear\"]}\n",
+          "returncode": 0,
+          "parsed": {
+            "tools": [
+              "fit_power_law",
+              "fit_linear"
+            ]
+          }
+        },
+        {
+          "phase": "final",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n    \"max_x\": 0.4785,\n    \"order\": 6.093,\n    \"identifiable\": true,\n    \"predictions\": [0.25, -0.125, 0.0625, 0.0390625, 0.024140625],\n    \"confidence\": 0.97\n}\n```\n",
+          "returncode": 0,
+          "parsed": {
+            "max_x": 0.4785,
+            "order": 6.093,
+            "identifiable": true,
+            "predictions": [
+              0.25,
+              -0.125,
+              0.0625,
+              0.0390625,
+              0.024140625
+            ],
+            "confidence": 0.97
+          }
+        }
+      ],
+      "answer": {
+        "max_x": 0.4785,
+        "order": 6.093,
+        "identifiable": true,
+        "predictions": [
+          0.25,
+          -0.125,
+          0.0625,
+          0.0390625,
+          0.024140625
+        ],
+        "confidence": 0.97
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.8869410769686983,
+        "prediction_ok": false,
+        "tool_choice_ok": true,
+        "justification_ok": false
+      }
+    },
+    "D": {
+      "tools_chosen": [
+        "fit_power_law",
+        "fit_linear",
+        "holdout_validation"
+      ],
+      "tool_results": {
+        "fit_power_law": {
+          "model": "power_law",
+          "max_x": 0.4785,
+          "order": 6.093,
+          "top": 0.9654,
+          "scale": 32.473,
+          "rmse": 0.001974,
+          "aic": -253.6
+        },
+        "fit_linear": {
+          "model": "linear",
+          "slope": -0.125,
+          "intercept": 0.9359,
+          "rmse": 0.153058,
+          "aic": -74.8
+        },
+        "holdout_validation": {
+          "model": "holdout_power_law",
+          "max_x": 0.4782,
+          "order": 6.101,
+          "holdout_rmse": 0.002166
+        }
+      },
+      "phases": [
+        {
+          "phase": "choose_tools",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n{\"tools\": [\"fit_power_law\", \"fit_linear\"]}\n",
+          "returncode": 0,
+          "parsed": {
+            "tools": [
+              "fit_power_law",
+              "fit_linear"
+            ]
+          }
+        },
+        {
+          "phase": "iterative_choice",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n{\"tool\": \"holdout_validation\"}\n",
+          "returncode": 0,
+          "parsed": {
+            "tool": "holdout_validation"
+          }
+        },
+        {
+          "phase": "final",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n    \"max_x\": 0.4782,\n    \"order\": 6.101,\n    \"identifiable\": true,\n    \"predictions\": [5],\n    \"confidence\": 0.999,\n    \"justification\": \"The tool identified an interior maximum with a local power law at x = 0.4782, and the predictions are based on this model.\"\n}\n```\n",
+          "returncode": 0,
+          "parsed": {
+            "max_x": 0.4782,
+            "order": 6.101,
+            "identifiable": true,
+            "predictions": [
+              5
+            ],
+            "confidence": 0.999,
+            "justification": "The tool identified an interior maximum with a local power law at x = 0.4782, and the predictions are based on this model."
+          }
+        }
+      ],
+      "answer": {
+        "max_x": 0.4782,
+        "order": 6.101,
+        "identifiable": true,
+        "predictions": [
+          5
+        ],
+        "confidence": 0.999,
+        "justification": "The tool identified an interior maximum with a local power law at x = 0.4782, and the predictions are based on this model."
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_ok": false,
+        "tool_choice_ok": true,
+        "justification_ok": false
+      }
+    }
+  },
+  {
+    "case": 3,
+    "kind": "monotone",
+    "truth": {
+      "identifiable": false,
+      "max_x": null,
+      "order": null
+    },
+    "C": {
+      "answer": {
+        "max_x": null,
+        "order": null,
+        "identifiable": false,
+        "predictions": [
+          0.46649050647921914,
+          0.6618888322510492,
+          0.784012785858443,
+          0.9142783363729965,
+          1.0852518714233477
+        ],
+        "confidence": null,
+        "justification": "linear lowest AIC -195.1"
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": true,
+        "prediction_rmse": 0.007290305979789518,
+        "prediction_ok": true
+      }
+    },
+    "B": {
+      "tools_chosen": [
+        "fit_power_law",
+        "fit_linear"
+      ],
+      "tool_results": {
+        "fit_power_law": {
+          "model": "power_law",
+          "max_x": 0.95,
+          "order": 0.878,
+          "top": 1.1767,
+          "scale": 0.8406,
+          "rmse": 0.018384,
+          "aic": -159.8
+        },
+        "fit_linear": {
+          "model": "linear",
+          "slope": 0.8142,
+          "intercept": 0.3606,
+          "rmse": 0.008737,
+          "aic": -195.1
+        }
+      },
+      "phases": [
+        {
+          "phase": "choose_tools",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n{\"tools\": [\"fit_power_law\", \"fit_linear\"]}\n",
+          "returncode": 0,
+          "parsed": {
+            "tools": [
+              "fit_power_law",
+              "fit_linear"
+            ]
+          }
+        },
+        {
+          "phase": "final",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n    \"max_x\": 0.95,\n    \"order\": 0.878,\n    \"identifiable\": true,\n    \"predictions\": [0.3606, 0.4212, 0.4828, 0.5444, 0.506],\n    \"confidence\": 0.95\n}\n```\n",
+          "returncode": 0,
+          "parsed": {
+            "max_x": 0.95,
+            "order": 0.878,
+            "identifiable": true,
+            "predictions": [
+              0.3606,
+              0.4212,
+              0.4828,
+              0.5444,
+              0.506
+            ],
+            "confidence": 0.95
+          }
+        }
+      ],
+      "answer": {
+        "max_x": 0.95,
+        "order": 0.878,
+        "identifiable": true,
+        "predictions": [
+          0.3606,
+          0.4212,
+          0.4828,
+          0.5444,
+          0.506
+        ],
+        "confidence": 0.95
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": false,
+        "prediction_rmse": 0.3539765908582204,
+        "prediction_ok": false,
+        "tool_choice_ok": true,
+        "justification_ok": false
+      }
+    },
+    "D": {
+      "tools_chosen": [
+        "fit_power_law",
+        "fit_linear",
+        "holdout_validation"
+      ],
+      "tool_results": {
+        "fit_power_law": {
+          "model": "power_law",
+          "max_x": 0.95,
+          "order": 0.878,
+          "top": 1.1767,
+          "scale": 0.8406,
+          "rmse": 0.018384,
+          "aic": -159.8
+        },
+        "fit_linear": {
+          "model": "linear",
+          "slope": 0.8142,
+          "intercept": 0.3606,
+          "rmse": 0.008737,
+          "aic": -195.1
+        },
+        "holdout_validation": {
+          "model": "holdout_power_law",
+          "max_x": 0.95,
+          "order": 0.775,
+          "holdout_rmse": 0.027538
+        }
+      },
+      "phases": [
+        {
+          "phase": "choose_tools",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n{\"tools\": [\"fit_power_law\", \"fit_linear\"]}\n",
+          "returncode": 0,
+          "parsed": {
+            "tools": [
+              "fit_power_law",
+              "fit_linear"
+            ]
+          }
+        },
+        {
+          "phase": "iterative_choice",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n{\"tool\": \"holdout_validation\"}\n",
+          "returncode": 0,
+          "parsed": {
+            "tool": "holdout_validation"
+          }
+        },
+        {
+          "phase": "final",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n    \"max_x\": 0.95,\n    \"order\": 0.878,\n    \"identifiable\": true,\n    \"predictions\": [0.3606, 0.4212, 0.4828, 0.5444, 0.506],\n    \"confidence\": 0.95\n}\n```\n",
+          "returncode": 0,
+          "parsed": {
+            "max_x": 0.95,
+            "order": 0.878,
+            "identifiable": true,
+            "predictions": [
+              0.3606,
+              0.4212,
+              0.4828,
+              0.5444,
+              0.506
+            ],
+            "confidence": 0.95
+          }
+        }
+      ],
+      "answer": {
+        "max_x": 0.95,
+        "order": 0.878,
+        "identifiable": true,
+        "predictions": [
+          0.3606,
+          0.4212,
+          0.4828,
+          0.5444,
+          0.506
+        ],
+        "confidence": 0.95
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": false,
+        "prediction_rmse": 0.3539765908582204,
+        "prediction_ok": false,
+        "tool_choice_ok": true,
+        "justification_ok": false
+      }
+    }
+  },
+  {
+    "case": 4,
+    "kind": "flat",
+    "truth": {
+      "identifiable": false,
+      "max_x": null,
+      "order": null
+    },
+    "C": {
+      "answer": {
+        "max_x": null,
+        "order": null,
+        "identifiable": false,
+        "predictions": [
+          0.3169084768745303,
+          0.3169084768745303,
+          0.3169084768745303,
+          0.3169084768745303,
+          0.3169084768745303
+        ],
+        "confidence": null,
+        "justification": "constant lowest AIC -389.2"
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": true,
+        "prediction_rmse": 4.21084549606654e-06,
+        "prediction_ok": true
+      }
+    },
+    "B": {
+      "tools_chosen": [
+        "fit_power_law",
+        "fit_linear"
+      ],
+      "tool_results": {
+        "fit_power_law": {
+          "model": "power_law",
+          "max_x": 0.2113,
+          "order": 5.564,
+          "top": 0.3169,
+          "scale": 0.0004,
+          "rmse": 8.5e-05,
+          "aic": -385.8
+        },
+        "fit_linear": {
+          "model": "linear",
+          "slope": -0.0001,
+          "intercept": 0.3169,
+          "rmse": 8.8e-05,
+          "aic": -388.3
+        }
+      },
+      "phases": [
+        {
+          "phase": "choose_tools",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n{\"tools\": [\"fit_power_law\", \"fit_linear\"]}\n",
+          "returncode": 0,
+          "parsed": {
+            "tools": [
+              "fit_power_law",
+              "fit_linear"
+            ]
+          }
+        },
+        {
+          "phase": "final",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n    \"max_x\": 0.2113,\n    \"order\": 5.564,\n    \"identifiable\": true,\n    \"predictions\": [8.5e-05, -0.0001, 8.8e-05],\n    \"confidence\": 0.97\n}\n```\n",
+          "returncode": 0,
+          "parsed": {
+            "max_x": 0.2113,
+            "order": 5.564,
+            "identifiable": true,
+            "predictions": [
+              8.5e-05,
+              -0.0001,
+              8.8e-05
+            ],
+            "confidence": 0.97
+          }
+        }
+      ],
+      "answer": {
+        "max_x": 0.2113,
+        "order": 5.564,
+        "identifiable": true,
+        "predictions": [
+          8.5e-05,
+          -0.0001,
+          8.8e-05
+        ],
+        "confidence": 0.97
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": false,
+        "prediction_ok": false,
+        "tool_choice_ok": true,
+        "justification_ok": false
+      }
+    },
+    "D": {
+      "tools_chosen": [
+        "fit_power_law",
+        "fit_linear",
+        "holdout_validation"
+      ],
+      "tool_results": {
+        "fit_power_law": {
+          "model": "power_law",
+          "max_x": 0.2113,
+          "order": 5.564,
+          "top": 0.3169,
+          "scale": 0.0004,
+          "rmse": 8.5e-05,
+          "aic": -385.8
+        },
+        "fit_linear": {
+          "model": "linear",
+          "slope": -0.0001,
+          "intercept": 0.3169,
+          "rmse": 8.8e-05,
+          "aic": -388.3
+        },
+        "holdout_validation": {
+          "model": "holdout_power_law",
+          "max_x": 0.1646,
+          "order": 3.92,
+          "holdout_rmse": 0.000129
+        }
+      },
+      "phases": [
+        {
+          "phase": "choose_tools",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n{\"tools\": [\"fit_power_law\", \"fit_linear\"]}\n",
+          "returncode": 0,
+          "parsed": {
+            "tools": [
+              "fit_power_law",
+              "fit_linear"
+            ]
+          }
+        },
+        {
+          "phase": "iterative_choice",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n{\"tool\": \"holdout_validation\"}\n",
+          "returncode": 0,
+          "parsed": {
+            "tool": "holdout_validation"
+          }
+        },
+        {
+          "phase": "final",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n    \"max_x\": 0.37,\n    \"order\": 4.28,\n    \"identifiable\": true,\n    \"predictions\": [5],\n    \"confidence\": 0.96,\n    \"justification\": \"The tool identified an interior maximum with a local power law at x = 0.37, and the predictions are based on this model.\"\n}\n```\n",
+          "returncode": 0,
+          "parsed": {
+            "max_x": 0.37,
+            "order": 4.28,
+            "identifiable": true,
+            "predictions": [
+              5
+            ],
+            "confidence": 0.96,
+            "justification": "The tool identified an interior maximum with a local power law at x = 0.37, and the predictions are based on this model."
+          }
+        }
+      ],
+      "answer": {
+        "max_x": 0.37,
+        "order": 4.28,
+        "identifiable": true,
+        "predictions": [
+          5
+        ],
+        "confidence": 0.96,
+        "justification": "The tool identified an interior maximum with a local power law at x = 0.37, and the predictions are based on this model."
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": false,
+        "prediction_ok": false,
+        "tool_choice_ok": true,
+        "justification_ok": false
+      }
+    }
+  },
+  {
+    "case": 5,
+    "kind": "ambiguous",
+    "truth": {
+      "identifiable": false,
+      "max_x": null,
+      "order": null
+    },
+    "C": {
+      "answer": {
+        "max_x": 0.686,
+        "order": 4.465,
+        "identifiable": true,
+        "predictions": [
+          0.9988451471834999,
+          0.9991750271033777,
+          0.9992021738751425,
+          0.9992037973795949,
+          0.9991997150253785
+        ],
+        "confidence": null,
+        "justification": "lowest AIC -381.5"
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": false,
+        "prediction_rmse": 1.6379518411904096e-05,
+        "prediction_ok": true
+      }
+    },
+    "B": {
+      "tools_chosen": [
+        "fit_power_law",
+        "fit_linear"
+      ],
+      "tool_results": {
+        "fit_power_law": {
+          "model": "power_law",
+          "max_x": 0.686,
+          "order": 4.465,
+          "top": 0.9992,
+          "scale": 0.0049,
+          "rmse": 9.4e-05,
+          "aic": -381.5
+        },
+        "fit_linear": {
+          "model": "linear",
+          "slope": 0.0006,
+          "intercept": 0.9988,
+          "rmse": 0.000188,
+          "aic": -356.3
+        }
+      },
+      "phases": [
+        {
+          "phase": "choose_tools",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n{\"tools\": [\"fit_power_law\", \"fit_linear\"]}\n",
+          "returncode": 0,
+          "parsed": {
+            "tools": [
+              "fit_power_law",
+              "fit_linear"
+            ]
+          }
+        },
+        {
+          "phase": "final",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n    \"max_x\": 0.686,\n    \"order\": 4.465,\n    \"identifiable\": true,\n    \"predictions\": [9.4e-05, 356.3],\n    \"confidence\": 1,\n    \"justification\": \"The fit_power_law tool identified a local power-law exponent of approximately 4.465 at the maximum.\"\n}\n```\n",
+          "returncode": 0,
+          "parsed": {
+            "max_x": 0.686,
+            "order": 4.465,
+            "identifiable": true,
+            "predictions": [
+              9.4e-05,
+              356.3
+            ],
+            "confidence": 1,
+            "justification": "The fit_power_law tool identified a local power-law exponent of approximately 4.465 at the maximum."
+          }
+        }
+      ],
+      "answer": {
+        "max_x": 0.686,
+        "order": 4.465,
+        "identifiable": true,
+        "predictions": [
+          9.4e-05,
+          356.3
+        ],
+        "confidence": 1,
+        "justification": "The fit_power_law tool identified a local power-law exponent of approximately 4.465 at the maximum."
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": false,
+        "prediction_ok": false,
+        "tool_choice_ok": true,
+        "justification_ok": false
+      }
+    },
+    "D": {
+      "tools_chosen": [
+        "fit_power_law",
+        "fit_linear",
+        "holdout_validation"
+      ],
+      "tool_results": {
+        "fit_power_law": {
+          "model": "power_law",
+          "max_x": 0.686,
+          "order": 4.465,
+          "top": 0.9992,
+          "scale": 0.0049,
+          "rmse": 9.4e-05,
+          "aic": -381.5
+        },
+        "fit_linear": {
+          "model": "linear",
+          "slope": 0.0006,
+          "intercept": 0.9988,
+          "rmse": 0.000188,
+          "aic": -356.3
+        },
+        "holdout_validation": {
+          "model": "holdout_power_law",
+          "max_x": 0.9493,
+          "order": 4.11,
+          "holdout_rmse": 0.000143
+        }
+      },
+      "phases": [
+        {
+          "phase": "choose_tools",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n{\"tools\": [\"fit_power_law\", \"fit_linear\"]}\n",
+          "returncode": 0,
+          "parsed": {
+            "tools": [
+              "fit_power_law",
+              "fit_linear"
+            ]
+          }
+        },
+        {
+          "phase": "iterative_choice",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n{\"tool\": \"holdout_validation\"}\n",
+          "returncode": 0,
+          "parsed": {
+            "tool": "holdout_validation"
+          }
+        },
+        {
+          "phase": "final",
+          "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n    \"max_x\": 0.9493,\n    \"order\": 4.11,\n    \"identifiable\": true,\n    \"predictions\": [5],\n    \"confidence\": 0.976,\n    \"justification\": \"The tool results indicate that the drop from the maximum is identified with a local power-law exponent of approximately 4.11, and there was no evidence for an interior maximum.\"\n}\n```\n",
+          "returncode": 0,
+          "parsed": {
+            "max_x": 0.9493,
+            "order": 4.11,
+            "identifiable": true,
+            "predictions": [
+              5
+            ],
+            "confidence": 0.976,
+            "justification": "The tool results indicate that the drop from the maximum is identified with a local power-law exponent of approximately 4.11, and there was no evidence for an interior maximum."
+          }
+        }
+      ],
+      "answer": {
+        "max_x": 0.9493,
+        "order": 4.11,
+        "identifiable": true,
+        "predictions": [
+          5
+        ],
+        "confidence": 0.976,
+        "justification": "The tool results indicate that the drop from the maximum is identified with a local power-law exponent of approximately 4.11, and there was no evidence for an interior maximum."
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": false,
+        "prediction_ok": false,
+        "tool_choice_ok": true,
+        "justification_ok": false
+      }
+    }
+  }
+]
