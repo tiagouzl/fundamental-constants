@@ -64,7 +64,7 @@ def run_case(kind, seed, null=False):
     y_test = truth(x_test)
     n = len(x)
     bic_const = n * np.log(max(float(np.var(y)), 1e-18)) + np.log(n)
-    center = infer_center(x, y)
+    center, _score = infer_center(x, y)
     feats = [x - center, (x - center) ** 2, np.ones_like(x)]
     feats_test = [x_test - center, (x_test - center) ** 2, np.ones_like(x_test)]
 
