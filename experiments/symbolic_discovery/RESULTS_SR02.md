@@ -1,5 +1,11 @@
 # SR-02 — resultados (2026-12-23)
 
+> **Ressalva (2026-12-24):** o motor usou uma identidade
+> `div a/a -> 1` que nao preserva o valor em `x = 0` (o avaliador
+> aplica epsilon no denominador). A identidade foi removida em
+> `sr02.py`; os numeros publicados nao foram reexecutados e podem
+> ter sido afetados em casos raros.
+
 Protocolo em `PROTOCOL_SR02.md` (`5f044dd`). Mesmos casos/sementes
 do SR-01, comparação pareada. Dados em `results_sr02.json`.
 

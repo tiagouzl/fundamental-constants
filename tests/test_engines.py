@@ -4,10 +4,13 @@ import numpy as np
 import pytest
 
 from experiments.active_discovery import ad02, ad02b
-from experiments.symbolic_discovery import sr03, sr04
+from experiments.symbolic_discovery import sr02, sr03, sr04
 
 X = ("x",)
 ZERO = ("sub", ("mul", ("cos", X), X), ("mul", X, ("cos", X)))
+SIMPLIFIERS = [(sr02, "simplify"), (sr03, "simplify"),
+               (sr03, "simplify_strong"), (sr04, "simplify"),
+               (sr04, "simplify_strong")]
 
 
 @pytest.mark.parametrize("engine", [sr03, sr04])
@@ -22,8 +25,7 @@ def test_simplify_strong_preserves_value(engine, tree):
         engine.evaluate_tree(simplified, x), engine.evaluate_tree(tree, x))
 
 
-@pytest.mark.parametrize("engine", [sr03, sr04])
-@pytest.mark.parametrize("simplify_name", ["simplify", "simplify_strong"])
+@pytest.mark.parametrize("engine,simplify_name", SIMPLIFIERS)
 def test_div_identity_preserves_value_at_zero(engine, simplify_name):
     tree = ("div", X, X)
     x = np.array([0.0, 1e-7, -1e-7, 0.5])
@@ -32,18 +34,25 @@ def test_div_identity_preserves_value_at_zero(engine, simplify_name):
         engine.evaluate_tree(simplified, x), engine.evaluate_tree(tree, x))
 
 
-@pytest.mark.parametrize("engine", [sr03, sr04])
+@pytest.mark.parametrize("engine", [sr02, sr03, sr04])
 @pytest.mark.parametrize("tree", [("add", X), ("sin",), ("div", X)])
 def test_simplify_malformed_arity_unchanged(engine, tree):
     assert engine.simplify(tree) == tree
-    assert engine.simplify_strong(tree) == tree
+    if hasattr(engine, "simplify_strong"):
+        assert engine.simplify_strong(tree) == tree
 
 
-@pytest.mark.parametrize("engine", [sr03, sr04])
-def test_simplify_strong_binary_extra_children_matches_evaluator(engine):
-    tree = ("add", X, ("const", 5.0), ("const", -5.0), ("cos", X))
+@pytest.mark.parametrize("engine,simplify_name", SIMPLIFIERS)
+@pytest.mark.parametrize(
+    "tree",
+    [
+        ("add", X, ("const", 5.0), ("const", -5.0), ("cos", X)),
+        ("mul", X, ("const", 2.0), ("const", 0.0)),
+    ],
+)
+def test_extra_children_matches_evaluator(engine, simplify_name, tree):
     x = np.array([0.25, 1.0])
-    simplified = engine.simplify_strong(tree)
+    simplified = getattr(engine, simplify_name)(tree)
     np.testing.assert_allclose(
         engine.evaluate_tree(simplified, x), engine.evaluate_tree(tree, x))
 
