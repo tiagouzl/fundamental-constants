@@ -6,6 +6,11 @@ AD-02: 12 casos de famílias inéditas + 3 negativos por grupo,
 lote com o `y` real do oráculo; `simplify_strong` corrigido; sementes
 novas `20261791+`. Dados em `results_ad02b.json` (75/75 registros).
 
+Nota de engine: os resultados foram gerados com o código de
+`1920b3e`. O endurecimento posterior de `simplify`/`simplify_strong`
+(preservar `div a/a` em `x = 0` e validar aridade) pode alterar
+reexecuções em casos raros; os números publicados não foram refeitos.
+
 ## Placar
 
 | grupo | OOD mediano | recuperação | explosões | pior caso | abstenção |

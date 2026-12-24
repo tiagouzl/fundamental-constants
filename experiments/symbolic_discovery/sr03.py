@@ -173,6 +173,8 @@ def simplify(tree):
     op = tree[0]
     if op in ("x", "const"):
         return tree
+    if not ((op in UN_OPS and len(tree) == 2) or (op in BIN_OPS and len(tree) == 3)):
+        return tree
     children = tuple(simplify(c) for c in tree[1:])
     node = (op,) + children
     if all(c[0] == "const" for c in children):
@@ -205,8 +207,6 @@ def simplify(tree):
             return ("const", 0.0)
         if children[1] == ("const", 1.0):
             return children[0]
-        if children[0] == children[1]:
-            return ("const", 1.0)
     return node
 
 
@@ -216,6 +216,8 @@ def simplify_strong(tree):
     tree = simplify(tree)
     op = tree[0]
     if op in ("x", "const"):
+        return tree
+    if not ((op in UN_OPS and len(tree) == 2) or (op in BIN_OPS and len(tree) == 3)):
         return tree
     children = tuple(simplify_strong(c) for c in tree[1:])
     node = (op,) + children
