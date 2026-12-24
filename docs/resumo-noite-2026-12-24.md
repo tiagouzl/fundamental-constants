@@ -12,8 +12,10 @@
 - SR-01 a SR-04: busca simbolica propria empata a mediana do
   AIC, sem recuperar familias (log+seno nunca emergiu).
 - AD-01 a AD-05: divergencia e o baseline forte de aquisicao
-  com hipoteses razoaveis (pareado); sob ignorancia estrutural
-  uniforme vence; qualidade das hipoteses domina.
+  com hipoteses razoaveis (pareado); no AD-02 original uniforme
+  vencia, mas C/D eram invalidos e o AD-02b corrigido nao
+  reproduziu isso na mediana (recuperacao segue rara);
+  qualidade das hipoteses domina.
 - HD-01 a HD-04: invariantes ajudam com repertorio proximo,
   pouco fora dele; geracao sem repertorio nao descobre leis;
   aquisicao nao resgata hipoteses fracas.

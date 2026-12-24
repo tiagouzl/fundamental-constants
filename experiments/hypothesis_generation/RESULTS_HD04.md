@@ -8,6 +8,15 @@
 > AD-01 mostra que parte da vantagem da C pode depender das
 > repeticoes.
 
+> **Ressalva AD-02b (2026-12-24):** a comparacao com o AD-02 na
+> Leitura abaixo herda a errata: C/D eram invalidos e o
+> `simplify_strong` era defeituoso. No AD-02b corrigido, C/D/E
+> tiveram medianas 0.090/0.055/0.117, abaixo de uniforme (0.189)
+> e aleatoria (0.302), embora a recuperacao tenha ficado em 1/12
+> (C/D) e 0/12 (E). O resultado do HD-04 (B melhor) fica de pe;
+> a generalizacao "uniforme vence sob ignorancia" nao se sustenta
+> no AD-02b; ver `RESULTS_AD02B.md`.
+
 Protocolo em `PROTOCOL_HD04.md` (`b82cc83`). 16 casos + 3
 negativos por grupo; abstenção 3/3 em todos.
 

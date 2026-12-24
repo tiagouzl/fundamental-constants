@@ -7,6 +7,13 @@
 > ablacao post-hoc do AD-01 mostra que parte da vantagem da C pode
 > depender das repeticoes.
 
+> **Ressalva AD-02b (2026-12-24):** a mencao ao "AD-02 E" na
+> Leitura abaixo vem do AD-02 original (C/D invalidos e
+> `simplify_strong` defeituoso). No AD-02b corrigido, E teve
+> mediana 0.117 — melhor que uniforme (0.189) e aleatoria (0.302),
+> pior que C (0.090) e D (0.055) — e recuperacao 0/12; ver
+> `RESULTS_AD02B.md`.
+
 Protocolo em `PROTOCOL_AD03.md` (`110fb47`). OOD mediano por
 célula (12 casos), abstenção 48/48 nos negativos.
 
@@ -36,7 +43,7 @@ Dois fatos e uma surpresa:
    declarar limiar: o padrão é interação, não limiar simples —
    aquisição ativa ajuda mais quando as hipóteses são medíocres
    mas discrimináveis, e atrapalha quando já são boas ou quando
-   são simbólicas ruins (AD-02 E).
+   são simbólicas ruins (AD-02 E; ver ressalva AD-02b no topo).
 
 Implicação para o planejador (AD-04): a decisão ativa/passiva
 deve depender de diagnóstico interno de qualidade/estabilidade
