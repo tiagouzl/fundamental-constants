@@ -1,0 +1,344 @@
+[
+  {
+    "kind": "lorentziana",
+    "seed": 20261371,
+    "A_flexivel": {
+      "ood_rmse": 0.09423419455456683,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.09312673748855449,
+      "abstain": false,
+      "expression": "cos(sqrtabs(((x + x) - cos(((cos(x) / 0.716) * x)))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.05114395070854103,
+      "abstain": false,
+      "invariant": "simetrico"
+    }
+  },
+  {
+    "kind": "lorentziana",
+    "seed": 20261372,
+    "A_flexivel": {
+      "ood_rmse": 0.14499059462149594,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.2145692970947237,
+      "abstain": true,
+      "expression": "0.245"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.04239039306644729,
+      "abstain": false,
+      "invariant": "simetrico"
+    }
+  },
+  {
+    "kind": "sinc",
+    "seed": 20261373,
+    "A_flexivel": {
+      "ood_rmse": 0.036601013303160346,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.1598446717962815,
+      "abstain": false,
+      "expression": "((1.236 + sin((x / 0.232))) * 0.392)"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.20564943309093991,
+      "abstain": false,
+      "invariant": "periodico"
+    }
+  },
+  {
+    "kind": "sinc",
+    "seed": 20261374,
+    "A_flexivel": {
+      "ood_rmse": 0.025240103196291053,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.33733163849490283,
+      "abstain": false,
+      "expression": "sq(sq(sin(exp(sin(x)))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.3088066429066024,
+      "abstain": false,
+      "invariant": "periodico"
+    }
+  },
+  {
+    "kind": "logcosh",
+    "seed": 20261375,
+    "A_flexivel": {
+      "ood_rmse": 0.06240950841197679,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.21288690951258554,
+      "abstain": false,
+      "expression": "sq(sqrtabs((0.591 - sin(x))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.03670157364710706,
+      "abstain": false,
+      "invariant": "simetrico"
+    }
+  },
+  {
+    "kind": "logcosh",
+    "seed": 20261376,
+    "A_flexivel": {
+      "ood_rmse": 0.08794296867679653,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.0717144398625514,
+      "abstain": false,
+      "expression": "sin(sin((0.256 + exp(cos(sin(sin(sin((0.301 + exp(cos(sin((2.671 + x)))))))))))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.034522840745358,
+      "abstain": false,
+      "invariant": "periodico"
+    }
+  },
+  {
+    "kind": "raiz_quad",
+    "seed": 20261377,
+    "A_flexivel": {
+      "ood_rmse": 0.018056477576641153,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.2381877680227793,
+      "abstain": false,
+      "expression": "inv(((((((-3431.405 + x) * sin(x)) / ((x * x) + (x - -4.963))) / -192.556) + 3.471) + ((-1.515 - x) - x)))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.013477494840562636,
+      "abstain": false,
+      "invariant": "simetrico"
+    }
+  },
+  {
+    "kind": "raiz_quad",
+    "seed": 20261378,
+    "A_flexivel": {
+      "ood_rmse": 0.03908825280796559,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.1351517949307678,
+      "abstain": false,
+      "expression": "((exp(x) / (0.723 + x)) * 0.451)"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.030857184438554997,
+      "abstain": false,
+      "invariant": "simetrico"
+    }
+  },
+  {
+    "kind": "cos2_amort",
+    "seed": 20261379,
+    "A_flexivel": {
+      "ood_rmse": 0.08609297425024819,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.4441166271430027,
+      "abstain": false,
+      "expression": "sq(cos((x / 0.283)))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.31287244405054937,
+      "abstain": true,
+      "invariant": "saturante"
+    }
+  },
+  {
+    "kind": "cos2_amort",
+    "seed": 20261380,
+    "A_flexivel": {
+      "ood_rmse": 0.12489639347566782,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.5180283971230358,
+      "abstain": false,
+      "expression": "sqrtabs((x - sq(x)))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.5340993369394645,
+      "abstain": false,
+      "invariant": "simetrico"
+    }
+  },
+  {
+    "kind": "impar_gauss",
+    "seed": 20261381,
+    "A_flexivel": {
+      "ood_rmse": 0.057497127534470116,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.01976918012703904,
+      "abstain": false,
+      "expression": "inv((sq(logabs(((-0.351 + x) + sq(sqrtabs(x))))) - -1.980))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.23890434256138662,
+      "abstain": false,
+      "invariant": "periodico"
+    }
+  },
+  {
+    "kind": "impar_gauss",
+    "seed": 20261382,
+    "A_flexivel": {
+      "ood_rmse": 0.03463235856645865,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.0009061621236264617,
+      "abstain": true,
+      "expression": "0.369"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.20189431656886458,
+      "abstain": false,
+      "invariant": "periodico"
+    }
+  },
+  {
+    "kind": "adv_cauda_linear",
+    "seed": 20261383,
+    "A_flexivel": {
+      "ood_rmse": 0.07165320127556214,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.2146067154171246,
+      "abstain": false,
+      "expression": "((((-2.334 + x) * 3.133) + ((6.899 - x) - x)) / (((0.103 - x) + exp(x)) - ((1.293 * x) + -0.106)))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.05202636868120874,
+      "abstain": false,
+      "invariant": "saturante"
+    }
+  },
+  {
+    "kind": "adv_cauda_linear",
+    "seed": 20261384,
+    "A_flexivel": {
+      "ood_rmse": 0.08955564434948644,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.2955176766336273,
+      "abstain": false,
+      "expression": "((((x * x) - 1.685) + ((x + x) / -0.691)) * (((x * x) / 0.699) - ((-0.230 + x) + (x * x))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.06561488161705079,
+      "abstain": false,
+      "invariant": "saturante"
+    }
+  },
+  {
+    "kind": "adv_pico_assim",
+    "seed": 20261385,
+    "A_flexivel": {
+      "ood_rmse": 0.09282900107627294,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.026574243064703698,
+      "abstain": false,
+      "expression": "sq(sin(((sq(sin((x / 0.512))) + x) - (-0.354 - (0.665 * x)))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.04104034266806539,
+      "abstain": false,
+      "invariant": "simetrico"
+    }
+  },
+  {
+    "kind": "adv_pico_assim",
+    "seed": 20261386,
+    "A_flexivel": {
+      "ood_rmse": 0.20901132249908938,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.21898562008361933,
+      "abstain": false,
+      "expression": "(1.171 * sq(sin(((0.222 + x) + x))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.16357071561685257,
+      "abstain": false,
+      "invariant": "simetrico"
+    }
+  },
+  {
+    "kind": "noise",
+    "seed": 20261387,
+    "A_flexivel": {
+      "ood_rmse": 0.06820654452596779,
+      "abstain": true
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.002594844238794858,
+      "abstain": true,
+      "expression": "0.497"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.007639161956437892,
+      "abstain": true,
+      "invariant": "simetrico"
+    }
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261388,
+    "A_flexivel": {
+      "ood_rmse": 2.423196991197446,
+      "abstain": true
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.9433981132056604,
+      "abstain": true,
+      "expression": "x"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.739751491181779,
+      "abstain": true,
+      "invariant": "simetrico"
+    }
+  },
+  {
+    "kind": "constant",
+    "seed": 20261389,
+    "A_flexivel": {
+      "ood_rmse": 0.01521132987018345,
+      "abstain": true
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.0013794047269461984,
+      "abstain": true,
+      "expression": "0.699"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.003725696697281031,
+      "abstain": true,
+      "invariant": "saturante"
+    }
+  }
+]
