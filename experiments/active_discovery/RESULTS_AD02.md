@@ -1,5 +1,11 @@
 # AD-02 — resultados (2026-12-24)
 
+> **Errata (2026-12-24):** os grupos C e D sao **invalidos**: dentro
+> de cada lote, os ajustes usavam o ultimo y no lugar do y real. A
+> comparacao deles com A/B nao se sustenta. Todos os grupos rodaram
+> com um `simplify_strong` defeituoso, que podia alterar expressoes.
+> Correcao: `PROTOCOL_AD02B.md`.
+
 Protocolo em `PROTOCOL_AD02.md` (`90b08db`). 12 casos de famílias
 inéditas + 3 negativos por grupo. Dados em `results_ad02.json`.
 

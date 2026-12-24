@@ -1,5 +1,10 @@
 # AD-01 — resultados (2026-12-24)
 
+> **Ressalva (2026-12-24):** C e E repetem consultas (mediana de
+> pontos distintos abaixo de 20). Ablacao post-hoc sem repeticao:
+> mediana C 0.044 e E 0.039, ainda melhor que A/B; recuperacao de C
+> cai de 9 para 7/18 e o pior caso vai de 0.408 para 0.652.
+
 Protocolo em `PROTOCOL_AD01.md` (`8e3eadc`). 18 casos + 6
 negativos por estratégia, 20 consultas cada. Dados em
 `results_ad01.json`.

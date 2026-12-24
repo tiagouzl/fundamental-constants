@@ -225,7 +225,10 @@ def simplify_strong(tree):
         if consts and others:
             combined = sum(consts) if op == "add" else float(np.prod(consts))
             if (op == "add" and combined == 0.0) or (op == "mul" and combined == 1.0):
-                node = others[0] if len(others) == 1 else (op,) + tuple(others)
+                if len(others) == 1:
+                    # nao reenvelopar o filho no operador do pai
+                    return others[0]
+                node = (op,) + tuple(others)
             else:
                 node = (op, ("const", float(combined))) + tuple(others)
         children = node[1:]
