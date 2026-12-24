@@ -1,0 +1,534 @@
+[
+  {
+    "kind": "lorentziana",
+    "seed": 20261531,
+    "A_cega": {
+      "ood_rmse": 0.04375724651345246,
+      "abstain": false,
+      "expression": "cos((inv(x)-log(x)))"
+    },
+    "B_gramatica": {
+      "ood_rmse": 0.0006945853572955023,
+      "abstain": false,
+      "expression": "exp(sqrt(inv((u/u))))"
+    },
+    "C_relacoes": {
+      "ood_rmse": 0.0009326978364388052,
+      "abstain": false,
+      "expression": "racional"
+    },
+    "D_hierarquica": {
+      "ood_rmse": 0.0006945853572955023,
+      "abstain": false,
+      "expression": "exp(sqrt(inv((u/u))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0010226465674441204,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "lorentziana",
+    "seed": 20261532,
+    "A_cega": {
+      "ood_rmse": 0.040292680707710804,
+      "abstain": false,
+      "expression": "tanh(log((inv(x)-exp(x))))"
+    },
+    "B_gramatica": {
+      "ood_rmse": 0.0008256777785052401,
+      "abstain": false,
+      "expression": "inv((u/u))"
+    },
+    "C_relacoes": {
+      "ood_rmse": 0.0033582943608962586,
+      "abstain": false,
+      "expression": "racional"
+    },
+    "D_hierarquica": {
+      "ood_rmse": 0.003944158180764604,
+      "abstain": false,
+      "expression": "(log(2u)-log(u))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0032741191962357727,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "sinc",
+    "seed": 20261533,
+    "A_cega": {
+      "ood_rmse": 0.14370829281214523,
+      "abstain": false,
+      "expression": "sqrt(log((inv(x)-exp(x))))"
+    },
+    "B_gramatica": {
+      "ood_rmse": 0.02963106689149844,
+      "abstain": false,
+      "expression": "exp(sq((sqrt(u)/tanh(u))))"
+    },
+    "C_relacoes": {
+      "ood_rmse": 0.14488266702115404,
+      "abstain": false,
+      "expression": "tanh"
+    },
+    "D_hierarquica": {
+      "ood_rmse": 0.1370151759881653,
+      "abstain": false,
+      "expression": "sq(sin(sin(inv(2u))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0032913200150405174,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "sinc",
+    "seed": 20261534,
+    "A_cega": {
+      "ood_rmse": 0.3442383246489885,
+      "abstain": false,
+      "expression": "inv(cos((sqrt(x)*cos(x))))"
+    },
+    "B_gramatica": {
+      "ood_rmse": 0.10835953592591875,
+      "abstain": false,
+      "expression": "exp(sq((sqrt(u)-tanh(u))))"
+    },
+    "C_relacoes": {
+      "ood_rmse": 0.12392214981526244,
+      "abstain": false,
+      "expression": "tanh"
+    },
+    "D_hierarquica": {
+      "ood_rmse": 0.10835953592591875,
+      "abstain": false,
+      "expression": "exp(sq((sqrt(u)-tanh(u))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0005103161134377699,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "logcosh",
+    "seed": 20261535,
+    "A_cega": {
+      "ood_rmse": 0.020074383802578453,
+      "abstain": false,
+      "expression": "sin(((x*x)-tanh(x)))"
+    },
+    "B_gramatica": {
+      "ood_rmse": 0.014836709096000059,
+      "abstain": false,
+      "expression": "sin(u)"
+    },
+    "C_relacoes": {
+      "ood_rmse": 0.008968765585959501,
+      "abstain": false,
+      "expression": "tanh"
+    },
+    "D_hierarquica": {
+      "ood_rmse": 0.014836709096000059,
+      "abstain": false,
+      "expression": "sin(u)"
+    },
+    "oraculo": {
+      "ood_rmse": 0.023201830866186025,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "logcosh",
+    "seed": 20261536,
+    "A_cega": {
+      "ood_rmse": 0.048905874327377336,
+      "abstain": false,
+      "expression": "tanh(((x*x)-tanh(x)))"
+    },
+    "B_gramatica": {
+      "ood_rmse": 0.018399804080545992,
+      "abstain": false,
+      "expression": "inv(sqrt((u+1)))"
+    },
+    "C_relacoes": {
+      "ood_rmse": 0.002388449952025923,
+      "abstain": false,
+      "expression": "potencia"
+    },
+    "D_hierarquica": {
+      "ood_rmse": 0.0635223763917451,
+      "abstain": false,
+      "expression": "sin(((u-1)+sqrt(u)))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.003803684530361197,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "raiz_quad",
+    "seed": 20261537,
+    "A_cega": {
+      "ood_rmse": 0.04977551250342929,
+      "abstain": false,
+      "expression": "tanh(((x*x)-tanh(x)))"
+    },
+    "B_gramatica": {
+      "ood_rmse": 0.08364064234971455,
+      "abstain": false,
+      "expression": "(exp(u)-sq(u))"
+    },
+    "C_relacoes": {
+      "ood_rmse": 0.0019147609216820544,
+      "abstain": false,
+      "expression": "potencia"
+    },
+    "D_hierarquica": {
+      "ood_rmse": 0.0030133098663581957,
+      "abstain": false,
+      "expression": "log((u+1))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0072575210186059495,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "raiz_quad",
+    "seed": 20261538,
+    "A_cega": {
+      "ood_rmse": 0.10520785918637672,
+      "abstain": false,
+      "expression": "tanh(exp((sq(x)-x)))"
+    },
+    "B_gramatica": {
+      "ood_rmse": 0.04679703922916895,
+      "abstain": false,
+      "expression": "sqrt((exp(u)-sq(u)))"
+    },
+    "C_relacoes": {
+      "ood_rmse": 0.002506991557959994,
+      "abstain": false,
+      "expression": "potencia"
+    },
+    "D_hierarquica": {
+      "ood_rmse": 0.021579865504811745,
+      "abstain": false,
+      "expression": "log((2u+1))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.002507929045383507,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "cos2_amort",
+    "seed": 20261539,
+    "A_cega": {
+      "ood_rmse": 0.26892234032490375,
+      "abstain": true,
+      "expression": "cos(log((inv(x)+log(x))))"
+    },
+    "B_gramatica": {
+      "ood_rmse": 0.20345147527066204,
+      "abstain": true,
+      "expression": "sq(log(cos((u-1))))"
+    },
+    "C_relacoes": {
+      "ood_rmse": 0.28650513595966537,
+      "abstain": true,
+      "expression": "tanh"
+    },
+    "D_hierarquica": {
+      "ood_rmse": 0.3720622687853858,
+      "abstain": true,
+      "expression": "cos((sin(2u)-sqrt(u)))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0023121461883627804,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "cos2_amort",
+    "seed": 20261540,
+    "A_cega": {
+      "ood_rmse": 0.3996954987142797,
+      "abstain": true,
+      "expression": "exp(exp((sqrt(x)*inv(x))))"
+    },
+    "B_gramatica": {
+      "ood_rmse": 0.46866242741281666,
+      "abstain": true,
+      "expression": "sq(sq((sqrt(u)*log(u))))"
+    },
+    "C_relacoes": {
+      "ood_rmse": 0.3812065995065861,
+      "abstain": true,
+      "expression": "tanh"
+    },
+    "D_hierarquica": {
+      "ood_rmse": 0.44575295583119,
+      "abstain": true,
+      "expression": "inv(sq(u))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.35433708271996267,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "impar_gauss",
+    "seed": 20261541,
+    "A_cega": {
+      "ood_rmse": 0.11378101132548972,
+      "abstain": false,
+      "expression": "exp(cos(log(log(x))))"
+    },
+    "B_gramatica": {
+      "ood_rmse": 0.009648846913717974,
+      "abstain": false,
+      "expression": "sq(sq((sqrt(u)-u)))"
+    },
+    "C_relacoes": {
+      "ood_rmse": 0.14929236064454043,
+      "abstain": false,
+      "expression": "tanh"
+    },
+    "D_hierarquica": {
+      "ood_rmse": 0.009648846913717974,
+      "abstain": false,
+      "expression": "sq(sq((sqrt(u)-u)))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.001231918277253973,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "impar_gauss",
+    "seed": 20261542,
+    "A_cega": {
+      "ood_rmse": 0.11383570322048797,
+      "abstain": false,
+      "expression": "sqrt(log(log((x*x))))"
+    },
+    "B_gramatica": {
+      "ood_rmse": 0.0458263686465556,
+      "abstain": false,
+      "expression": "sq(sq((sqrt(u)-sin(u))))"
+    },
+    "C_relacoes": {
+      "ood_rmse": 0.2348688340246121,
+      "abstain": false,
+      "expression": "tanh"
+    },
+    "D_hierarquica": {
+      "ood_rmse": 0.0458263686465556,
+      "abstain": false,
+      "expression": "sq(sq((sqrt(u)-sin(u))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0021459982946982594,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "adv_cauda_linear",
+    "seed": 20261543,
+    "A_cega": {
+      "ood_rmse": 0.0883982635476715,
+      "abstain": false,
+      "expression": "exp((sq(x)/(x*x)))"
+    },
+    "B_gramatica": {
+      "ood_rmse": 0.05167718994174893,
+      "abstain": false,
+      "expression": "sqrt((sq(u)/(u*u)))"
+    },
+    "C_relacoes": {
+      "ood_rmse": 0.07492523502279966,
+      "abstain": false,
+      "expression": "tanh"
+    },
+    "D_hierarquica": {
+      "ood_rmse": 0.06995686076085729,
+      "abstain": false,
+      "expression": "sin(tanh(2u))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.013541521926042712,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "adv_cauda_linear",
+    "seed": 20261544,
+    "A_cega": {
+      "ood_rmse": 0.06139385402726444,
+      "abstain": false,
+      "expression": "sqrt(((x-1)+sqrt(x)))"
+    },
+    "B_gramatica": {
+      "ood_rmse": 0.05942472399082691,
+      "abstain": false,
+      "expression": "tanh(tanh((tanh(u)+sin(u))))"
+    },
+    "C_relacoes": {
+      "ood_rmse": 0.08182802655523819,
+      "abstain": false,
+      "expression": "tanh"
+    },
+    "D_hierarquica": {
+      "ood_rmse": 0.07557208969752835,
+      "abstain": false,
+      "expression": "sin(tanh(tanh(2u)))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.006899201460737267,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "adv_pico_assim",
+    "seed": 20261545,
+    "A_cega": {
+      "ood_rmse": 0.4408997062104591,
+      "abstain": false,
+      "expression": "sq(sq((tanh(x)/sq(x))))"
+    },
+    "B_gramatica": {
+      "ood_rmse": 0.03746216111825208,
+      "abstain": false,
+      "expression": "inv(sqrt(u))"
+    },
+    "C_relacoes": {
+      "ood_rmse": 0.05944622326072576,
+      "abstain": false,
+      "expression": "log"
+    },
+    "D_hierarquica": {
+      "ood_rmse": 0.03746216111825208,
+      "abstain": false,
+      "expression": "inv(sqrt(u))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0004087865464616844,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "adv_pico_assim",
+    "seed": 20261546,
+    "A_cega": {
+      "ood_rmse": 0.11068088471140289,
+      "abstain": false,
+      "expression": "exp(exp((x/(x*x))))"
+    },
+    "B_gramatica": {
+      "ood_rmse": 0.026828133500440974,
+      "abstain": false,
+      "expression": "log((u/u))"
+    },
+    "C_relacoes": {
+      "ood_rmse": 0.02306865578160486,
+      "abstain": false,
+      "expression": "racional"
+    },
+    "D_hierarquica": {
+      "ood_rmse": 0.026828133500440974,
+      "abstain": false,
+      "expression": "log((u/u))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0013289188909821196,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "noise",
+    "seed": 20261547,
+    "A_cega": {
+      "ood_rmse": 0.016405567919492096,
+      "abstain": true,
+      "expression": "inv(log(sin(inv(x))))"
+    },
+    "B_gramatica": {
+      "ood_rmse": 0.004292208659063525,
+      "abstain": true,
+      "expression": "sin(sq(sq(log(u))))"
+    },
+    "C_relacoes": {
+      "ood_rmse": 0.00820220415080001,
+      "abstain": true,
+      "expression": "racional"
+    },
+    "D_hierarquica": {
+      "ood_rmse": 0.004292208659063525,
+      "abstain": true,
+      "expression": "sin(sq(sq(log(u))))"
+    },
+    "oraculo": {
+      "ood_rmse": 1.717838315562492e-05,
+      "abstain": true
+    }
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261548,
+    "A_cega": {
+      "ood_rmse": 0.4195394012231947,
+      "abstain": true,
+      "expression": "cos(exp(exp(inv(x))))"
+    },
+    "B_gramatica": {
+      "ood_rmse": 0.36121203488854126,
+      "abstain": true,
+      "expression": "inv(cos(sq(inv(u))))"
+    },
+    "C_relacoes": {
+      "ood_rmse": 0.5989090538918275,
+      "abstain": true,
+      "expression": "gauss"
+    },
+    "D_hierarquica": {
+      "ood_rmse": 1.6293099253424776,
+      "abstain": true,
+      "expression": "tanh(inv(cos(2u)))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.028356588204355326,
+      "abstain": true
+    }
+  },
+  {
+    "kind": "constant",
+    "seed": 20261549,
+    "A_cega": {
+      "ood_rmse": 0.00323129015749094,
+      "abstain": true,
+      "expression": "inv((log(x)+x))"
+    },
+    "B_gramatica": {
+      "ood_rmse": 0.002701669296499877,
+      "abstain": true,
+      "expression": "inv(u)"
+    },
+    "C_relacoes": {
+      "ood_rmse": 0.003733873959622126,
+      "abstain": true,
+      "expression": "tanh"
+    },
+    "D_hierarquica": {
+      "ood_rmse": 0.002701669296499877,
+      "abstain": true,
+      "expression": "inv(u)"
+    },
+    "oraculo": {
+      "ood_rmse": 0.002546002224799504,
+      "abstain": true
+    }
+  }
+]
