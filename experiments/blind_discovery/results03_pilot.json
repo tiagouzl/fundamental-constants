@@ -1,0 +1,552 @@
+[
+  {
+    "case": 0,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.49640975017789424,
+      "order": 2.0
+    },
+    "C": {
+      "answer": {
+        "max_x": 0.4486,
+        "order": 2.34,
+        "identifiable": true,
+        "predictions": [
+          0.788500409103527,
+          0.9666675751571198,
+          0.9680728781204717,
+          0.8860417763302947,
+          0.5765034245587444
+        ],
+        "confidence": null,
+        "justification": "lowest AIC -159.4"
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_rmse": 0.014510990549943086,
+        "prediction_ok": true
+      }
+    },
+    "interpretation": {
+      "comparison": {
+        "models": [
+          {
+            "model": "power_law",
+            "max_x": 0.4486,
+            "order": 2.34,
+            "top": 0.9737,
+            "scale": 2.6923,
+            "rmse": 0.0186,
+            "aic": -159.4
+          },
+          {
+            "model": "linear",
+            "slope": -0.2284,
+            "intercept": 0.9033,
+            "rmse": 0.177194,
+            "aic": -68.7
+          },
+          {
+            "model": "constant",
+            "level": 0.7891,
+            "rmse": 0.190207,
+            "aic": -67.7
+          }
+        ]
+      },
+      "phase": {
+        "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n    \"max_x\": null,\n    \"order\": 2.34,\n    \"identifiable\": true,\n    \"predictions\": [0.13, 0.37, 0.52, 0.68, 0.89],\n    \"confidence\": 0.9737,\n    \"justification\": null,\n    \"uncertainty\": \"The model fits the data well with a high RMSE and AIC value.\"\n}\n```\n",
+        "returncode": 0,
+        "parsed": {
+          "max_x": null,
+          "order": 2.34,
+          "identifiable": true,
+          "predictions": [
+            0.13,
+            0.37,
+            0.52,
+            0.68,
+            0.89
+          ],
+          "confidence": 0.9737,
+          "justification": null,
+          "uncertainty": "The model fits the data well with a high RMSE and AIC value."
+        }
+      },
+      "answer": {
+        "max_x": null,
+        "order": 2.34,
+        "identifiable": true,
+        "predictions": [
+          0.13,
+          0.37,
+          0.52,
+          0.68,
+          0.89
+        ],
+        "confidence": 0.9737,
+        "justification": null,
+        "uncertainty": "The model fits the data well with a high RMSE and AIC value."
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_rmse": 0.47366994280630703,
+        "prediction_ok": false,
+        "justification_verifiable": false,
+        "uncertainty_ok": true
+      }
+    }
+  },
+  {
+    "case": 1,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.6113733416690813,
+      "order": 4.0
+    },
+    "C": {
+      "answer": {
+        "max_x": 0.6341,
+        "order": 4.249,
+        "identifiable": true,
+        "predictions": [
+          0.6361649178375128,
+          0.8887976790577894,
+          0.9056171219746793,
+          0.9060959693076631,
+          0.8909628033736723
+        ],
+        "confidence": null,
+        "justification": "lowest AIC -265.4"
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.0016355013019112626,
+        "prediction_ok": true
+      }
+    },
+    "interpretation": {
+      "comparison": {
+        "models": [
+          {
+            "model": "power_law",
+            "max_x": 0.6341,
+            "order": 4.249,
+            "top": 0.9061,
+            "scale": 4.959,
+            "rmse": 0.001488,
+            "aic": -265.4
+          },
+          {
+            "model": "linear",
+            "slope": 0.4242,
+            "intercept": 0.5873,
+            "rmse": 0.136159,
+            "aic": -79.7
+          },
+          {
+            "model": "constant",
+            "level": 0.7994,
+            "rmse": 0.187167,
+            "aic": -68.4
+          }
+        ]
+      },
+      "phase": {
+        "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n    \"max_x\": null,\n    \"order\": 4.249,\n    \"identifiable\": true,\n    \"predictions\": [0.13, 0.37, 0.52, 0.68, 0.89],\n    \"confidence\": 0.9999,\n    \"justification\": null,\n    \"uncertainty\": \"The model fits the data well and has a high degree of confidence in its predictions.\"\n}\n```\n",
+        "returncode": 0,
+        "parsed": {
+          "max_x": null,
+          "order": 4.249,
+          "identifiable": true,
+          "predictions": [
+            0.13,
+            0.37,
+            0.52,
+            0.68,
+            0.89
+          ],
+          "confidence": 0.9999,
+          "justification": null,
+          "uncertainty": "The model fits the data well and has a high degree of confidence in its predictions."
+        }
+      },
+      "answer": {
+        "max_x": null,
+        "order": 4.249,
+        "identifiable": true,
+        "predictions": [
+          0.13,
+          0.37,
+          0.52,
+          0.68,
+          0.89
+        ],
+        "confidence": 0.9999,
+        "justification": null,
+        "uncertainty": "The model fits the data well and has a high degree of confidence in its predictions."
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_rmse": 0.3811323490828748,
+        "prediction_ok": false,
+        "justification_verifiable": false,
+        "uncertainty_ok": true
+      }
+    }
+  },
+  {
+    "case": 2,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.3103233028437902,
+      "order": 6.0
+    },
+    "C": {
+      "answer": {
+        "max_x": 0.3134,
+        "order": 5.945,
+        "identifiable": true,
+        "predictions": [
+          0.959142855942538,
+          0.9593345673052797,
+          0.9589442525216789,
+          0.9475320531911798,
+          0.7851207751072535
+        ],
+        "confidence": null,
+        "justification": "lowest AIC -345.2"
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.00020472113245753568,
+        "prediction_ok": true
+      }
+    },
+    "interpretation": {
+      "comparison": {
+        "models": [
+          {
+            "model": "power_law",
+            "max_x": 0.3134,
+            "order": 5.945,
+            "top": 0.9593,
+            "scale": 4.5964,
+            "rmse": 0.000223,
+            "aic": -345.2
+          },
+          {
+            "model": "linear",
+            "slope": -0.2769,
+            "intercept": 1.0386,
+            "rmse": 0.091234,
+            "aic": -96.6
+          },
+          {
+            "model": "constant",
+            "level": 0.9001,
+            "rmse": 0.12391,
+            "aic": -85.7
+          }
+        ]
+      },
+      "phase": {
+        "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n    \"max_x\": null,\n    \"order\": 5.945,\n    \"identifiable\": true,\n    \"predictions\": [0.13, 0.37, 0.52, 0.68, 0.89],\n    \"confidence\": 0.95,\n    \"justification\": null,\n    \"uncertainty\": \"The model fits the data well with a high RMSE and AIC value.\"\n}\n```\n",
+        "returncode": 0,
+        "parsed": {
+          "max_x": null,
+          "order": 5.945,
+          "identifiable": true,
+          "predictions": [
+            0.13,
+            0.37,
+            0.52,
+            0.68,
+            0.89
+          ],
+          "confidence": 0.95,
+          "justification": null,
+          "uncertainty": "The model fits the data well with a high RMSE and AIC value."
+        }
+      },
+      "answer": {
+        "max_x": null,
+        "order": 5.945,
+        "identifiable": true,
+        "predictions": [
+          0.13,
+          0.37,
+          0.52,
+          0.68,
+          0.89
+        ],
+        "confidence": 0.95,
+        "justification": null,
+        "uncertainty": "The model fits the data well with a high RMSE and AIC value."
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_rmse": 0.511926793852167,
+        "prediction_ok": false,
+        "justification_verifiable": false,
+        "uncertainty_ok": true
+      }
+    }
+  },
+  {
+    "case": 3,
+    "kind": "monotone",
+    "truth": {
+      "identifiable": false,
+      "max_x": null,
+      "order": null
+    },
+    "C": {
+      "answer": {
+        "max_x": null,
+        "order": null,
+        "identifiable": false,
+        "predictions": [
+          0.2680499551319664,
+          0.42340225434044265,
+          0.5204974413457404,
+          0.6240656408180578,
+          0.7599989026254746
+        ],
+        "confidence": null,
+        "justification": "linear lowest AIC -228.4"
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": true,
+        "prediction_rmse": 0.0032836595156523294,
+        "prediction_ok": true
+      }
+    },
+    "interpretation": {
+      "comparison": {
+        "models": [
+          {
+            "model": "power_law",
+            "max_x": 0.95,
+            "order": 1.005,
+            "top": 0.8077,
+            "scale": 0.6618,
+            "rmse": 0.011803,
+            "aic": -178.5
+          },
+          {
+            "model": "linear",
+            "slope": 0.6473,
+            "intercept": 0.1839,
+            "rmse": 0.003949,
+            "aic": -228.4
+          },
+          {
+            "model": "constant",
+            "level": 0.5076,
+            "rmse": 0.19602,
+            "aic": -66.4
+          }
+        ]
+      },
+      "phase": {
+        "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n    \"max_x\": null,\n    \"order\": 2.5,\n    \"identifiable\": true,\n    \"predictions\": [0.13, 0.37, 0.52, 0.68, 0.89],\n    \"confidence\": 0.94,\n    \"justification\": \"The model with the highest AIC value (AIC = -178.5) is a power law model with an order of 2.5 and a top value of 0.8077, which suggests that there may be an identifiable interior maximum at x = 0.13 due to its steep drop in the RMSE compared to other models.\",\n    \"uncertainty\": \"\n",
+        "returncode": 0,
+        "parsed": null
+      },
+      "answer": null,
+      "evaluation": {
+        "format_ok": false,
+        "justification_verifiable": false,
+        "uncertainty_ok": false
+      }
+    }
+  },
+  {
+    "case": 4,
+    "kind": "flat",
+    "truth": {
+      "identifiable": false,
+      "max_x": null,
+      "order": null
+    },
+    "C": {
+      "answer": {
+        "max_x": null,
+        "order": null,
+        "identifiable": false,
+        "predictions": [
+          0.533076703405379,
+          0.533076703405379,
+          0.533076703405379,
+          0.533076703405379,
+          0.533076703405379
+        ],
+        "confidence": null,
+        "justification": "constant lowest AIC -389.2"
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": true,
+        "prediction_rmse": 6.029942314467185e-06,
+        "prediction_ok": true
+      }
+    },
+    "interpretation": {
+      "comparison": {
+        "models": [
+          {
+            "model": "power_law",
+            "max_x": 0.2103,
+            "order": 10.0,
+            "top": 0.5331,
+            "scale": 0.0,
+            "rmse": 9e-05,
+            "aic": -383.2
+          },
+          {
+            "model": "linear",
+            "slope": 0.0,
+            "intercept": 0.5331,
+            "rmse": 8.9e-05,
+            "aic": -387.6
+          },
+          {
+            "model": "constant",
+            "level": 0.5331,
+            "rmse": 9e-05,
+            "aic": -389.2
+          }
+        ]
+      },
+      "phase": {
+        "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n    \"max_x\": null,\n    \"order\": 10.0,\n    \"identifiable\": true,\n    \"predictions\": [0.5329, 0.5346, 0.5378, 0.5395, 0.5412],\n    \"confidence\": 0.9999999999999999,\n    \"justification\": null,\n    \"uncertainty\": \"The model fits the data well with a high degree of confidence.\"\n}\n```\n",
+        "returncode": 0,
+        "parsed": {
+          "max_x": null,
+          "order": 10.0,
+          "identifiable": true,
+          "predictions": [
+            0.5329,
+            0.5346,
+            0.5378,
+            0.5395,
+            0.5412
+          ],
+          "confidence": 0.9999999999999999,
+          "justification": null,
+          "uncertainty": "The model fits the data well with a high degree of confidence."
+        }
+      },
+      "answer": {
+        "max_x": null,
+        "order": 10.0,
+        "identifiable": true,
+        "predictions": [
+          0.5329,
+          0.5346,
+          0.5378,
+          0.5395,
+          0.5412
+        ],
+        "confidence": 0.9999999999999999,
+        "justification": null,
+        "uncertainty": "The model fits the data well with a high degree of confidence."
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": false,
+        "prediction_rmse": 0.005141141667824271,
+        "prediction_ok": true,
+        "justification_verifiable": false,
+        "uncertainty_ok": false
+      }
+    }
+  },
+  {
+    "case": 5,
+    "kind": "ambiguous",
+    "truth": {
+      "identifiable": false,
+      "max_x": null,
+      "order": null
+    },
+    "C": {
+      "answer": {
+        "max_x": null,
+        "order": null,
+        "identifiable": false,
+        "predictions": [
+          0.924016756530893,
+          0.924016756530893,
+          0.924016756530893,
+          0.924016756530893,
+          0.924016756530893
+        ],
+        "confidence": null,
+        "justification": "constant lowest AIC -382.4"
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": true,
+        "prediction_rmse": 2.6181377275759294e-05,
+        "prediction_ok": true
+      }
+    },
+    "interpretation": {
+      "comparison": {
+        "models": [
+          {
+            "model": "power_law",
+            "max_x": 0.417,
+            "order": 7.267,
+            "top": 0.924,
+            "scale": 0.003,
+            "rmse": 0.000105,
+            "aic": -376.8
+          },
+          {
+            "model": "linear",
+            "slope": 0.0,
+            "intercept": 0.924,
+            "rmse": 0.000106,
+            "aic": -380.5
+          },
+          {
+            "model": "constant",
+            "level": 0.924,
+            "rmse": 0.000106,
+            "aic": -382.4
+          }
+        ]
+      },
+      "phase": {
+        "raw_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n    \"max_x\": null,\n    \"order\": 7.267,\n    \"identifiable\": true,\n    \"predictions\": [0.9241, 0.9238, 0.9235, 0.9232, 0.923],\n    \"confidence\": 0.999,\n    \"justification\": \"The model with the highest AIC value (AIC = -376.8) is a power law model, which suggests that there may be an identifiable interior maximum at x = 0.13 due to its steep drop in y as x increases.\",\n    \"uncertainty\": \"This result indicates that the power law model provides a good\n",
+        "returncode": 0,
+        "parsed": null
+      },
+      "answer": null,
+      "evaluation": {
+        "format_ok": false,
+        "justification_verifiable": false,
+        "uncertainty_ok": false
+      }
+    }
+  }
+]
