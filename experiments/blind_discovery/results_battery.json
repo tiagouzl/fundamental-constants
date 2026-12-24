@@ -1,0 +1,1672 @@
+[
+  {
+    "case": 0,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.5966631906754069,
+      "order": 2.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.5665218251863272,
+        "order": 1.783705626957206,
+        "identifiable": true,
+        "predictions": [
+          0.7227900586410886,
+          0.9366386608453636,
+          0.9992981189089438,
+          0.9790136395616981,
+          0.8394394933690833
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_rmse": 0.006701770028738749,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.89,\n  \"order\": 2.36,\n  \"identifiable\": true,\n  \"predictions\": [0.743, 0.856, 0.904, 0.918, 0.928],\n  \"confidence\": 0.9\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.89,
+        "order": 2.36,
+        "identifiable": true,
+        "predictions": [
+          0.743,
+          0.856,
+          0.904,
+          0.918,
+          0.928
+        ],
+        "confidence": 0.9
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_rmse": 0.07133074499907074,
+        "prediction_ok": false
+      },
+      "rerun_sequential_after_oom": true
+    }
+  },
+  {
+    "case": 1,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.6087322210359386,
+      "order": 2.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.575554009260035,
+        "order": 1.9194500251735271,
+        "identifiable": true,
+        "predictions": [
+          0.6473167214389199,
+          0.8496802480141032,
+          0.9041353498476892,
+          0.8927863453150084,
+          0.7749257803956832
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_rmse": 0.009265856147655337,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.89,\n  \"order\": 2.3647,\n  \"identifiable\": true,\n  \"predictions\": [0.89, 0.851, 0.8145],\n  \"confidence\": 0.9\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.89,
+        "order": 2.3647,
+        "identifiable": true,
+        "predictions": [
+          0.89,
+          0.851,
+          0.8145
+        ],
+        "confidence": 0.9
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_ok": false
+      },
+      "rerun_sequential_after_oom": true
+    }
+  },
+  {
+    "case": 2,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.5626025147883187,
+      "order": 2.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.5901515073574802,
+        "order": 2.219349638130302,
+        "identifiable": true,
+        "predictions": [
+          0.479512212348656,
+          0.7740041142196087,
+          0.8395871749944706,
+          0.8354693340986388,
+          0.703852424207005
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.006010492097091021,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.68,\n  \"order\": 2.34,\n  \"identifiable\": true,\n  \"predictions\": [0.7975, 0.8209, 0.8481, 0.8501, 0.8433],\n  \"confidence\": 0.96\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.68,
+        "order": 2.34,
+        "identifiable": true,
+        "predictions": [
+          0.7975,
+          0.8209,
+          0.8481,
+          0.8501,
+          0.8433
+        ],
+        "confidence": 0.96
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_rmse": 0.15891774867650713,
+        "prediction_ok": false
+      },
+      "rerun_sequential_after_oom": true
+    }
+  },
+  {
+    "case": 3,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.5591709758638224,
+      "order": 2.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.5898160185514095,
+        "order": 2.1033929787962493,
+        "identifiable": true,
+        "predictions": [
+          0.4569676944649542,
+          0.7692876426536509,
+          0.8456671163608038,
+          0.8403050807008741,
+          0.691602638159579
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_rmse": 0.010623099420906232,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.68,\n  \"order\": 2.34,\n  \"identifiable\": true,\n  \"predictions\": [0.796, 0.854, 0.848, 0.851, 0.854],\n  \"confidence\": 0.9\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.68,
+        "order": 2.34,
+        "identifiable": true,
+        "predictions": [
+          0.796,
+          0.854,
+          0.848,
+          0.851,
+          0.854
+        ],
+        "confidence": 0.9
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_rmse": 0.17787211596146002,
+        "prediction_ok": false
+      },
+      "rerun_sequential_after_oom": true
+    }
+  },
+  {
+    "case": 4,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.547603462353284,
+      "order": 2.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.5350499080807745,
+        "order": 1.959450309615195,
+        "identifiable": true,
+        "predictions": [
+          0.5787146754481567,
+          0.8267983378626997,
+          0.8779308048365981,
+          0.8383918829543561,
+          0.6470302378498233
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.003583144225744202,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.68,\n  \"order\": 2.34,\n  \"identifiable\": true,\n  \"predictions\": [0.7994, 0.8339, 0.8577, 0.8717, 0.8763],\n  \"confidence\": 0.9\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.68,
+        "order": 2.34,
+        "identifiable": true,
+        "predictions": [
+          0.7994,
+          0.8339,
+          0.8577,
+          0.8717,
+          0.8763
+        ],
+        "confidence": 0.9
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_rmse": 0.14271505890064962,
+        "prediction_ok": false
+      },
+      "rerun_sequential_after_oom": true
+    }
+  },
+  {
+    "case": 5,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.36419462046699147,
+      "order": 2.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.3554369332415926,
+        "order": 2.061546150917511,
+        "identifiable": true,
+        "predictions": [
+          0.8603223637549837,
+          0.9268084047690023,
+          0.8921725059492498,
+          0.7856097300708407,
+          0.5314126676833424
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.0008599646120839132,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.68,\n  \"order\": 2.34,\n  \"identifiable\": true,\n  \"predictions\": [0.7148, 0.9256, 0.9269, 0.9222, 0.9174],\n  \"confidence\": 0.9\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.68,
+        "order": 2.34,
+        "identifiable": true,
+        "predictions": [
+          0.7148,
+          0.9256,
+          0.9269,
+          0.9222,
+          0.9174
+        ],
+        "confidence": 0.9
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_rmse": 0.19505126631080708,
+        "prediction_ok": false
+      },
+      "rerun_sequential_after_oom": true
+    }
+  },
+  {
+    "case": 6,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.6011906267975717,
+      "order": 2.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.634138310725454,
+        "order": 2.2621367889192148,
+        "identifiable": true,
+        "predictions": [
+          0.46426755958877913,
+          0.7799143309385212,
+          0.8608527149847828,
+          0.8733062145046875,
+          0.7865296904585519
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_rmse": 0.006078978348440592,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.68,\n  \"order\": 2.34,\n  \"identifiable\": true,\n  \"predictions\": [0.79, 0.81, 0.85, 0.89],\n  \"confidence\": 0.9\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.68,
+        "order": 2.34,
+        "identifiable": true,
+        "predictions": [
+          0.79,
+          0.81,
+          0.85,
+          0.89
+        ],
+        "confidence": 0.9
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_ok": false
+      },
+      "rerun_sequential_after_oom": true
+    }
+  },
+  {
+    "case": 7,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.36389370163215695,
+      "order": 2.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.3820882570406888,
+        "order": 1.864139022858438,
+        "identifiable": true,
+        "predictions": [
+          0.8408245071229483,
+          0.9340247337492702,
+          0.9039677749321141,
+          0.8066635206142581,
+          0.5891535188752408
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.0053250749795710475,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.89,\n  \"order\": 2.36,\n  \"identifiable\": true,\n  \"predictions\": [0.7487, 0.8635, 0.9075, 0.9211, 0.9288],\n  \"confidence\": 0.9\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.89,
+        "order": 2.36,
+        "identifiable": true,
+        "predictions": [
+          0.7487,
+          0.8635,
+          0.9075,
+          0.9211,
+          0.9288
+        ],
+        "confidence": 0.9
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_rmse": 0.17142403079406113,
+        "prediction_ok": false
+      },
+      "rerun_sequential_after_oom": true
+    }
+  },
+  {
+    "case": 8,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.3728894815145233,
+      "order": 4.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.3887273558962206,
+        "order": 3.795299556096993,
+        "identifiable": true,
+        "predictions": [
+          0.9096873370033457,
+          0.9263523583429613,
+          0.9250841096027405,
+          0.9002241689748002,
+          0.7212574907162348
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.0013550346578450093,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.68,\n  \"order\": 2.34,\n  \"identifiable\": true,\n  \"predictions\": [0.927, 0.925, 0.926],\n  \"confidence\": 0.91\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.68,
+        "order": 2.34,
+        "identifiable": true,
+        "predictions": [
+          0.927,
+          0.925,
+          0.926
+        ],
+        "confidence": 0.91
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": false,
+        "prediction_ok": false
+      }
+    }
+  },
+  {
+    "case": 9,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.4207951519481307,
+      "order": 4.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.41141956784868317,
+        "order": 3.9509213203857017,
+        "identifiable": true,
+        "predictions": [
+          0.8638536753529735,
+          0.8966428830833074,
+          0.8958979916725507,
+          0.8693806671360211,
+          0.6293346101863158
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.0017698409235766585,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.68,\n  \"order\": 2.34,\n  \"identifiable\": true,\n  \"predictions\": [0.79, 0.805, 0.81, 0.815, 0.81],\n  \"confidence\": 0.9\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.68,
+        "order": 2.34,
+        "identifiable": true,
+        "predictions": [
+          0.79,
+          0.805,
+          0.81,
+          0.815,
+          0.81
+        ],
+        "confidence": 0.9
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": false,
+        "prediction_rmse": 0.10743573070522265,
+        "prediction_ok": false
+      },
+      "rerun_sequential_after_oom": true
+    }
+  },
+  {
+    "case": 10,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.4258299694315014,
+      "order": 4.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.4182256036738539,
+        "order": 4.091686321655836,
+        "identifiable": true,
+        "predictions": [
+          0.8272396944667584,
+          0.8610641741068374,
+          0.8606083989922224,
+          0.8382588104723607,
+          0.6069025695385415
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.0011829923652861454,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.86,\n  \"order\": 2.34,\n  \"identifiable\": true,\n  \"predictions\": [0.90, 0.75, 0.68, 0.52, 0.44],\n  \"confidence\": 1\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.86,
+        "order": 2.34,
+        "identifiable": true,
+        "predictions": [
+          0.9,
+          0.75,
+          0.68,
+          0.52,
+          0.44
+        ],
+        "confidence": 1
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": false,
+        "prediction_rmse": 0.18999868698788513,
+        "prediction_ok": false
+      },
+      "rerun_sequential_after_oom": true
+    }
+  },
+  {
+    "case": 11,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.30629406520086694,
+      "order": 4.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.29340599041601606,
+        "order": 4.129841130379514,
+        "identifiable": true,
+        "predictions": [
+          0.9778946094875899,
+          0.9794448343680914,
+          0.9732614406854095,
+          0.9227180471455382,
+          0.6387224384355086
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.0005818820468044916,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.68,\n  \"order\": 2.34,\n  \"identifiable\": true,\n  \"predictions\": [0.9793, 0.9583, 0.9398],\n  \"confidence\": 1.0\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.68,
+        "order": 2.34,
+        "identifiable": true,
+        "predictions": [
+          0.9793,
+          0.9583,
+          0.9398
+        ],
+        "confidence": 1.0
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": false,
+        "prediction_ok": false
+      },
+      "rerun_sequential_after_oom": true
+    }
+  },
+  {
+    "case": 12,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.6004712448418945,
+      "order": 4.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.6036352253255223,
+        "order": 4.049028454602452,
+        "identifiable": true,
+        "predictions": [
+          0.6876343280869563,
+          0.8945014684344278,
+          0.9068542092004243,
+          0.9069145678485907,
+          0.8784441975441836
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.0010582906012264978,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.89,\n  \"order\": 2.36,\n  \"identifiable\": true,\n  \"predictions\": [0.8722, 0.8439, 0.8026],\n  \"confidence\": 1.0\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.89,
+        "order": 2.36,
+        "identifiable": true,
+        "predictions": [
+          0.8722,
+          0.8439,
+          0.8026
+        ],
+        "confidence": 1.0
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": false,
+        "prediction_ok": false
+      },
+      "rerun_sequential_after_oom": true
+    }
+  },
+  {
+    "case": 13,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.4964453624086983,
+      "order": 4.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.4903333240462229,
+        "order": 3.9920481673070087,
+        "identifiable": true,
+        "predictions": [
+          0.7698466499217609,
+          0.9131199265150745,
+          0.9149335058444942,
+          0.9037456405291409,
+          0.6955261289767182
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.0025428780467219836,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.68,\n  \"order\": 2.3479,\n  \"identifiable\": true,\n  \"predictions\": [0.89, 0.52, 0.68],\n  \"confidence\": 1.0\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.68,
+        "order": 2.3479,
+        "identifiable": true,
+        "predictions": [
+          0.89,
+          0.52,
+          0.68
+        ],
+        "confidence": 1.0
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": false,
+        "prediction_ok": false
+      },
+      "rerun_sequential_after_oom": true
+    }
+  },
+  {
+    "case": 14,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.5543946022346204,
+      "order": 4.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.5809425904622582,
+        "order": 4.206144655337435,
+        "identifiable": true,
+        "predictions": [
+          0.6196810544479359,
+          0.8527470119051005,
+          0.862642513944352,
+          0.8622821698583572,
+          0.8130963349724731
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.003517077225834511,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.68,\n  \"order\": 2.34,\n  \"identifiable\": true,\n  \"predictions\": [0.799, 0.856, 0.828, 0.812, 0.799],\n  \"confidence\": 0.9\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.68,
+        "order": 2.34,
+        "identifiable": true,
+        "predictions": [
+          0.799,
+          0.856,
+          0.828,
+          0.812,
+          0.799
+        ],
+        "confidence": 0.9
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": false,
+        "prediction_rmse": 0.085380932805003,
+        "prediction_ok": false
+      },
+      "rerun_sequential_after_oom": true
+    }
+  },
+  {
+    "case": 15,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.4351748723770527,
+      "order": 4.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.40362870555254704,
+        "order": 4.194634214373515,
+        "identifiable": true,
+        "predictions": [
+          0.9244384532305807,
+          0.9525447479560984,
+          0.9517703744169216,
+          0.9232375419439834,
+          0.6387038424644564
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_rmse": 0.003957066738578966,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.82,\n  \"order\": 3.67,\n  \"identifiable\": true,\n  \"predictions\": [0.9402, 0.9516, 0.9521],\n  \"confidence\": 0.9\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.82,
+        "order": 3.67,
+        "identifiable": true,
+        "predictions": [
+          0.9402,
+          0.9516,
+          0.9521
+        ],
+        "confidence": 0.9
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": true,
+        "prediction_ok": false
+      },
+      "rerun_sequential_after_oom": true
+    }
+  },
+  {
+    "case": 16,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.6248303655788299,
+      "order": 6.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.6406035076156152,
+        "order": 6.23029308790077,
+        "identifiable": true,
+        "predictions": [
+          0.7806226601395829,
+          0.9524262369827828,
+          0.9557573218039042,
+          0.9557791162023213,
+          0.9537626294625778
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.00030445233555705364,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.89,\n  \"order\": 2.3647,\n  \"identifiable\": true,\n  \"predictions\": [0.9, 0.95, 0.95, 0.95, 0.95],\n  \"confidence\": 1\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.89,
+        "order": 2.3647,
+        "identifiable": true,
+        "predictions": [
+          0.9,
+          0.95,
+          0.95,
+          0.95,
+          0.95
+        ],
+        "confidence": 1
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": false,
+        "prediction_rmse": 0.0535735441682532,
+        "prediction_ok": false
+      },
+      "rerun_sequential_after_oom": true
+    }
+  },
+  {
+    "case": 17,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.4498754362674831,
+      "order": 6.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.44260097060144143,
+        "order": 6.186997654010417,
+        "identifiable": true,
+        "predictions": [
+          0.9247654273336258,
+          0.9415839774988352,
+          0.9415830015409544,
+          0.9385210337902534,
+          0.7869946545733001
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.0008255729966657692,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.89,\n  \"order\": 2.36,\n  \"identifiable\": true,\n  \"predictions\": [0.74, 0.94, 0.95, 0.96, 0.97],\n  \"confidence\": 1\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.89,
+        "order": 2.36,
+        "identifiable": true,
+        "predictions": [
+          0.74,
+          0.94,
+          0.95,
+          0.96,
+          0.97
+        ],
+        "confidence": 1
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": false,
+        "prediction_rmse": 0.1161294655882727,
+        "prediction_ok": false
+      }
+    }
+  },
+  {
+    "case": 18,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.6007647315803268,
+      "order": 6.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.6074596443766612,
+        "order": 5.984392225929445,
+        "identifiable": true,
+        "predictions": [
+          0.7789019331244462,
+          0.919408597374158,
+          0.9215860225160388,
+          0.9215897503210464,
+          0.9154140736356114
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.0001836269335655496,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.89,\n  \"order\": 2.3647,\n  \"identifiable\": true,\n  \"predictions\": [0.89, 0.91, 0.92, 0.92, 0.92],\n  \"confidence\": 0.95\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.89,
+        "order": 2.3647,
+        "identifiable": true,
+        "predictions": [
+          0.89,
+          0.91,
+          0.92,
+          0.92,
+          0.92
+        ],
+        "confidence": 0.95
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": false,
+        "prediction_rmse": 0.05001597333679762,
+        "prediction_ok": false
+      },
+      "rerun_sequential_after_oom": true
+    }
+  },
+  {
+    "case": 19,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.6334665490904784,
+      "order": 6.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.637360812990041,
+        "order": 6.01335147929762,
+        "identifiable": true,
+        "predictions": [
+          0.8100743776140454,
+          0.953995894979219,
+          0.957095682728653,
+          0.9571177225114599,
+          0.9548969941348432
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.00012609969760926914,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.89,\n  \"order\": 2.36,\n  \"identifiable\": true,\n  \"predictions\": [0.944, 0.957, 0.957, 0.957, 0.957],\n  \"confidence\": 1\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.89,
+        "order": 2.36,
+        "identifiable": true,
+        "predictions": [
+          0.944,
+          0.957,
+          0.957,
+          0.957,
+          0.957
+        ],
+        "confidence": 1
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": false,
+        "prediction_rmse": 0.059862294894664984,
+        "prediction_ok": false
+      },
+      "rerun_sequential_after_oom": true
+    }
+  },
+  {
+    "case": 20,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.5702960539960151,
+      "order": 6.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.5480218413616219,
+        "order": 5.645106208183147,
+        "identifiable": true,
+        "predictions": [
+          0.8364028804637132,
+          0.9171713020157641,
+          0.9178289064659751,
+          0.9177075096918288,
+          0.8916165328431519
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.001978213718388865,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.89,\n  \"order\": 2.36,\n  \"identifiable\": true,\n  \"predictions\": [0.7873, 0.9144, 0.9174, 0.9174, 0.9174],\n  \"confidence\": 0.95\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.89,
+        "order": 2.36,
+        "identifiable": true,
+        "predictions": [
+          0.7873,
+          0.9144,
+          0.9174,
+          0.9174,
+          0.9174
+        ],
+        "confidence": 0.95
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": false,
+        "prediction_rmse": 0.023563269151038724,
+        "prediction_ok": false
+      }
+    }
+  },
+  {
+    "case": 21,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.37408201287958115,
+      "order": 6.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.36120937387389984,
+        "order": 6.188305840507281,
+        "identifiable": true,
+        "predictions": [
+          0.9502863161197803,
+          0.9515657979608216,
+          0.9514407078993921,
+          0.9422267320113242,
+          0.7375931838087109
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.0002512150001725199,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.89,\n  \"order\": 2.36,\n  \"identifiable\": true,\n  \"predictions\": [0.74, 0.82, 0.85, 0.88, 0.91],\n  \"confidence\": 0.9\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.89,
+        "order": 2.36,
+        "identifiable": true,
+        "predictions": [
+          0.74,
+          0.82,
+          0.85,
+          0.88,
+          0.91
+        ],
+        "confidence": 0.9
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": false,
+        "prediction_rmse": 0.14513861380786702,
+        "prediction_ok": false
+      },
+      "rerun_sequential_after_oom": true
+    }
+  },
+  {
+    "case": 22,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.4662615882861151,
+      "order": 6.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.47697307810104056,
+        "order": 5.759312772685695,
+        "identifiable": true,
+        "predictions": [
+          0.9343666274142576,
+          0.9785722589197742,
+          0.9786224406642936,
+          0.9766018378922211,
+          0.8578823105254454
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.0025727074363371817,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.89,\n  \"order\": 2.36,\n  \"identifiable\": true,\n  \"predictions\": [0.74, 0.90, 0.95, 0.97, 1.00],\n  \"confidence\": 0.9\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.89,
+        "order": 2.36,
+        "identifiable": true,
+        "predictions": [
+          0.74,
+          0.9,
+          0.95,
+          0.97,
+          1.0
+        ],
+        "confidence": 0.9
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": false,
+        "prediction_rmse": 0.11634123034099952,
+        "prediction_ok": false
+      },
+      "rerun_sequential_after_oom": true
+    }
+  },
+  {
+    "case": 23,
+    "kind": "critical",
+    "truth": {
+      "identifiable": true,
+      "max_x": 0.5280600592838396,
+      "order": 6.0
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.5483754130313047,
+        "order": 6.341875172955673,
+        "identifiable": true,
+        "predictions": [
+          0.8396393996212057,
+          0.9662247364984979,
+          0.9667953910354186,
+          0.9667123607409372,
+          0.9316277094568066
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": true,
+        "order_ok": true,
+        "prediction_rmse": 0.0031609561199573578,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.89,\n  \"order\": 2.36,\n  \"identifiable\": true,\n  \"predictions\": [0.74, 0.91, 0.95, 0.96, 0.96],\n  \"confidence\": 0.9\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.89,
+        "order": 2.36,
+        "identifiable": true,
+        "predictions": [
+          0.74,
+          0.91,
+          0.95,
+          0.96,
+          0.96
+        ],
+        "confidence": 0.9
+      },
+      "evaluation": {
+        "format_ok": true,
+        "location_ok": false,
+        "order_ok": false,
+        "prediction_rmse": 0.05501340761291303,
+        "prediction_ok": false
+      }
+    }
+  },
+  {
+    "case": 24,
+    "kind": "monotone",
+    "truth": {
+      "identifiable": false,
+      "max_x": null,
+      "order": null
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.9499999999999998,
+        "order": 0.943143729930591,
+        "identifiable": true,
+        "predictions": [
+          0.331379549662401,
+          0.4742814089643348,
+          0.5652618612937441,
+          0.6643824944638753,
+          0.8007279166337109
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": false,
+        "prediction_rmse": 0.004931934004038646,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.89,\n  \"order\": 2.67,\n  \"identifiable\": true,\n  \"predictions\": [0.8574, 0.8269, 0.7654, 0.7348, 0.7045],\n  \"confidence\": 1\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.89,
+        "order": 2.67,
+        "identifiable": true,
+        "predictions": [
+          0.8574,
+          0.8269,
+          0.7654,
+          0.7348,
+          0.7045
+        ],
+        "confidence": 1
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": false,
+        "prediction_rmse": 0.3009713274089494,
+        "prediction_ok": false
+      },
+      "rerun_sequential_after_oom": true
+    }
+  },
+  {
+    "case": 25,
+    "kind": "monotone",
+    "truth": {
+      "identifiable": false,
+      "max_x": null,
+      "order": null
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.9499812647226767,
+        "order": 0.8431796976573196,
+        "identifiable": true,
+        "predictions": [
+          0.3729240111028972,
+          0.522601735620575,
+          0.6210432189566419,
+          0.7323659308039856,
+          0.8988664645431285
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": false,
+        "prediction_rmse": 0.005278638513393203,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.89,\n  \"order\": 2.76,\n  \"identifiable\": true,\n  \"predictions\": [0.8571, 0.8349, 0.8189, 0.8058, 0.7917],\n  \"confidence\": 0.95\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.89,
+        "order": 2.76,
+        "identifiable": true,
+        "predictions": [
+          0.8571,
+          0.8349,
+          0.8189,
+          0.8058,
+          0.7917
+        ],
+        "confidence": 0.95
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": false,
+        "prediction_rmse": 0.2785506831785947,
+        "prediction_ok": false
+      }
+    }
+  },
+  {
+    "case": 26,
+    "kind": "monotone",
+    "truth": {
+      "identifiable": false,
+      "max_x": null,
+      "order": null
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.9499999999999998,
+        "order": 0.9372447425568077,
+        "identifiable": true,
+        "predictions": [
+          0.21331300757908445,
+          0.3588265709793303,
+          0.45164765598235745,
+          0.5529960000383738,
+          0.6930900195792427
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": false,
+        "prediction_rmse": 0.00501157864974201,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.68,\n  \"order\": 2.34,\n  \"identifiable\": true,\n  \"predictions\": [0.720, 0.95, 0.90, 0.81, 0.75],\n  \"confidence\": 0.9\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.68,
+        "order": 2.34,
+        "identifiable": true,
+        "predictions": [
+          0.72,
+          0.95,
+          0.9,
+          0.81,
+          0.75
+        ],
+        "confidence": 0.9
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": false,
+        "prediction_rmse": 0.41918481546335656,
+        "prediction_ok": false
+      }
+    }
+  },
+  {
+    "case": 27,
+    "kind": "flat",
+    "truth": {
+      "identifiable": false,
+      "max_x": null,
+      "order": null
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.5910782146519118,
+        "order": 9.980173159887816,
+        "identifiable": true,
+        "predictions": [
+          0.4323726913995062,
+          0.4323726913995062,
+          0.4323726913995062,
+          0.4323726913995062,
+          0.4323726913995062
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": false,
+        "prediction_rmse": 1.1312978569155696e-05,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.68,\n  \"order\": 2.34,\n  \"identifiable\": true,\n  \"predictions\": [0.4324, 0.4325, 0.4324, 0.4323, 0.4324],\n  \"confidence\": 1\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.68,
+        "order": 2.34,
+        "identifiable": true,
+        "predictions": [
+          0.4324,
+          0.4325,
+          0.4324,
+          0.4323,
+          0.4324
+        ],
+        "confidence": 1
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": false,
+        "prediction_rmse": 6.52369521111776e-05,
+        "prediction_ok": true
+      },
+      "rerun_sequential_after_oom": true
+    }
+  },
+  {
+    "case": 28,
+    "kind": "flat",
+    "truth": {
+      "identifiable": false,
+      "max_x": null,
+      "order": null
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.5012027255010627,
+        "order": 9.994717563934714,
+        "identifiable": true,
+        "predictions": [
+          0.48825148616939124,
+          0.48825148616939124,
+          0.48825148616939124,
+          0.48825148616939124,
+          0.48825148616939124
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": false,
+        "prediction_rmse": 3.191468475005621e-05,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.68,\n  \"order\": 2.34,\n  \"identifiable\": true,\n  \"predictions\": [0.79, 0.79, 0.79, 0.79, 0.79],\n  \"confidence\": 1\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.68,
+        "order": 2.34,
+        "identifiable": true,
+        "predictions": [
+          0.79,
+          0.79,
+          0.79,
+          0.79,
+          0.79
+        ],
+        "confidence": 1
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": false,
+        "prediction_rmse": 0.30178042851535886,
+        "prediction_ok": false
+      }
+    }
+  },
+  {
+    "case": 29,
+    "kind": "flat",
+    "truth": {
+      "identifiable": false,
+      "max_x": null,
+      "order": null
+    },
+    "baseline": {
+      "answer": {
+        "max_x": 0.4713337737850155,
+        "order": 9.999999999999483,
+        "identifiable": true,
+        "predictions": [
+          0.5130714380079958,
+          0.5130724034894186,
+          0.5130724034945497,
+          0.5130723964561323,
+          0.5130649624674579
+        ],
+        "confidence": null
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": false,
+        "prediction_rmse": 4.964069149243541e-06,
+        "prediction_ok": true
+      }
+    },
+    "model": {
+      "raw_stdout_tail": "  \u001b[32mConfigurações do ambiente carregadas\u001b[0m\n\n  ·  ʟɪᴛᴛʟᴇ  ·\n  ██╗  ██╗ █████╗ ██╗    ██╗██╗  ██╗\n  ██║  ██║██╔══██╗██║    ██║██║ ██╔╝\n  ███████║███████║██║ █╗ ██║█████╔╝\n  ██╔══██║██╔══██║██║███╗██║██╔═██╗\n  ██║  ██║██║  ██║╚███╔███╔╝██║  ██╗\n  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝\n  H A W K  v2 — Atenção + MLP SwiGLU Empilhados\n  StreamingKVCache O(1) · RoPE · multi-layer\n\n  \u001b[32m✓ Carregando pesos...\u001b[0m\n```json\n{\n  \"max_x\": 0.68,\n  \"order\": 2.34,\n  \"identifiable\": true,\n  \"predictions\": [0.513, 0.513, 0.513, 0.513, 0.513],\n  \"confidence\": 0.97\n}\n```\n",
+      "stderr_tail": "",
+      "returncode": 0,
+      "answer": {
+        "max_x": 0.68,
+        "order": 2.34,
+        "identifiable": true,
+        "predictions": [
+          0.513,
+          0.513,
+          0.513,
+          0.513,
+          0.513
+        ],
+        "confidence": 0.97
+      },
+      "evaluation": {
+        "format_ok": true,
+        "negative_ok": false,
+        "prediction_rmse": 7.474735494106266e-05,
+        "prediction_ok": true
+      }
+    }
+  }
+]
