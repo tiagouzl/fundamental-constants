@@ -1,0 +1,534 @@
+[
+  {
+    "kind": "lorentziana",
+    "seed": 20261391,
+    "A_flexivel": {
+      "ood_rmse": 0.1466220463474286,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.3650086693067311,
+      "abstain": true,
+      "expression": "((0.413 + x) - sq((0.918 * x)))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.049094259630665354,
+      "abstain": false,
+      "invariant": "simetrico"
+    },
+    "D_estrutural": {
+      "ood_rmse": 0.013318962973775737,
+      "abstain": false,
+      "structure": "logy~log(x-0.5)"
+    },
+    "E_seletivo": {
+      "ood_rmse": 0.1466220463474286,
+      "abstain": false,
+      "chosen": "A"
+    }
+  },
+  {
+    "kind": "lorentziana",
+    "seed": 20261392,
+    "A_flexivel": {
+      "ood_rmse": 0.0922558404788078,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.4482050726866286,
+      "abstain": false,
+      "expression": "((0.497 + x) - sq(x))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.03967857800639835,
+      "abstain": false,
+      "invariant": "simetrico"
+    },
+    "D_estrutural": {
+      "ood_rmse": 0.015020270732873308,
+      "abstain": false,
+      "structure": "y~log(x-0.5)"
+    },
+    "E_seletivo": {
+      "ood_rmse": 0.0922558404788078,
+      "abstain": false,
+      "chosen": "A"
+    }
+  },
+  {
+    "kind": "sinc",
+    "seed": 20261393,
+    "A_flexivel": {
+      "ood_rmse": 0.06027758923703065,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.3273283035924869,
+      "abstain": false,
+      "expression": "sqrtabs((logabs(sqrtabs(((x / 0.604) - 0.654))) * x))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.5301011106738718,
+      "abstain": false,
+      "invariant": "periodico"
+    },
+    "D_estrutural": {
+      "ood_rmse": 0.1150435044967012,
+      "abstain": true,
+      "structure": "logy~inv(x-0.0)"
+    },
+    "E_seletivo": {
+      "ood_rmse": 0.06027758923703065,
+      "abstain": false,
+      "chosen": "A"
+    }
+  },
+  {
+    "kind": "sinc",
+    "seed": 20261394,
+    "A_flexivel": {
+      "ood_rmse": 0.07790047862048367,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 8.94894793558333,
+      "abstain": false,
+      "expression": "sq(((sq((((1.008 + sq(x)) - inv((exp(x) / (x - -3.254)))) * (0.259 + x))) + x) * (x - 1.370)))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.21108758112443268,
+      "abstain": false,
+      "invariant": "simetrico"
+    },
+    "D_estrutural": {
+      "ood_rmse": 0.13531278575542163,
+      "abstain": true,
+      "structure": "logy~inv(x-0.0)"
+    },
+    "E_seletivo": {
+      "ood_rmse": 0.07790047862048367,
+      "abstain": false,
+      "chosen": "A"
+    }
+  },
+  {
+    "kind": "logcosh",
+    "seed": 20261395,
+    "A_flexivel": {
+      "ood_rmse": 0.09687866154890155,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.14007000543296072,
+      "abstain": false,
+      "expression": "sqrtabs(((0.297 * exp(sqrtabs(((-0.433 + sq(x)) * x)))) * (x - 0.332)))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.040868831003272856,
+      "abstain": false,
+      "invariant": "simetrico"
+    },
+    "D_estrutural": {
+      "ood_rmse": 0.18427022526988943,
+      "abstain": false,
+      "structure": "invy~quad(x--0.5)"
+    },
+    "E_seletivo": {
+      "ood_rmse": 0.09687866154890155,
+      "abstain": false,
+      "chosen": "A"
+    }
+  },
+  {
+    "kind": "logcosh",
+    "seed": 20261396,
+    "A_flexivel": {
+      "ood_rmse": 0.027544513097845273,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.05440228082158083,
+      "abstain": false,
+      "expression": "sqrtabs((logabs((((-1.730 * x) + exp(x)) + 0.320)) / -1.247))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.012523070714052056,
+      "abstain": false,
+      "invariant": "simetrico"
+    },
+    "D_estrutural": {
+      "ood_rmse": 0.07324812510248921,
+      "abstain": true,
+      "structure": "invy~log(x-0.5)"
+    },
+    "E_seletivo": {
+      "ood_rmse": 0.027544513097845273,
+      "abstain": false,
+      "chosen": "A"
+    }
+  },
+  {
+    "kind": "raiz_quad",
+    "seed": 20261397,
+    "A_flexivel": {
+      "ood_rmse": 0.04843387396596918,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.008722180528111386,
+      "abstain": false,
+      "expression": "sin((((-0.182 * x) + 0.588) + sin(((((0.269 * x) * 1.735) * cos((0.766 + x))) / -0.718))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.013087104270918538,
+      "abstain": false,
+      "invariant": "simetrico"
+    },
+    "D_estrutural": {
+      "ood_rmse": 0.06706205580736768,
+      "abstain": true,
+      "structure": "invy~log(x-0.5)"
+    },
+    "E_seletivo": {
+      "ood_rmse": 0.04843387396596918,
+      "abstain": false,
+      "chosen": "A"
+    }
+  },
+  {
+    "kind": "raiz_quad",
+    "seed": 20261398,
+    "A_flexivel": {
+      "ood_rmse": 0.04161111339944742,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.06931716191910268,
+      "abstain": false,
+      "expression": "cos(sqrtabs(sqrtabs((((x / -0.770) * cos(x)) - 0.526))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.016434516128774987,
+      "abstain": false,
+      "invariant": "periodico"
+    },
+    "D_estrutural": {
+      "ood_rmse": 0.09343695781132688,
+      "abstain": true,
+      "structure": "invy~log(x--0.5)"
+    },
+    "E_seletivo": {
+      "ood_rmse": 0.016434516128774987,
+      "abstain": false,
+      "chosen": "C"
+    }
+  },
+  {
+    "kind": "cos2_amort",
+    "seed": 20261399,
+    "A_flexivel": {
+      "ood_rmse": 0.07813141292848494,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.4330142150787461,
+      "abstain": false,
+      "expression": "((sqrtabs(x) - x) + 0.293)"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.29970944823987217,
+      "abstain": false,
+      "invariant": "escala"
+    },
+    "D_estrutural": {
+      "ood_rmse": 0.23851039585048547,
+      "abstain": true,
+      "structure": "invy~sqrt(x-0.5)"
+    },
+    "E_seletivo": {
+      "ood_rmse": 0.07813141292848494,
+      "abstain": false,
+      "chosen": "A"
+    }
+  },
+  {
+    "kind": "cos2_amort",
+    "seed": 20261400,
+    "A_flexivel": {
+      "ood_rmse": 0.2351509937921815,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.7131234499789815,
+      "abstain": false,
+      "expression": "(sqrtabs(sqrtabs(x)) / (0.876 + x))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.35705297772132644,
+      "abstain": false,
+      "invariant": "escala"
+    },
+    "D_estrutural": {
+      "ood_rmse": 0.3208178556852063,
+      "abstain": true,
+      "structure": "invy~inv(x-0.0)"
+    },
+    "E_seletivo": {
+      "ood_rmse": 0.2351509937921815,
+      "abstain": false,
+      "chosen": "A"
+    }
+  },
+  {
+    "kind": "impar_gauss",
+    "seed": 20261401,
+    "A_flexivel": {
+      "ood_rmse": 0.026306347215344136,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.00019497648585600655,
+      "abstain": true,
+      "expression": "0.389"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.18351745230790795,
+      "abstain": false,
+      "invariant": "periodico"
+    },
+    "D_estrutural": {
+      "ood_rmse": 0.02956488348272079,
+      "abstain": false,
+      "structure": "y~inv(x-0.5)"
+    },
+    "E_seletivo": {
+      "ood_rmse": 0.026306347215344136,
+      "abstain": false,
+      "chosen": "A"
+    }
+  },
+  {
+    "kind": "impar_gauss",
+    "seed": 20261402,
+    "A_flexivel": {
+      "ood_rmse": 0.013620300970329449,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.2285061148182439,
+      "abstain": true,
+      "expression": "sqrtabs(((x - 0.258) / -2.401))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.16072334169885674,
+      "abstain": false,
+      "invariant": "periodico"
+    },
+    "D_estrutural": {
+      "ood_rmse": 0.039450069597544636,
+      "abstain": false,
+      "structure": "y~inv(x-0.5)"
+    },
+    "E_seletivo": {
+      "ood_rmse": 0.013620300970329449,
+      "abstain": false,
+      "chosen": "A"
+    }
+  },
+  {
+    "kind": "adv_cauda_linear",
+    "seed": 20261403,
+    "A_flexivel": {
+      "ood_rmse": 0.06713121828859213,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.16711995246065847,
+      "abstain": false,
+      "expression": "(x - 0.075)"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.0401050417457214,
+      "abstain": false,
+      "invariant": "saturante"
+    },
+    "D_estrutural": {
+      "ood_rmse": 0.06944651926625954,
+      "abstain": false,
+      "structure": "y~sqrt(x-0.5)"
+    },
+    "E_seletivo": {
+      "ood_rmse": 0.06713121828859213,
+      "abstain": false,
+      "chosen": "A"
+    }
+  },
+  {
+    "kind": "adv_cauda_linear",
+    "seed": 20261404,
+    "A_flexivel": {
+      "ood_rmse": 0.09138463485263508,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.1626200391144919,
+      "abstain": false,
+      "expression": "(1.087 * x)"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.044511959236680235,
+      "abstain": false,
+      "invariant": "saturante"
+    },
+    "D_estrutural": {
+      "ood_rmse": 0.06523009360411018,
+      "abstain": false,
+      "structure": "y~sqrt(x-0.5)"
+    },
+    "E_seletivo": {
+      "ood_rmse": 0.09138463485263508,
+      "abstain": false,
+      "chosen": "A"
+    }
+  },
+  {
+    "kind": "adv_pico_assim",
+    "seed": 20261405,
+    "A_flexivel": {
+      "ood_rmse": 0.1553379455205048,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.1834854113026114,
+      "abstain": false,
+      "expression": "(cos(sin((-1.975 / x))) * sin(((sq(cos(logabs(x))) + x) * x)))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.12404584142795563,
+      "abstain": false,
+      "invariant": "simetrico"
+    },
+    "D_estrutural": {
+      "ood_rmse": 0.13062387949554857,
+      "abstain": false,
+      "structure": "logy~inv(x-0.5)"
+    },
+    "E_seletivo": {
+      "ood_rmse": 0.1553379455205048,
+      "abstain": false,
+      "chosen": "A"
+    }
+  },
+  {
+    "kind": "adv_pico_assim",
+    "seed": 20261406,
+    "A_flexivel": {
+      "ood_rmse": 0.18581903523372842,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.017840209031139483,
+      "abstain": false,
+      "expression": "sq(sin((0.254 + sq(sq(sq(sin((sin((x / 0.939)) + sqrtabs(x)))))))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.13234059019540795,
+      "abstain": false,
+      "invariant": "simetrico"
+    },
+    "D_estrutural": {
+      "ood_rmse": 0.16631356230674685,
+      "abstain": false,
+      "structure": "logy~inv(x-0.5)"
+    },
+    "E_seletivo": {
+      "ood_rmse": 0.18581903523372842,
+      "abstain": false,
+      "chosen": "A"
+    }
+  },
+  {
+    "kind": "noise",
+    "seed": 20261407,
+    "A_flexivel": {
+      "ood_rmse": 0.035245222280394374,
+      "abstain": true
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.007649411505714464,
+      "abstain": true,
+      "expression": "0.492"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.011259557856503993,
+      "abstain": true,
+      "invariant": "simetrico"
+    },
+    "D_estrutural": {
+      "ood_rmse": 0.01442468774152881,
+      "abstain": true,
+      "structure": "y~inv(x-0.0)"
+    },
+    "E_seletivo": {
+      "ood_rmse": 0.01442468774152881,
+      "abstain": true,
+      "chosen": "D"
+    }
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261408,
+    "A_flexivel": {
+      "ood_rmse": 1.0553886590511747,
+      "abstain": true
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.9433981132056604,
+      "abstain": true,
+      "expression": "x"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.8851266176890794,
+      "abstain": true,
+      "invariant": "simetrico"
+    },
+    "D_estrutural": {
+      "ood_rmse": 1.5928719971447296,
+      "abstain": true,
+      "structure": "sqrty~quad(x-0.5)"
+    },
+    "E_seletivo": {
+      "ood_rmse": 1.0553886590511747,
+      "abstain": true,
+      "chosen": "A"
+    }
+  },
+  {
+    "kind": "constant",
+    "seed": 20261409,
+    "A_flexivel": {
+      "ood_rmse": 0.015325534383484269,
+      "abstain": true
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.0018913345367438381,
+      "abstain": true,
+      "expression": "0.702"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.02443836266600832,
+      "abstain": true,
+      "invariant": "simetrico"
+    },
+    "D_estrutural": {
+      "ood_rmse": 0.004577144995384369,
+      "abstain": true,
+      "structure": "logy~log(x-0.5)"
+    },
+    "E_seletivo": {
+      "ood_rmse": 0.015325534383484269,
+      "abstain": true,
+      "chosen": "A"
+    }
+  }
+]
