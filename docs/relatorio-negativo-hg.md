@@ -33,3 +33,15 @@ estrutura simbolica de preditor que generaliza melhor
 (kernel). Repositorio publico para auditoria:
 github.com/tiagouzl/fundamental-constants — protocolos
 commitados antes dos resultados em cada experimento.
+
+## Errata (auditoria externa, 2026-12-24)
+
+O HG-08 deu a A e B apenas u=(x-centro)^2, apagando o sinal;
+6 das 12 familias nao sao pares e tiveram recuperacao 0/24.
+Ablacao post-hoc com u=x-centro: A 13->21, B 13->27,
+medianas 0.025/0.016 vs kernel 0.058. A decisao de encerrar
+se mantem (A nao vence B), mas a conclusao sobre o kernel e
+a degradacao 0.033->0.116 eram em grande parte artefato da
+entrada par. A/B tambem recebiam o centro verdadeiro; o
+kernel nao. Correcao: HG-08b pre-registrado, sementes novas,
+centro inferido, duas transformacoes disponiveis.
