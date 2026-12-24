@@ -1,0 +1,332 @@
+[
+  {
+    "kind": "tanh_sat",
+    "seed": 20261351,
+    "A_flexivel": {
+      "ood_rmse": 0.07449931725541831,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.2756321288062777,
+      "abstain": false,
+      "expression": "((-0.706 + sqrtabs((-0.207 + sin(((0.692 + x) * x))))) + x)"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.002927825207568556,
+      "abstain": false,
+      "invariant": "saturante"
+    },
+    "D_hibrido": {
+      "ood_rmse": 0.0717242947333958,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "tanh_sat",
+    "seed": 20261352,
+    "A_flexivel": {
+      "ood_rmse": 0.15517703562588667,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.35750600845187613,
+      "abstain": false,
+      "expression": "x"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.0012215737045956083,
+      "abstain": false,
+      "invariant": "saturante"
+    },
+    "D_hibrido": {
+      "ood_rmse": 0.08184469765359378,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "raiz_linear",
+    "seed": 20261353,
+    "A_flexivel": {
+      "ood_rmse": 0.02204433568627407,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.09500837729006294,
+      "abstain": false,
+      "expression": "(((-3.808 - sin(((((0.861 - sin((0.899 + x))) / -0.153) * 1.527) + x))) / -4.282) * 0.372)"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.14978243338819366,
+      "abstain": false,
+      "invariant": "saturante"
+    },
+    "D_hibrido": {
+      "ood_rmse": 0.0707932774342768,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "raiz_linear",
+    "seed": 20261354,
+    "A_flexivel": {
+      "ood_rmse": 0.18332512127301043,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.26390368859130364,
+      "abstain": false,
+      "expression": "(x - logabs((0.606 + x)))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.0921976948251301,
+      "abstain": false,
+      "invariant": "simetrico"
+    },
+    "D_hibrido": {
+      "ood_rmse": 0.034443556366258954,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "cubico",
+    "seed": 20261355,
+    "A_flexivel": {
+      "ood_rmse": 0.28162477260024205,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.16710385606583664,
+      "abstain": false,
+      "expression": "((((0.813 * x) * sq(x)) * sin(x)) + 0.439)"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.01826042930030377,
+      "abstain": false,
+      "invariant": "simetrico"
+    },
+    "D_hibrido": {
+      "ood_rmse": 0.1420646033717942,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "cubico",
+    "seed": 20261356,
+    "A_flexivel": {
+      "ood_rmse": 0.2541783678426491,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.07837873788023927,
+      "abstain": false,
+      "expression": "(((sqrtabs(((x + x) * x)) * sqrtabs((0.615 * x))) * x) + 0.585)"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.0203548560850049,
+      "abstain": false,
+      "invariant": "escala"
+    },
+    "D_hibrido": {
+      "ood_rmse": 0.09559283662078776,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "exp_osc",
+    "seed": 20261357,
+    "A_flexivel": {
+      "ood_rmse": 0.28990791160588497,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.5295269716740295,
+      "abstain": false,
+      "expression": "cos((x / (-0.103 - x)))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.6124812802584015,
+      "abstain": false,
+      "invariant": "simetrico"
+    },
+    "D_hibrido": {
+      "ood_rmse": 0.31234639261507013,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "exp_osc",
+    "seed": 20261358,
+    "A_flexivel": {
+      "ood_rmse": 0.017795581542854263,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.8584515179157577,
+      "abstain": false,
+      "expression": "sqrtabs(logabs((0.562 + x)))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.7024557842326328,
+      "abstain": false,
+      "invariant": "simetrico"
+    },
+    "D_hibrido": {
+      "ood_rmse": 0.5161516719983593,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "logistica",
+    "seed": 20261359,
+    "A_flexivel": {
+      "ood_rmse": 0.3721245147554543,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.06807125685307518,
+      "abstain": false,
+      "expression": "sq(sin((-1.869 * sin(((0.200 + sq(sin(x))) * sq(sin((0.600 + x))))))))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.0034364627352484294,
+      "abstain": false,
+      "invariant": "saturante"
+    },
+    "D_hibrido": {
+      "ood_rmse": 0.14146054143851294,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "logistica",
+    "seed": 20261360,
+    "A_flexivel": {
+      "ood_rmse": 0.03639014223881109,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.2880561932091702,
+      "abstain": false,
+      "expression": "sq(sin((1.492 * x)))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.004065591073892751,
+      "abstain": false,
+      "invariant": "saturante"
+    },
+    "D_hibrido": {
+      "ood_rmse": 0.10442797475324515,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "xlog",
+    "seed": 20261361,
+    "A_flexivel": {
+      "ood_rmse": 0.07264343504676939,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.11168077262769635,
+      "abstain": false,
+      "expression": "(sqrtabs(x) / (2.721 - (sin(logabs((sq(x) / -0.298))) * x)))"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.0603314276011472,
+      "abstain": false,
+      "invariant": "simetrico"
+    },
+    "D_hibrido": {
+      "ood_rmse": 0.08003339537639166,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "xlog",
+    "seed": 20261362,
+    "A_flexivel": {
+      "ood_rmse": 0.07374097234457627,
+      "abstain": false
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.029648037186243207,
+      "abstain": false,
+      "expression": "(((0.662 + sin(x)) + sq(x)) * 0.476)"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.03972153959520221,
+      "abstain": false,
+      "invariant": "escala"
+    },
+    "D_hibrido": {
+      "ood_rmse": 0.02150208164666597,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "noise",
+    "seed": 20261363,
+    "A_flexivel": {
+      "ood_rmse": 0.10039128465131286,
+      "abstain": true
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.010172404590405248,
+      "abstain": true,
+      "expression": "0.510"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.012073464368827645,
+      "abstain": true,
+      "invariant": "saturante"
+    },
+    "D_hibrido": {
+      "ood_rmse": 0.029672621648639118,
+      "abstain": true
+    }
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261364,
+    "A_flexivel": {
+      "ood_rmse": 0.3777533991106182,
+      "abstain": true
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.02692967220521514,
+      "abstain": true,
+      "expression": "0.473"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.369110706683006,
+      "abstain": true,
+      "invariant": "saturante"
+    },
+    "D_hibrido": {
+      "ood_rmse": 0.20565824300877483,
+      "abstain": true
+    }
+  },
+  {
+    "kind": "constant",
+    "seed": 20261365,
+    "A_flexivel": {
+      "ood_rmse": 0.029558484200015916,
+      "abstain": true
+    },
+    "B_simbolica": {
+      "ood_rmse": 0.0007963082902601171,
+      "abstain": true,
+      "expression": "0.699"
+    },
+    "C_invariantes": {
+      "ood_rmse": 0.00453674646336447,
+      "abstain": true,
+      "invariant": "simetrico"
+    },
+    "D_hibrido": {
+      "ood_rmse": 0.008695513079344155,
+      "abstain": true
+    }
+  }
+]
