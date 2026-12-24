@@ -1,0 +1,477 @@
+[
+  {
+    "kind": "lorentziana",
+    "seed": 20261471,
+    "center_inferred": 0.5250000000000001,
+    "asymmetry": 0.0005225586084404574,
+    "A_fornecida": {
+      "ood_rmse": 0.024121242889447305,
+      "abstain": false,
+      "expression": "sq(log((x-0.50)^2))"
+    },
+    "B_inferida": {
+      "ood_rmse": 0.024283328932956608,
+      "abstain": false,
+      "expression": "sq(log((x-0.53)^2))"
+    },
+    "C_inferida_ruido": {
+      "ood_rmse": 0.020169345561529172,
+      "abstain": false,
+      "expression": "sq(log((x-0.50)^2))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0016102733691225443,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "lorentziana",
+    "seed": 20261472,
+    "center_inferred": 0.40000000000000013,
+    "asymmetry": 0.00020872867638345517,
+    "A_fornecida": {
+      "ood_rmse": 0.003690713924599416,
+      "abstain": false,
+      "expression": "log(tanh((|x-0.30|+|x-0.50|)))"
+    },
+    "B_inferida": {
+      "ood_rmse": 0.03867797572516038,
+      "abstain": false,
+      "expression": "inv(((x-0.40)^2/|x-0.40|))"
+    },
+    "C_inferida_ruido": {
+      "ood_rmse": 0.010023492843089777,
+      "abstain": false,
+      "expression": "sq(log((x-0.40)^2))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.006344610464968319,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "sinc",
+    "seed": 20261473,
+    "center_inferred": 0.6000000000000002,
+    "asymmetry": 0.0030055455781910997,
+    "A_fornecida": {
+      "ood_rmse": 0.47696334231211984,
+      "abstain": false,
+      "expression": "exp(exp(sin((1+|x-0.60|))))"
+    },
+    "B_inferida": {
+      "ood_rmse": 0.47696334231211934,
+      "abstain": false,
+      "expression": "exp(exp(sin((1+|x-0.60|))))"
+    },
+    "C_inferida_ruido": {
+      "ood_rmse": 0.48031149656418776,
+      "abstain": false,
+      "expression": "exp(exp(sin((1+|x-0.60|))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0005911897053132192,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "sinc",
+    "seed": 20261474,
+    "center_inferred": 0.5500000000000002,
+    "asymmetry": 0.0020123177393877255,
+    "A_fornecida": {
+      "ood_rmse": 0.34924983755628214,
+      "abstain": false,
+      "expression": "exp(exp(sin((1+|x-0.60|))))"
+    },
+    "B_inferida": {
+      "ood_rmse": 0.7426905073517952,
+      "abstain": false,
+      "expression": "(log(|x-0.55|)*(x-0.55)^2)"
+    },
+    "C_inferida_ruido": {
+      "ood_rmse": 0.3811815993234803,
+      "abstain": false,
+      "expression": "sqrt(log(sin((1+|x-0.58|))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0015890065152045219,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "logcosh",
+    "seed": 20261475,
+    "center_inferred": 0.4750000000000001,
+    "asymmetry": 0.00033690122344114186,
+    "A_fornecida": {
+      "ood_rmse": 0.02702091249758919,
+      "abstain": false,
+      "expression": "sq(tanh(|x-0.50|))"
+    },
+    "B_inferida": {
+      "ood_rmse": 0.03475567880769596,
+      "abstain": false,
+      "expression": "cos(tanh(|x-0.48|))"
+    },
+    "C_inferida_ruido": {
+      "ood_rmse": 0.039520539874971124,
+      "abstain": false,
+      "expression": "cos(tanh(|x-0.50|))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.004517882883060792,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "logcosh",
+    "seed": 20261476,
+    "center_inferred": 0.7000000000000002,
+    "asymmetry": 0.0001497965822955607,
+    "A_fornecida": {
+      "ood_rmse": 0.01862928111297261,
+      "abstain": false,
+      "expression": "log(cos(tanh(|x-0.70|)))"
+    },
+    "B_inferida": {
+      "ood_rmse": 0.01862928111297273,
+      "abstain": false,
+      "expression": "log(cos(tanh(|x-0.70|)))"
+    },
+    "C_inferida_ruido": {
+      "ood_rmse": 0.02285202068267509,
+      "abstain": false,
+      "expression": "tanh(inv(|x-0.70|))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.008935931608578798,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "raiz_quad",
+    "seed": 20261477,
+    "center_inferred": 0.4500000000000002,
+    "asymmetry": 0.00019055813164730445,
+    "A_fornecida": {
+      "ood_rmse": 0.01953480996937287,
+      "abstain": false,
+      "expression": "cos((|x-0.40|+|x-0.50|))"
+    },
+    "B_inferida": {
+      "ood_rmse": 0.030662755267186405,
+      "abstain": false,
+      "expression": "cos(sin(|x-0.45|))"
+    },
+    "C_inferida_ruido": {
+      "ood_rmse": 0.04362322142722663,
+      "abstain": false,
+      "expression": "tanh(inv(|x-0.45|))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.010149891002816318,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "raiz_quad",
+    "seed": 20261478,
+    "center_inferred": 0.5750000000000002,
+    "asymmetry": 8.823765021264257e-05,
+    "A_fornecida": {
+      "ood_rmse": 0.011482320075710303,
+      "abstain": false,
+      "expression": "sin((|x-0.50|*|x-0.60|))"
+    },
+    "B_inferida": {
+      "ood_rmse": 0.01547547070004387,
+      "abstain": false,
+      "expression": "cos(sin((x+1)))"
+    },
+    "C_inferida_ruido": {
+      "ood_rmse": 0.43264487377830446,
+      "abstain": false,
+      "expression": "inv(log(|x-0.55|))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.004834253450288205,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "cos2_amort",
+    "seed": 20261479,
+    "center_inferred": 0.9750000000000002,
+    "asymmetry": 0.004271685053147318,
+    "A_fornecida": {
+      "ood_rmse": 0.4017231056377059,
+      "abstain": false,
+      "expression": "exp(inv((|x--0.10|+|x--0.00|)))"
+    },
+    "B_inferida": {
+      "ood_rmse": 0.46157793849210094,
+      "abstain": false,
+      "expression": "sq(sq(cos(exp((x-0.98)^2))))"
+    },
+    "C_inferida_ruido": {
+      "ood_rmse": 0.4577741712897366,
+      "abstain": false,
+      "expression": "sq(sq(cos(exp((x-0.98)^2))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.003839587390503802,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "cos2_amort",
+    "seed": 20261480,
+    "center_inferred": 0.9750000000000002,
+    "asymmetry": 0.027227235574071765,
+    "A_fornecida": {
+      "ood_rmse": 0.30604059862923677,
+      "abstain": false,
+      "expression": "inv(sq((|x--0.10|/|x-0.10|)))"
+    },
+    "B_inferida": {
+      "ood_rmse": 0.4974297074173265,
+      "abstain": false,
+      "expression": "inv(tanh(inv(x)))"
+    },
+    "C_inferida_ruido": {
+      "ood_rmse": 0.4983722371259054,
+      "abstain": false,
+      "expression": "inv(tanh(inv(x)))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0041034822155099114,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "impar_gauss",
+    "seed": 20261481,
+    "center_inferred": 0.9250000000000002,
+    "asymmetry": 0.007127845330178818,
+    "A_fornecida": {
+      "ood_rmse": 0.1019843838388166,
+      "abstain": false,
+      "expression": "sq((|x-0.40|/(x-0.50)^2))"
+    },
+    "B_inferida": {
+      "ood_rmse": 0.1775472922730172,
+      "abstain": false,
+      "expression": "sq(sin(inv((x-0.93)^2)))"
+    },
+    "C_inferida_ruido": {
+      "ood_rmse": 0.17341672921660953,
+      "abstain": false,
+      "expression": "sq(sin(inv((x-0.93)^2)))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0010362234568338446,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "impar_gauss",
+    "seed": 20261482,
+    "center_inferred": 0.12500000000000003,
+    "asymmetry": 0.014528040042374945,
+    "A_fornecida": {
+      "ood_rmse": 0.08199781469473534,
+      "abstain": false,
+      "expression": "exp((|x-0.20|/(x-0.30)^2))"
+    },
+    "B_inferida": {
+      "ood_rmse": 0.10060089768941832,
+      "abstain": false,
+      "expression": "sq(sin(inv((x-0.13)^2)))"
+    },
+    "C_inferida_ruido": {
+      "ood_rmse": 0.0941828630631546,
+      "abstain": false,
+      "expression": "sq(sq(sin(inv((x-0.13)^2))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.00012485243195953515,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "adv_cauda_linear",
+    "seed": 20261483,
+    "center_inferred": 0.9750000000000002,
+    "asymmetry": 0.0520981475475365,
+    "A_fornecida": {
+      "ood_rmse": 0.14916894924896187,
+      "abstain": false,
+      "expression": "sin(((x--0.20)^2-|x-0.60|))"
+    },
+    "B_inferida": {
+      "ood_rmse": 0.10786429901084216,
+      "abstain": false,
+      "expression": "tanh((x-tanh((x-0.98)^2)))"
+    },
+    "C_inferida_ruido": {
+      "ood_rmse": 0.14654534345162323,
+      "abstain": false,
+      "expression": "tanh((tanh(x)*cos(|x-0.98|)))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.00800453952499157,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "adv_cauda_linear",
+    "seed": 20261484,
+    "center_inferred": 1.3877787807814457e-17,
+    "asymmetry": 0.07564827115465768,
+    "A_fornecida": {
+      "ood_rmse": 0.14359475494514706,
+      "abstain": false,
+      "expression": "exp(tanh(tanh((x--0.20)^2)))"
+    },
+    "B_inferida": {
+      "ood_rmse": 0.08928879168713681,
+      "abstain": false,
+      "expression": "sin(tanh((x+(x-1))))"
+    },
+    "C_inferida_ruido": {
+      "ood_rmse": 0.09165227668963086,
+      "abstain": false,
+      "expression": "sin(tanh((x+(x-1))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.004077897494466676,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "adv_pico_assim",
+    "seed": 20261485,
+    "center_inferred": 1.3877787807814457e-17,
+    "asymmetry": 0.00047176943070666123,
+    "A_fornecida": {
+      "ood_rmse": 0.0477512250965707,
+      "abstain": false,
+      "expression": "exp((|x--0.00|/(x-0.50)^2))"
+    },
+    "B_inferida": {
+      "ood_rmse": 0.18099005291028078,
+      "abstain": false,
+      "expression": "exp(exp(sin(inv((x-0.00)^2))))"
+    },
+    "C_inferida_ruido": {
+      "ood_rmse": 0.22234727793204528,
+      "abstain": false,
+      "expression": "exp(exp(sin(inv((x-0.03)^2))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.003938442452340953,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "adv_pico_assim",
+    "seed": 20261486,
+    "center_inferred": 1.3877787807814457e-17,
+    "asymmetry": 0.014603541239980186,
+    "A_fornecida": {
+      "ood_rmse": 0.022717195169684595,
+      "abstain": false,
+      "expression": "sq(sq((x/(x-0.30)^2)))"
+    },
+    "B_inferida": {
+      "ood_rmse": 0.09531506713726245,
+      "abstain": false,
+      "expression": "exp(exp((x/(x-0.00)^2)))"
+    },
+    "C_inferida_ruido": {
+      "ood_rmse": 0.07110413713191119,
+      "abstain": false,
+      "expression": "exp((x/sq((x-0.00)^2)))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0007720746880791279,
+      "abstain": false
+    }
+  },
+  {
+    "kind": "noise",
+    "seed": 20261487,
+    "center_inferred": 0.07500000000000004,
+    "asymmetry": 0.000899190218258776,
+    "A_fornecida": {
+      "ood_rmse": 0.007663943588348407,
+      "abstain": true,
+      "expression": "tanh(inv(sin(inv(|x-0.60|))))"
+    },
+    "B_inferida": {
+      "ood_rmse": 0.007915090517663254,
+      "abstain": true,
+      "expression": "exp(cos(exp(exp(x))))"
+    },
+    "C_inferida_ruido": {
+      "ood_rmse": 0.017412350893758737,
+      "abstain": true,
+      "expression": "inv(sin(exp(inv((x-0.63)^2))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.001311914763064026,
+      "abstain": true
+    }
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261488,
+    "center_inferred": 0.9750000000000002,
+    "asymmetry": 0.394110521344806,
+    "A_fornecida": {
+      "ood_rmse": 0.07607601181199834,
+      "abstain": true,
+      "expression": "sq(inv(log(|x-1.10|)))"
+    },
+    "B_inferida": {
+      "ood_rmse": 0.6968613525474698,
+      "abstain": true,
+      "expression": "exp((inv(|x-0.98|)-log(x)))"
+    },
+    "C_inferida_ruido": {
+      "ood_rmse": 0.6968613525474698,
+      "abstain": true,
+      "expression": "exp((inv(|x-0.98|)-log(x)))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.025805751769140687,
+      "abstain": true
+    }
+  },
+  {
+    "kind": "constant",
+    "seed": 20261489,
+    "center_inferred": 0.4750000000000001,
+    "asymmetry": 4.1525178419007073e-05,
+    "A_fornecida": {
+      "ood_rmse": 0.0011514045244810872,
+      "abstain": true,
+      "expression": "sin(sq(exp(inv(x))))"
+    },
+    "B_inferida": {
+      "ood_rmse": 0.0011514045244810872,
+      "abstain": true,
+      "expression": "sin(sq(exp(inv(x))))"
+    },
+    "C_inferida_ruido": {
+      "ood_rmse": 0.0011211285329813265,
+      "abstain": true,
+      "expression": "sq(log(log(inv(x))))"
+    },
+    "oraculo": {
+      "ood_rmse": 0.0006536412365500954,
+      "abstain": true
+    }
+  }
+]
