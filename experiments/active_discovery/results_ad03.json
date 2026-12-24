@@ -1,0 +1,2162 @@
+[
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261311,
+    "quality": "boa",
+    "strategy": "aleatoria",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.4657576833499324
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261312,
+    "quality": "boa",
+    "strategy": "aleatoria",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.937829930356888
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261313,
+    "quality": "boa",
+    "strategy": "aleatoria",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.002802841234695403
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261314,
+    "quality": "boa",
+    "strategy": "aleatoria",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.002350346341861262
+  },
+  {
+    "kind": "racional",
+    "seed": 20261315,
+    "quality": "boa",
+    "strategy": "aleatoria",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.0019649540956036353
+  },
+  {
+    "kind": "racional",
+    "seed": 20261316,
+    "quality": "boa",
+    "strategy": "aleatoria",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.011530235707267106
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261317,
+    "quality": "boa",
+    "strategy": "aleatoria",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.09059270245555019
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261318,
+    "quality": "boa",
+    "strategy": "aleatoria",
+    "chosen_model": "log_linear",
+    "abstain": false,
+    "ood_rmse": 0.18257825374770165
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261319,
+    "quality": "boa",
+    "strategy": "aleatoria",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.0038111320164665318
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261320,
+    "quality": "boa",
+    "strategy": "aleatoria",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.013261063201403998
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261321,
+    "quality": "boa",
+    "strategy": "aleatoria",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.13616470047499643
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261322,
+    "quality": "boa",
+    "strategy": "aleatoria",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.18438944249874312
+  },
+  {
+    "kind": "noise",
+    "seed": 20261323,
+    "quality": "boa",
+    "strategy": "aleatoria",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.019621246519257785
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261324,
+    "quality": "boa",
+    "strategy": "aleatoria",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0009062442114424195
+  },
+  {
+    "kind": "constant",
+    "seed": 20261325,
+    "quality": "boa",
+    "strategy": "aleatoria",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0018616048810597974
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261311,
+    "quality": "boa",
+    "strategy": "uniforme",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.49601796249746044
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261312,
+    "quality": "boa",
+    "strategy": "uniforme",
+    "chosen_model": "exp_const",
+    "abstain": false,
+    "ood_rmse": 0.5848040550748076
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261313,
+    "quality": "boa",
+    "strategy": "uniforme",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.012170625747121923
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261314,
+    "quality": "boa",
+    "strategy": "uniforme",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.005558815048081276
+  },
+  {
+    "kind": "racional",
+    "seed": 20261315,
+    "quality": "boa",
+    "strategy": "uniforme",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.003173560350763464
+  },
+  {
+    "kind": "racional",
+    "seed": 20261316,
+    "quality": "boa",
+    "strategy": "uniforme",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.008936677911371814
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261317,
+    "quality": "boa",
+    "strategy": "uniforme",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.08017539961373363
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261318,
+    "quality": "boa",
+    "strategy": "uniforme",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.23868243557569524
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261319,
+    "quality": "boa",
+    "strategy": "uniforme",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.006914036749879224
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261320,
+    "quality": "boa",
+    "strategy": "uniforme",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.01069936413055135
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261321,
+    "quality": "boa",
+    "strategy": "uniforme",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.12758676152108572
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261322,
+    "quality": "boa",
+    "strategy": "uniforme",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.16379179990318915
+  },
+  {
+    "kind": "noise",
+    "seed": 20261323,
+    "quality": "boa",
+    "strategy": "uniforme",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.01894624270085776
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261324,
+    "quality": "boa",
+    "strategy": "uniforme",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0006188992402349491
+  },
+  {
+    "kind": "constant",
+    "seed": 20261325,
+    "quality": "boa",
+    "strategy": "uniforme",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0005690790578638528
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261311,
+    "quality": "boa",
+    "strategy": "divergencia",
+    "chosen_model": "exp_const",
+    "abstain": false,
+    "ood_rmse": 0.21269662501265346
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261312,
+    "quality": "boa",
+    "strategy": "divergencia",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.5770113870445263
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261313,
+    "quality": "boa",
+    "strategy": "divergencia",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.004855909366816721
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261314,
+    "quality": "boa",
+    "strategy": "divergencia",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.0017658675183339374
+  },
+  {
+    "kind": "racional",
+    "seed": 20261315,
+    "quality": "boa",
+    "strategy": "divergencia",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.006342448518145744
+  },
+  {
+    "kind": "racional",
+    "seed": 20261316,
+    "quality": "boa",
+    "strategy": "divergencia",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.0025718278901418743
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261317,
+    "quality": "boa",
+    "strategy": "divergencia",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.1669663795243462
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261318,
+    "quality": "boa",
+    "strategy": "divergencia",
+    "chosen_model": "log_linear",
+    "abstain": false,
+    "ood_rmse": 0.1560661928302757
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261319,
+    "quality": "boa",
+    "strategy": "divergencia",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.011968555811271993
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261320,
+    "quality": "boa",
+    "strategy": "divergencia",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.012128116144346423
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261321,
+    "quality": "boa",
+    "strategy": "divergencia",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.13927352863067485
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261322,
+    "quality": "boa",
+    "strategy": "divergencia",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.14768620883454872
+  },
+  {
+    "kind": "noise",
+    "seed": 20261323,
+    "quality": "boa",
+    "strategy": "divergencia",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.01894624270085776
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261324,
+    "quality": "boa",
+    "strategy": "divergencia",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0006188992402349491
+  },
+  {
+    "kind": "constant",
+    "seed": 20261325,
+    "quality": "boa",
+    "strategy": "divergencia",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0005690790578638528
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261311,
+    "quality": "boa",
+    "strategy": "informacao",
+    "chosen_model": "exp_const",
+    "abstain": false,
+    "ood_rmse": 0.21124920869890068
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261312,
+    "quality": "boa",
+    "strategy": "informacao",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.5203920014510476
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261313,
+    "quality": "boa",
+    "strategy": "informacao",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.007506850422631868
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261314,
+    "quality": "boa",
+    "strategy": "informacao",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.0025482183967823558
+  },
+  {
+    "kind": "racional",
+    "seed": 20261315,
+    "quality": "boa",
+    "strategy": "informacao",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.005065626219141673
+  },
+  {
+    "kind": "racional",
+    "seed": 20261316,
+    "quality": "boa",
+    "strategy": "informacao",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.0025718278901418743
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261317,
+    "quality": "boa",
+    "strategy": "informacao",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.1725716591086982
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261318,
+    "quality": "boa",
+    "strategy": "informacao",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.22817514307816725
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261319,
+    "quality": "boa",
+    "strategy": "informacao",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.014843805919931502
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261320,
+    "quality": "boa",
+    "strategy": "informacao",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.013827319734041736
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261321,
+    "quality": "boa",
+    "strategy": "informacao",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.1274955993486752
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261322,
+    "quality": "boa",
+    "strategy": "informacao",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.14862730245813333
+  },
+  {
+    "kind": "noise",
+    "seed": 20261323,
+    "quality": "boa",
+    "strategy": "informacao",
+    "chosen_model": "linear",
+    "abstain": true,
+    "ood_rmse": 0.04250935139447632
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261324,
+    "quality": "boa",
+    "strategy": "informacao",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0006188992402349491
+  },
+  {
+    "kind": "constant",
+    "seed": 20261325,
+    "quality": "boa",
+    "strategy": "informacao",
+    "chosen_model": "linear",
+    "abstain": true,
+    "ood_rmse": 0.0071670447253837
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261311,
+    "quality": "parcial",
+    "strategy": "aleatoria",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.4657576833499324
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261312,
+    "quality": "parcial",
+    "strategy": "aleatoria",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.937829930356888
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261313,
+    "quality": "parcial",
+    "strategy": "aleatoria",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.3961985840525715
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261314,
+    "quality": "parcial",
+    "strategy": "aleatoria",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.34083862994783265
+  },
+  {
+    "kind": "racional",
+    "seed": 20261315,
+    "quality": "parcial",
+    "strategy": "aleatoria",
+    "chosen_model": "log_linear",
+    "abstain": false,
+    "ood_rmse": 0.12583844754579845
+  },
+  {
+    "kind": "racional",
+    "seed": 20261316,
+    "quality": "parcial",
+    "strategy": "aleatoria",
+    "chosen_model": "log_linear",
+    "abstain": false,
+    "ood_rmse": 0.1576479395461142
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261317,
+    "quality": "parcial",
+    "strategy": "aleatoria",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.09059270245555019
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261318,
+    "quality": "parcial",
+    "strategy": "aleatoria",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.3351520708386272
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261319,
+    "quality": "parcial",
+    "strategy": "aleatoria",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.18436300208829653
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261320,
+    "quality": "parcial",
+    "strategy": "aleatoria",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.18531969163859147
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261321,
+    "quality": "parcial",
+    "strategy": "aleatoria",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.13616470047499643
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261322,
+    "quality": "parcial",
+    "strategy": "aleatoria",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.18438944249874312
+  },
+  {
+    "kind": "noise",
+    "seed": 20261323,
+    "quality": "parcial",
+    "strategy": "aleatoria",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.019621246519257785
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261324,
+    "quality": "parcial",
+    "strategy": "aleatoria",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0009062442114424195
+  },
+  {
+    "kind": "constant",
+    "seed": 20261325,
+    "quality": "parcial",
+    "strategy": "aleatoria",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0018616048810597974
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261311,
+    "quality": "parcial",
+    "strategy": "uniforme",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.49601796249746044
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261312,
+    "quality": "parcial",
+    "strategy": "uniforme",
+    "chosen_model": "exp_const",
+    "abstain": false,
+    "ood_rmse": 0.5848040550748076
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261313,
+    "quality": "parcial",
+    "strategy": "uniforme",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.3292636644530764
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261314,
+    "quality": "parcial",
+    "strategy": "uniforme",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.4071229426190798
+  },
+  {
+    "kind": "racional",
+    "seed": 20261315,
+    "quality": "parcial",
+    "strategy": "uniforme",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.0767716975764216
+  },
+  {
+    "kind": "racional",
+    "seed": 20261316,
+    "quality": "parcial",
+    "strategy": "uniforme",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.0813219104088373
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261317,
+    "quality": "parcial",
+    "strategy": "uniforme",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.08017539961373363
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261318,
+    "quality": "parcial",
+    "strategy": "uniforme",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.23868243557569524
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261319,
+    "quality": "parcial",
+    "strategy": "uniforme",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.1480060923305558
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261320,
+    "quality": "parcial",
+    "strategy": "uniforme",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.151818702300948
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261321,
+    "quality": "parcial",
+    "strategy": "uniforme",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.12758676152108572
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261322,
+    "quality": "parcial",
+    "strategy": "uniforme",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.16379179990318915
+  },
+  {
+    "kind": "noise",
+    "seed": 20261323,
+    "quality": "parcial",
+    "strategy": "uniforme",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.01894624270085776
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261324,
+    "quality": "parcial",
+    "strategy": "uniforme",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0006188992402349491
+  },
+  {
+    "kind": "constant",
+    "seed": 20261325,
+    "quality": "parcial",
+    "strategy": "uniforme",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0005690790578638528
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261311,
+    "quality": "parcial",
+    "strategy": "divergencia",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.6446601898270993
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261312,
+    "quality": "parcial",
+    "strategy": "divergencia",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 1.0616619231697721
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261313,
+    "quality": "parcial",
+    "strategy": "divergencia",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.2426436611437489
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261314,
+    "quality": "parcial",
+    "strategy": "divergencia",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.2964696058814329
+  },
+  {
+    "kind": "racional",
+    "seed": 20261315,
+    "quality": "parcial",
+    "strategy": "divergencia",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.07192744075958558
+  },
+  {
+    "kind": "racional",
+    "seed": 20261316,
+    "quality": "parcial",
+    "strategy": "divergencia",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.06977348105034814
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261317,
+    "quality": "parcial",
+    "strategy": "divergencia",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.1669663795243462
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261318,
+    "quality": "parcial",
+    "strategy": "divergencia",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.21118738479509985
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261319,
+    "quality": "parcial",
+    "strategy": "divergencia",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.10454652851757949
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261320,
+    "quality": "parcial",
+    "strategy": "divergencia",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.10021030697504343
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261321,
+    "quality": "parcial",
+    "strategy": "divergencia",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.13927352863067485
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261322,
+    "quality": "parcial",
+    "strategy": "divergencia",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.14768620883454872
+  },
+  {
+    "kind": "noise",
+    "seed": 20261323,
+    "quality": "parcial",
+    "strategy": "divergencia",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.01894624270085776
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261324,
+    "quality": "parcial",
+    "strategy": "divergencia",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0006188992402349491
+  },
+  {
+    "kind": "constant",
+    "seed": 20261325,
+    "quality": "parcial",
+    "strategy": "divergencia",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0005690790578638528
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261311,
+    "quality": "parcial",
+    "strategy": "informacao",
+    "chosen_model": "exp_const",
+    "abstain": false,
+    "ood_rmse": 0.20735968211954192
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261312,
+    "quality": "parcial",
+    "strategy": "informacao",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.5155475610924922
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261313,
+    "quality": "parcial",
+    "strategy": "informacao",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.3569989471000441
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261314,
+    "quality": "parcial",
+    "strategy": "informacao",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.3975802374886121
+  },
+  {
+    "kind": "racional",
+    "seed": 20261315,
+    "quality": "parcial",
+    "strategy": "informacao",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.0519737223948871
+  },
+  {
+    "kind": "racional",
+    "seed": 20261316,
+    "quality": "parcial",
+    "strategy": "informacao",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.06299556313144437
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261317,
+    "quality": "parcial",
+    "strategy": "informacao",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.1725716591086982
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261318,
+    "quality": "parcial",
+    "strategy": "informacao",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.24025404326863956
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261319,
+    "quality": "parcial",
+    "strategy": "informacao",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.10454652851757949
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261320,
+    "quality": "parcial",
+    "strategy": "informacao",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.10881293193427988
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261321,
+    "quality": "parcial",
+    "strategy": "informacao",
+    "chosen_model": "rational",
+    "abstain": false,
+    "ood_rmse": 0.1274955993486752
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261322,
+    "quality": "parcial",
+    "strategy": "informacao",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.14862730245813333
+  },
+  {
+    "kind": "noise",
+    "seed": 20261323,
+    "quality": "parcial",
+    "strategy": "informacao",
+    "chosen_model": "linear",
+    "abstain": true,
+    "ood_rmse": 0.04250935139447632
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261324,
+    "quality": "parcial",
+    "strategy": "informacao",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0006188992402349491
+  },
+  {
+    "kind": "constant",
+    "seed": 20261325,
+    "quality": "parcial",
+    "strategy": "informacao",
+    "chosen_model": "linear",
+    "abstain": true,
+    "ood_rmse": 0.0071670447253837
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261311,
+    "quality": "enviesada",
+    "strategy": "aleatoria",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.4657576833499324
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261312,
+    "quality": "enviesada",
+    "strategy": "aleatoria",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.937829930356888
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261313,
+    "quality": "enviesada",
+    "strategy": "aleatoria",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.002802841234695403
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261314,
+    "quality": "enviesada",
+    "strategy": "aleatoria",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.002350346341861262
+  },
+  {
+    "kind": "racional",
+    "seed": 20261315,
+    "quality": "enviesada",
+    "strategy": "aleatoria",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.345030830110039
+  },
+  {
+    "kind": "racional",
+    "seed": 20261316,
+    "quality": "enviesada",
+    "strategy": "aleatoria",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.31790258192736925
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261317,
+    "quality": "enviesada",
+    "strategy": "aleatoria",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.11829659349050001
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261318,
+    "quality": "enviesada",
+    "strategy": "aleatoria",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.3351520708386272
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261319,
+    "quality": "enviesada",
+    "strategy": "aleatoria",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.1964124613349515
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261320,
+    "quality": "enviesada",
+    "strategy": "aleatoria",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.2023235957076577
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261321,
+    "quality": "enviesada",
+    "strategy": "aleatoria",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.3862164596744684
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261322,
+    "quality": "enviesada",
+    "strategy": "aleatoria",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.18438944249874312
+  },
+  {
+    "kind": "noise",
+    "seed": 20261323,
+    "quality": "enviesada",
+    "strategy": "aleatoria",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.019621246519257785
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261324,
+    "quality": "enviesada",
+    "strategy": "aleatoria",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0009062442114424195
+  },
+  {
+    "kind": "constant",
+    "seed": 20261325,
+    "quality": "enviesada",
+    "strategy": "aleatoria",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0018616048810597974
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261311,
+    "quality": "enviesada",
+    "strategy": "uniforme",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.49601796249746044
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261312,
+    "quality": "enviesada",
+    "strategy": "uniforme",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.8774159972052837
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261313,
+    "quality": "enviesada",
+    "strategy": "uniforme",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.012170625747121923
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261314,
+    "quality": "enviesada",
+    "strategy": "uniforme",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.005558815048081276
+  },
+  {
+    "kind": "racional",
+    "seed": 20261315,
+    "quality": "enviesada",
+    "strategy": "uniforme",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.0767716975764216
+  },
+  {
+    "kind": "racional",
+    "seed": 20261316,
+    "quality": "enviesada",
+    "strategy": "uniforme",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.0813219104088373
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261317,
+    "quality": "enviesada",
+    "strategy": "uniforme",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.10263663698743115
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261318,
+    "quality": "enviesada",
+    "strategy": "uniforme",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.3884422324904938
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261319,
+    "quality": "enviesada",
+    "strategy": "uniforme",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.14745742218626046
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261320,
+    "quality": "enviesada",
+    "strategy": "uniforme",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.13490924503429602
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261321,
+    "quality": "enviesada",
+    "strategy": "uniforme",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.37687816656664475
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261322,
+    "quality": "enviesada",
+    "strategy": "uniforme",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.16379179990318915
+  },
+  {
+    "kind": "noise",
+    "seed": 20261323,
+    "quality": "enviesada",
+    "strategy": "uniforme",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.01894624270085776
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261324,
+    "quality": "enviesada",
+    "strategy": "uniforme",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0006188992402349491
+  },
+  {
+    "kind": "constant",
+    "seed": 20261325,
+    "quality": "enviesada",
+    "strategy": "uniforme",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0005690790578638528
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261311,
+    "quality": "enviesada",
+    "strategy": "divergencia",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.17126201246511827
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261312,
+    "quality": "enviesada",
+    "strategy": "divergencia",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.19423083490487758
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261313,
+    "quality": "enviesada",
+    "strategy": "divergencia",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.006800548325447517
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261314,
+    "quality": "enviesada",
+    "strategy": "divergencia",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.003223462157389181
+  },
+  {
+    "kind": "racional",
+    "seed": 20261315,
+    "quality": "enviesada",
+    "strategy": "divergencia",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.039987808135472515
+  },
+  {
+    "kind": "racional",
+    "seed": 20261316,
+    "quality": "enviesada",
+    "strategy": "divergencia",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.05377083854844519
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261317,
+    "quality": "enviesada",
+    "strategy": "divergencia",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.0913748814148006
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261318,
+    "quality": "enviesada",
+    "strategy": "divergencia",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.11324441482420824
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261319,
+    "quality": "enviesada",
+    "strategy": "divergencia",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.11488184292509225
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261320,
+    "quality": "enviesada",
+    "strategy": "divergencia",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.088623936376494
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261321,
+    "quality": "enviesada",
+    "strategy": "divergencia",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.38864711113630396
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261322,
+    "quality": "enviesada",
+    "strategy": "divergencia",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.1502839360607541
+  },
+  {
+    "kind": "noise",
+    "seed": 20261323,
+    "quality": "enviesada",
+    "strategy": "divergencia",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.01894624270085776
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261324,
+    "quality": "enviesada",
+    "strategy": "divergencia",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0006188992402349491
+  },
+  {
+    "kind": "constant",
+    "seed": 20261325,
+    "quality": "enviesada",
+    "strategy": "divergencia",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0005690790578638528
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261311,
+    "quality": "enviesada",
+    "strategy": "informacao",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.5599894455932843
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261312,
+    "quality": "enviesada",
+    "strategy": "informacao",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 1.0239404783495936
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261313,
+    "quality": "enviesada",
+    "strategy": "informacao",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.007915605806623845
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261314,
+    "quality": "enviesada",
+    "strategy": "informacao",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.0027048225681144678
+  },
+  {
+    "kind": "racional",
+    "seed": 20261315,
+    "quality": "enviesada",
+    "strategy": "informacao",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.06236924335998358
+  },
+  {
+    "kind": "racional",
+    "seed": 20261316,
+    "quality": "enviesada",
+    "strategy": "informacao",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.06425377358460387
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261317,
+    "quality": "enviesada",
+    "strategy": "informacao",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.10279767933096218
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261318,
+    "quality": "enviesada",
+    "strategy": "informacao",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.21823868647075917
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261319,
+    "quality": "enviesada",
+    "strategy": "informacao",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.11488184292509225
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261320,
+    "quality": "enviesada",
+    "strategy": "informacao",
+    "chosen_model": "gauss_linear",
+    "abstain": false,
+    "ood_rmse": 0.09494947534108826
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261321,
+    "quality": "enviesada",
+    "strategy": "informacao",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.40181256205858207
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261322,
+    "quality": "enviesada",
+    "strategy": "informacao",
+    "chosen_model": "sin_linear",
+    "abstain": false,
+    "ood_rmse": 0.1609874657315583
+  },
+  {
+    "kind": "noise",
+    "seed": 20261323,
+    "quality": "enviesada",
+    "strategy": "informacao",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.01894624270085776
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261324,
+    "quality": "enviesada",
+    "strategy": "informacao",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0006188992402349491
+  },
+  {
+    "kind": "constant",
+    "seed": 20261325,
+    "quality": "enviesada",
+    "strategy": "informacao",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0005690790578638528
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261311,
+    "quality": "inadequada",
+    "strategy": "aleatoria",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.0894673050315156
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261312,
+    "quality": "inadequada",
+    "strategy": "aleatoria",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.33615871003343684
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261313,
+    "quality": "inadequada",
+    "strategy": "aleatoria",
+    "chosen_model": "linear",
+    "abstain": false,
+    "ood_rmse": 0.23482609786380226
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261314,
+    "quality": "inadequada",
+    "strategy": "aleatoria",
+    "chosen_model": "linear",
+    "abstain": false,
+    "ood_rmse": 0.5478854261919632
+  },
+  {
+    "kind": "racional",
+    "seed": 20261315,
+    "quality": "inadequada",
+    "strategy": "aleatoria",
+    "chosen_model": "linear",
+    "abstain": false,
+    "ood_rmse": 0.522618735093244
+  },
+  {
+    "kind": "racional",
+    "seed": 20261316,
+    "quality": "inadequada",
+    "strategy": "aleatoria",
+    "chosen_model": "linear",
+    "abstain": false,
+    "ood_rmse": 0.506120464269149
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261317,
+    "quality": "inadequada",
+    "strategy": "aleatoria",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.4843843465708996
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261318,
+    "quality": "inadequada",
+    "strategy": "aleatoria",
+    "chosen_model": "linear",
+    "abstain": false,
+    "ood_rmse": 0.4242660787871819
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261319,
+    "quality": "inadequada",
+    "strategy": "aleatoria",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.0038111320164665318
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261320,
+    "quality": "inadequada",
+    "strategy": "aleatoria",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.013261063201403998
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261321,
+    "quality": "inadequada",
+    "strategy": "aleatoria",
+    "chosen_model": "linear",
+    "abstain": false,
+    "ood_rmse": 0.5600613362725604
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261322,
+    "quality": "inadequada",
+    "strategy": "aleatoria",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.6136179925327991
+  },
+  {
+    "kind": "noise",
+    "seed": 20261323,
+    "quality": "inadequada",
+    "strategy": "aleatoria",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.019621246519257785
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261324,
+    "quality": "inadequada",
+    "strategy": "aleatoria",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0009062442114424195
+  },
+  {
+    "kind": "constant",
+    "seed": 20261325,
+    "quality": "inadequada",
+    "strategy": "aleatoria",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0018616048810597974
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261311,
+    "quality": "inadequada",
+    "strategy": "uniforme",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.14911321020488902
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261312,
+    "quality": "inadequada",
+    "strategy": "uniforme",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.49627502358833253
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261313,
+    "quality": "inadequada",
+    "strategy": "uniforme",
+    "chosen_model": "linear",
+    "abstain": false,
+    "ood_rmse": 0.2728866395737699
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261314,
+    "quality": "inadequada",
+    "strategy": "uniforme",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.5761671352444934
+  },
+  {
+    "kind": "racional",
+    "seed": 20261315,
+    "quality": "inadequada",
+    "strategy": "uniforme",
+    "chosen_model": "linear",
+    "abstain": false,
+    "ood_rmse": 0.46055527784764083
+  },
+  {
+    "kind": "racional",
+    "seed": 20261316,
+    "quality": "inadequada",
+    "strategy": "uniforme",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.17922554144933114
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261317,
+    "quality": "inadequada",
+    "strategy": "uniforme",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.4532058418429161
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261318,
+    "quality": "inadequada",
+    "strategy": "uniforme",
+    "chosen_model": "linear",
+    "abstain": false,
+    "ood_rmse": 0.3526300470533421
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261319,
+    "quality": "inadequada",
+    "strategy": "uniforme",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.006914036749879224
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261320,
+    "quality": "inadequada",
+    "strategy": "uniforme",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.01069936413055135
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261321,
+    "quality": "inadequada",
+    "strategy": "uniforme",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.27271115077675023
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261322,
+    "quality": "inadequada",
+    "strategy": "uniforme",
+    "chosen_model": "linear",
+    "abstain": false,
+    "ood_rmse": 0.2612985383802572
+  },
+  {
+    "kind": "noise",
+    "seed": 20261323,
+    "quality": "inadequada",
+    "strategy": "uniforme",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.01894624270085776
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261324,
+    "quality": "inadequada",
+    "strategy": "uniforme",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0006188992402349491
+  },
+  {
+    "kind": "constant",
+    "seed": 20261325,
+    "quality": "inadequada",
+    "strategy": "uniforme",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0005690790578638528
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261311,
+    "quality": "inadequada",
+    "strategy": "divergencia",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.5829272655593165
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261312,
+    "quality": "inadequada",
+    "strategy": "divergencia",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.599474606167781
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261313,
+    "quality": "inadequada",
+    "strategy": "divergencia",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.23877587745372467
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261314,
+    "quality": "inadequada",
+    "strategy": "divergencia",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.2474965220824444
+  },
+  {
+    "kind": "racional",
+    "seed": 20261315,
+    "quality": "inadequada",
+    "strategy": "divergencia",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.2426115084628576
+  },
+  {
+    "kind": "racional",
+    "seed": 20261316,
+    "quality": "inadequada",
+    "strategy": "divergencia",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.25302105763853766
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261317,
+    "quality": "inadequada",
+    "strategy": "divergencia",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.36754870936614387
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261318,
+    "quality": "inadequada",
+    "strategy": "divergencia",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.28152188681019885
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261319,
+    "quality": "inadequada",
+    "strategy": "divergencia",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.007197729234706229
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261320,
+    "quality": "inadequada",
+    "strategy": "divergencia",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.007428863551902561
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261321,
+    "quality": "inadequada",
+    "strategy": "divergencia",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.5032067943007179
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261322,
+    "quality": "inadequada",
+    "strategy": "divergencia",
+    "chosen_model": "linear",
+    "abstain": false,
+    "ood_rmse": 0.13436239452328136
+  },
+  {
+    "kind": "noise",
+    "seed": 20261323,
+    "quality": "inadequada",
+    "strategy": "divergencia",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.01894624270085776
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261324,
+    "quality": "inadequada",
+    "strategy": "divergencia",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0006188992402349491
+  },
+  {
+    "kind": "constant",
+    "seed": 20261325,
+    "quality": "inadequada",
+    "strategy": "divergencia",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0005690790578638528
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261311,
+    "quality": "inadequada",
+    "strategy": "informacao",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.1711554526304652
+  },
+  {
+    "kind": "saturacao_oscilacao",
+    "seed": 20261312,
+    "quality": "inadequada",
+    "strategy": "informacao",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.4116047518638668
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261313,
+    "quality": "inadequada",
+    "strategy": "informacao",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.9586295429263025
+  },
+  {
+    "kind": "gaussiana_linear",
+    "seed": 20261314,
+    "quality": "inadequada",
+    "strategy": "informacao",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.6313857712748898
+  },
+  {
+    "kind": "racional",
+    "seed": 20261315,
+    "quality": "inadequada",
+    "strategy": "informacao",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.22685556182440322
+  },
+  {
+    "kind": "racional",
+    "seed": 20261316,
+    "quality": "inadequada",
+    "strategy": "informacao",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.24190302115914397
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261317,
+    "quality": "inadequada",
+    "strategy": "informacao",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.6037669363666509
+  },
+  {
+    "kind": "log_seno",
+    "seed": 20261318,
+    "quality": "inadequada",
+    "strategy": "informacao",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.3033566415780979
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261319,
+    "quality": "inadequada",
+    "strategy": "informacao",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.02645522791433913
+  },
+  {
+    "kind": "potencia_frac_max",
+    "seed": 20261320,
+    "quality": "inadequada",
+    "strategy": "informacao",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.005451378414710177
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261321,
+    "quality": "inadequada",
+    "strategy": "informacao",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.5246116590359853
+  },
+  {
+    "kind": "exp_dupla",
+    "seed": 20261322,
+    "quality": "inadequada",
+    "strategy": "informacao",
+    "chosen_model": "power_max",
+    "abstain": false,
+    "ood_rmse": 0.2931911380264202
+  },
+  {
+    "kind": "noise",
+    "seed": 20261323,
+    "quality": "inadequada",
+    "strategy": "informacao",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.01894624270085776
+  },
+  {
+    "kind": "shuffled",
+    "seed": 20261324,
+    "quality": "inadequada",
+    "strategy": "informacao",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0006188992402349491
+  },
+  {
+    "kind": "constant",
+    "seed": 20261325,
+    "quality": "inadequada",
+    "strategy": "informacao",
+    "chosen_model": "constant",
+    "abstain": true,
+    "ood_rmse": 0.0005690790578638528
+  }
+]
