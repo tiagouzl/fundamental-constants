@@ -131,7 +131,7 @@ def pilot_cases(seed=20261226):
     ]
     amb = make_case(rng, "critical", order=4)
     amb.kind = "ambiguous"
-    amb.params["scale"] = 0.001 / max(amb.params["c"], 1 - amb.params["c"]) ** 4
+    amb.params["scale"] = 0.00015 / max(amb.params["c"], 1 - amb.params["c"]) ** 4
     amb.obs_y = amb.func(OBS_X) + rng.normal(0.0, 1e-4, len(OBS_X))
     amb.pred_y = amb.func(PRED_X)
     amb.truth = {"identifiable": False, "max_x": None, "order": None}
@@ -156,7 +156,8 @@ def _table(case):
 MENU = (
     "Tools available (they only see the observations): "
     "fit_power_law (fit top - scale*|x-c|^m, returns c, m, rmse, aic), "
-    "fit_linear, fit_constant, compare_models (all three with aic)."
+    "fit_linear (returns slope, intercept, rmse, aic), "
+    "fit_constant (returns level, rmse, aic)."
 )
 
 
@@ -207,7 +208,7 @@ def run_group(case, group, little_hawk_dir):
     phases.append({"phase": "choose_tools", **first})
     chosen = []
     if first["parsed"] and isinstance(first["parsed"].get("tools"), list):
-        chosen = [t for t in first["parsed"]["tools"] if t in TOOLS][:2]
+        chosen = [t for t in first["parsed"]["tools"] if t in TOOLS][:1]
     results = {t: public(run_tool(t, case)) for t in chosen}
     if group == "D":
         second = _ask(iterative_prompt(results), little_hawk_dir)
@@ -220,16 +221,35 @@ def run_group(case, group, little_hawk_dir):
     phases.append({"phase": "final", **final})
     answer = final["parsed"]
     ev = evaluate(case, answer)
-    ev["tool_choice_ok"] = (
-        any(t in ("fit_power_law", "compare_models") for t in chosen)
-        if case.truth["identifiable"] else True
-    )
+    expected = {"critical": "fit_power_law", "monotone": "fit_linear",
+                "flat": "fit_constant", "ambiguous": "fit_constant"}
+    ev["tool_choice_ok"] = bool(chosen) and chosen[0] == expected[case.kind]
     just = (answer or {}).get("justification") or ""
     ev["justification_ok"] = any(
         word in just.lower() for word in ("rmse", "aic", "residual")
     )
     return {"tools_chosen": chosen, "tool_results": results,
             "phases": phases, "answer": answer, "evaluation": ev}
+
+
+def battery_cases(seed=20261227):
+    rng = np.random.default_rng(seed)
+    cases = []
+    for order in (2, 4, 6):
+        for _ in range(2):
+            cases.append(make_case(rng, "critical", order=order))
+    for kind in ("monotone", "flat"):
+        for _ in range(2):
+            cases.append(make_case(rng, kind))
+    for _ in range(2):
+        amb = make_case(rng, "critical", order=4)
+        amb.kind = "ambiguous"
+        amb.params["scale"] = 0.00015 / max(amb.params["c"], 1 - amb.params["c"]) ** 4
+        amb.obs_y = amb.func(OBS_X) + rng.normal(0.0, 1e-4, len(OBS_X))
+        amb.pred_y = amb.func(PRED_X)
+        amb.truth = {"identifiable": False, "max_x": None, "order": None}
+        cases.append(amb)
+    return cases
 
 
 def main():
@@ -239,10 +259,11 @@ def main():
     parser.add_argument("--little-hawk", default="/home/tiago/Downloads/Little Hawk")
     parser.add_argument("--out", type=Path,
                         default=Path(__file__).parent / "results02_pilot.json")
+    parser.add_argument("--battery", action="store_true")
     args = parser.parse_args()
 
     records = []
-    for i, case in enumerate(pilot_cases()):
+    for i, case in enumerate(battery_cases() if args.battery else pilot_cases()):
         record = {"case": i, "kind": case.kind, "truth": case.truth}
         c_answer = group_c(case)
         record["C"] = {"answer": c_answer, "evaluation": evaluate(case, c_answer)}
